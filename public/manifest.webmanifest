@@ -1,14 +1,26 @@
 {
   "name": "Ignite Scale",
   "short_name": "Ignite Scale",
-  "description": "Dubai growth agency engineering paid social, content and funnels for ambitious UAE brands.",
+  "description": "Client acquisition systems with 24/7 lead response: every lead contacted within three minutes. Lead generation, routing, follow-up and attribution — optional SEO add-on layer.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0e0e10",
   "theme_color": "#0e0e10",
   "icons": [
-    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
-    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ]
 }

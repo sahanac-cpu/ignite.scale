@@ -7,19 +7,19 @@ export const SITE = 'https://ignite-scale.com'
 export const ROUTES = [
   {
     path: '/',
-    title: 'Client Acquisition Systems for UAE Businesses | Ignite Scale',
-    description: 'Ignite Scale builds SEO, paid ads, CRM funnels and WhatsApp follow-up systems that turn UAE search demand into booked appointments and tracked revenue. UK-standard. GBP-priced.',
-    title_ar: 'أنظمة اكتساب العملاء لأنشطة الإمارات | Ignite Scale',
-    description_ar: 'تبني Ignite Scale أنظمة تحسين البحث والإعلانات وقمعات CRM ومتابعة واتساب التي تحوّل الطلب في الإمارات إلى مواعيد محجوزة وإيرادات قابلة للتتبّع. معايير بريطانية وتسعير بالجنيه الإسترليني.',
+    title: 'Client Acquisition Systems — 24/7 Speed-to-Lead | Ignite Scale',
+    description: 'Ignite Scale builds client acquisition systems for businesses across many industries: lead generation, lead routing, conversion tracking and 24/7 follow-up — every lead contacted within three minutes. SEO available as an optional add-on layer.',
+    title_ar: 'أنظمة اكتساب العملاء — استجابة على مدار الساعة | Ignite Scale',
+    description_ar: 'تبني Ignite Scale أنظمة اكتساب عملاء لقطاعات متعددة: توليد العملاء وتوجيههم وتتبّع التحويل والمتابعة على مدار الساعة — يتم التواصل مع كل عميل خلال ثلاث دقائق. وتحسين البحث إضافة اختيارية.',
     changefreq: 'weekly', priority: 1.0,
     breadcrumbs: [{ name: 'Home', name_ar: 'الرئيسية', url: '/' }],
   },
   {
     path: '/services',
-    title: 'Digital Marketing Services Dubai | Ignite Scale',
-    description: 'Paid social on Meta, TikTok and Google, conversion websites, lead generation and creative production for Dubai brands. Book a free consultation.',
-    title_ar: 'خدمات التسويق الرقمي في دبي | Ignite Scale',
-    description_ar: 'إعلانات ممولة على ميتا وتيك توك وقوقل، مواقع تحويلية، توليد عملاء محتملين، وإنتاج إبداعي لعلامات دبي. احجز استشارة مجانية.',
+    title: 'Client Acquisition Services — Lead Response, Routing & Follow-Up | Ignite Scale',
+    description: 'What we build: 24/7 speed-to-lead with a three-minute rule, lead capture and routing, demand generation, conversion tracking and revenue attribution. SEO is an optional add-on layer.',
+    title_ar: 'خدمات اكتساب العملاء — الاستجابة والتوجيه والمتابعة | Ignite Scale',
+    description_ar: 'ما نبنيه: استجابة على مدار الساعة بقاعدة الثلاث دقائق، والتقاط العملاء وتوجيههم، وتوليد الطلب، وتتبّع التحويل، ونسب الإيرادات. تحسين البحث إضافة اختيارية.',
     changefreq: 'monthly', priority: 0.9,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },
@@ -28,10 +28,10 @@ export const ROUTES = [
   },
   {
     path: '/services/paid-social',
-    title: 'Paid Social Agency Dubai | Meta, TikTok & Google',
-    description: 'Paid social advertising in Dubai across Meta, TikTok, Snapchat and Google. Targeting 2–5× ROAS and meaningful CPL reduction. Free campaign audit.',
-    title_ar: 'وكالة إعلانات ممولة في دبي | ميتا، تيك توك، قوقل',
-    description_ar: 'إعلانات ممولة في دبي عبر ميتا وتيك توك وسناب شات وقوقل. نستهدف عائداً ٢–٥× على الإنفاق وخفضاً ملموساً في تكلفة العميل. مراجعة حملة مجانية.',
+    title: 'Paid Social as an Acquisition Channel | Ignite Scale',
+    description: 'Paid social on Meta, TikTok and Google is one input feeding the client acquisition system — run against cost per booked appointment, with every resulting lead contacted within three minutes, 24/7.',
+    title_ar: 'الإعلانات الممولة كقناة اكتساب | Ignite Scale',
+    description_ar: 'الإعلانات الممولة على ميتا وتيك توك وقوقل هي أحد مدخلات نظام اكتساب العملاء — تُدار وفق تكلفة الموعد المحجوز، ويتم التواصل مع كل عميل ناتج خلال ثلاث دقائق على مدار الساعة.',
     changefreq: 'monthly', priority: 0.85,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },
@@ -39,18 +39,18 @@ export const ROUTES = [
       { name: 'Paid Social', name_ar: 'الإعلانات الممولة', url: '/services/paid-social' },
     ],
     service: {
-      name: 'Paid Social Advertising',
-      name_ar: 'إعلانات التواصل الاجتماعي المدفوعة',
-      serviceType: 'Social Media Advertising',
-      description: 'Full-funnel paid campaigns on Meta, TikTok, Snapchat and Google for Dubai brands.',
+      name: 'Paid Social as an Acquisition Channel',
+      name_ar: 'الإعلانات الممولة كقناة اكتساب',
+      serviceType: 'Lead Generation',
+      description: 'Paid campaigns on Meta, TikTok and Google run as one demand input to the client acquisition system.',
     },
   },
   {
     path: '/services/creative',
-    title: 'UGC Video & Creative Ads Dubai | Ignite Scale',
-    description: 'UGC video, ad creative and copywriting for Dubai brands. In-house production, 48-hour turnaround, conversion-focused. Typical 3–5× engagement lift.',
-    title_ar: 'فيديو المستخدم وإعلانات إبداعية في دبي | Ignite Scale',
-    description_ar: 'فيديو المستخدم والمحتوى الإبداعي للإعلانات وكتابة النصوص لعلامات دبي. إنتاج داخلي، تسليم خلال ٤٨ ساعة، تركيز على التحويل. ارتفاع تفاعل ٣–٥× في المعتاد.',
+    title: 'Creative & Messaging for Acquisition Campaigns | Ignite Scale',
+    description: 'Ad creative, video and copy produced to feed the acquisition system with qualified enquiries — tested against booked appointments rather than engagement.',
+    title_ar: 'الإبداع والرسائل لحملات الاكتساب | Ignite Scale',
+    description_ar: 'محتوى إعلاني وفيديو ونصوص تُنتج لتغذية نظام الاكتساب باستفسارات مؤهلة — تُختبر وفق المواعيد المحجوزة لا التفاعل.',
     changefreq: 'monthly', priority: 0.85,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },
@@ -58,60 +58,30 @@ export const ROUTES = [
       { name: 'Content & Creative', name_ar: 'المحتوى الإبداعي', url: '/services/creative' },
     ],
     service: {
-      name: 'Content Production & Creative Strategy',
-      name_ar: 'إنتاج المحتوى والاستراتيجية الإبداعية',
+      name: 'Creative & Messaging Production',
+      name_ar: 'إنتاج الإبداع والرسائل',
       serviceType: 'Content Production',
-      description: 'UGC video, photography, ad creative and copywriting from an in-house team.',
-    },
-  },
-  {
-    path: '/dubai-marketing-agency',
-    title: 'Best Marketing Agency in Dubai | Ignite Scale',
-    description: 'Looking for a Dubai marketing agency? Ignite Scale builds paid social, websites and lead funnels for ambitious UAE brands. Book a free strategy session.',
-    title_ar: 'أفضل وكالة تسويق في دبي | Ignite Scale',
-    description_ar: 'تبحث عن وكالة تسويق في دبي؟ Ignite Scale تبني الإعلانات الممولة والمواقع وقمعات التحويل للعلامات الإماراتية الطموحة. احجز جلسة استراتيجية مجانية.',
-    changefreq: 'monthly', priority: 0.9,
-    breadcrumbs: [
-      { name: 'Home', name_ar: 'الرئيسية', url: '/' },
-      { name: 'Dubai Marketing Agency', name_ar: 'وكالة تسويق دبي', url: '/dubai-marketing-agency' },
-    ],
-  },
-  {
-    path: '/web-design-dubai',
-    title: 'Web Design Dubai | Conversion-Optimised Websites',
-    description: 'Professional website design in Dubai. Conversion-optimised landing pages for real estate, cosmetics, hospitality and B2B. Mobile-first, fast-loading, SEO-ready.',
-    title_ar: 'تصميم المواقع في دبي | مواقع مُحسَّنة للتحويل',
-    description_ar: 'تصميم احترافي للمواقع في دبي. صفحات هبوط مُحسَّنة للتحويل للعقارات والتجميل والضيافة والشركات. تصميم متجاوب مع الجوال، سريع التحميل، جاهز لتحسين البحث.',
-    changefreq: 'monthly', priority: 0.85,
-    breadcrumbs: [
-      { name: 'Home', name_ar: 'الرئيسية', url: '/' },
-      { name: 'Web Design Dubai', name_ar: 'تصميم مواقع دبي', url: '/web-design-dubai' },
-    ],
-    service: {
-      name: 'Website Design & Build',
-      name_ar: 'تصميم وبناء المواقع',
-      serviceType: 'Web Design',
-      description: 'Custom conversion-optimised websites built mobile-first with SEO best practices.',
+      description: 'Video, creative and copy produced in-house to feed acquisition campaigns.',
     },
   },
   {
     path: '/results',
-    title: 'Client Results & Case Studies | Ignite Scale Dubai',
-    description: 'Real results from Dubai brands: +247% qualified leads in 90 days, 4.2× lower cost per reservation, 61% CPL reduction in luxury auto. No vanity metrics.',
-    title_ar: 'نتائج العملاء ودراسات الحالة | Ignite Scale دبي',
-    description_ar: 'نتائج حقيقية من علامات دبي: +٢٤٧٪ عملاء مؤهلون في ٩٠ يوماً، ٤٫٢× خفض في تكلفة الحجز، ٦١٪ خفض في تكلفة العميل في السيارات الفاخرة. لا مقاييس مظهرية.',
+    title: 'What We Measure | Ignite Scale',
+    description: 'The numbers the client acquisition system is judged on: speed-to-lead against the three-minute rule, lead-to-appointment rate, show rate, cost per booked appointment and attributed revenue.',
+    title_ar: 'ما الذي نقيسه | Ignite Scale',
+    description_ar: 'الأرقام التي يُقاس بها نظام اكتساب العملاء: سرعة الاستجابة مقارنةً بقاعدة الثلاث دقائق، ومعدل التحويل إلى مواعيد، ومعدل الحضور، وتكلفة الموعد المحجوز، والإيراد المنسوب.',
     changefreq: 'monthly', priority: 0.8,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },
-      { name: 'Results', name_ar: 'النتائج', url: '/results' },
+      { name: 'What We Measure', name_ar: 'ما الذي نقيسه', url: '/results' },
     ],
   },
   {
     path: '/process',
-    title: 'Our Growth Process for Dubai Brands | Ignite Scale',
-    description: 'Our 4-step growth process: strategy discovery, content and campaign build, launch and optimise, then scale. Transparent and data-driven.',
-    title_ar: 'عمليتنا للنمو في علامات دبي | Ignite Scale',
-    description_ar: 'عمليتنا للنمو في ٤ خطوات: استكشاف الاستراتيجية، بناء المحتوى والحملات، الإطلاق والتحسين، ثم التوسّع. شفّافة ومدفوعة بالبيانات.',
+    title: 'How We Install the Acquisition System | Ignite Scale',
+    description: 'The four-step build: diagnose, install the pipeline and the 24/7 three-minute follow-up layer, switch demand on, then optimise against cost per booked appointment.',
+    title_ar: 'كيف نركّب نظام الاكتساب | Ignite Scale',
+    description_ar: 'البناء في أربع خطوات: التشخيص، تركيب خط الأنابيب وطبقة المتابعة خلال ثلاث دقائق على مدار الساعة، تشغيل الطلب، ثم التحسين وفق تكلفة الموعد المحجوز.',
     changefreq: 'monthly', priority: 0.7,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },
@@ -121,9 +91,9 @@ export const ROUTES = [
   {
     path: '/audit',
     title: 'Book a Client Acquisition Audit | Ignite Scale',
-    description: 'A 45-minute diagnostic of your UAE acquisition funnel: where leads come from, where they die, and the prioritised 90-day plan to fix it. Six audits per month.',
+    description: 'A 45-minute diagnostic of your acquisition funnel: where leads come from, how long they wait before anyone answers, where they die, and the prioritised 90-day plan to fix it.',
     title_ar: 'احجز تدقيق اكتساب العملاء | Ignite Scale',
-    description_ar: 'تشخيص لمدة ٤٥ دقيقة لقمع اكتساب العملاء في نشاطك الإماراتي: من أين يأتي العملاء، وأين يضيعون، وخطة ٩٠ يوماً لإصلاح ذلك. ستة تدقيقات شهرياً.',
+    description_ar: 'تشخيص لمدة ٤٥ دقيقة لقمع اكتساب العملاء: من أين يأتي العملاء، وكم ينتظرون قبل أن يرد أحد، وأين يضيعون، وخطة ٩٠ يوماً لإصلاح ذلك.',
     changefreq: 'monthly', priority: 0.95,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },
@@ -132,10 +102,10 @@ export const ROUTES = [
   },
   {
     path: '/faq',
-    title: 'Social Media Marketing FAQ | Ignite Scale Dubai',
-    description: 'Answers to the most common questions Dubai businesses ask before working with Ignite Scale: timelines, platforms, budgets, content creation, Arabic content, ROI.',
-    title_ar: 'أسئلة شائعة حول التسويق على وسائل التواصل | Ignite Scale دبي',
-    description_ar: 'إجابات لأكثر الأسئلة التي تطرحها شركات دبي قبل التعاون مع Ignite Scale: الجداول الزمنية، المنصّات، الميزانيات، إنتاج المحتوى، المحتوى العربي، العائد على الاستثمار.',
+    title: 'Client Acquisition FAQ | Ignite Scale',
+    description: 'Answers to the questions businesses ask before building a client acquisition system: how fast leads are contacted, industries, engagement stages, ownership, scope and the optional SEO layer.',
+    title_ar: 'أسئلة شائعة حول اكتساب العملاء | Ignite Scale',
+    description_ar: 'إجابات للأسئلة التي تُطرح قبل بناء نظام اكتساب العملاء: سرعة التواصل مع العملاء، والقطاعات، ومراحل التعاون، والملكية، والنطاق، وطبقة تحسين البحث الاختيارية.',
     changefreq: 'monthly', priority: 0.6,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },
@@ -144,10 +114,10 @@ export const ROUTES = [
   },
   {
     path: '/blog/meta-ads-mistakes',
-    title: '5 Meta Ads Mistakes Costing You Money | Dubai Guide',
-    description: 'The 5 biggest Meta Ads mistakes Dubai businesses make, with actionable fixes that typically lift ROAS 50–100%.',
-    title_ar: '٥ أخطاء في إعلانات ميتا تكلّفك المال | دليل دبي',
-    description_ar: 'أكبر ٥ أخطاء في إعلانات ميتا ترتكبها شركات دبي، مع حلول عملية ترفع العائد على الإنفاق ٥٠–١٠٠٪ في المعتاد.',
+    title: '5 Meta Ads Mistakes Costing You Money | Ignite Scale',
+    description: 'The five most common Meta Ads mistakes, with the fixes — and why fast lead response matters more than any of them.',
+    title_ar: '٥ أخطاء في إعلانات ميتا تكلّفك المال | Ignite Scale',
+    description_ar: 'أكثر خمسة أخطاء شيوعاً في إعلانات ميتا وحلولها — ولماذا تبقى سرعة الرد على العميل أهم منها جميعاً.',
     changefreq: 'monthly', priority: 0.7,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },
@@ -162,10 +132,10 @@ export const ROUTES = [
   },
   {
     path: '/blog/tiktok-vs-instagram-ads',
-    title: 'TikTok vs Instagram Ads 2026 | Dubai Comparison',
-    description: 'TikTok vs Instagram Ads 2026: cost, audience demographics, conversion rates and best industries for each. When to use which platform in Dubai.',
-    title_ar: 'إعلانات تيك توك مقابل إنستغرام ٢٠٢٦ | مقارنة دبي',
-    description_ar: 'إعلانات تيك توك مقابل إنستغرام ٢٠٢٦: التكلفة، التركيبة السكانية، معدلات التحويل، وأفضل القطاعات لكل منهما. متى تستخدم أي منصّة في دبي.',
+    title: 'TikTok vs Instagram Ads 2026 | Channel Comparison',
+    description: 'TikTok vs Instagram Ads 2026: cost, audience, conversion rates and the industries each suits — as inputs to an acquisition system, not as an end in themselves.',
+    title_ar: 'إعلانات تيك توك مقابل إنستغرام ٢٠٢٦ | مقارنة القنوات',
+    description_ar: 'إعلانات تيك توك مقابل إنستغرام ٢٠٢٦: التكلفة والجمهور ومعدلات التحويل والقطاعات المناسبة لكل منهما — كمدخلات لنظام اكتساب لا كغاية بذاتها.',
     changefreq: 'monthly', priority: 0.7,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },
@@ -174,85 +144,48 @@ export const ROUTES = [
     ],
     article: {
       datePublished: '2026-05-04',
-      headline: 'TikTok vs Instagram Ads 2026: Which Platform to Choose for Dubai',
-      headline_ar: 'إعلانات تيك توك مقابل إنستغرام ٢٠٢٦: أي منصّة تختار في دبي',
+      headline: 'TikTok vs Instagram Ads 2026: Which Channel to Choose',
+      headline_ar: 'إعلانات تيك توك مقابل إنستغرام ٢٠٢٦: أي قناة تختار',
     },
   },
   {
     path: '/blog/reduce-cost-per-lead',
-    title: 'How to Cut Ad Cost Per Lead by 60% | Ignite Scale',
-    description: 'Step-by-step framework for reducing CPL 60–80%: landing page optimisation, audience targeting, funnel design, copywriting. Tested on 50+ Dubai campaigns.',
-    title_ar: 'كيف تخفض تكلفة العميل المحتمل بنسبة ٦٠٪ | Ignite Scale',
-    description_ar: 'إطار خطوة بخطوة لخفض تكلفة العميل المحتمل بنسبة ٦٠–٨٠٪: تحسين صفحات الهبوط، استهداف الجمهور، تصميم القمعات، كتابة النصوص. مُختبَر على أكثر من ٥٠ حملة في دبي.',
+    title: 'How to Cut Cost Per Lead | Ignite Scale',
+    description: 'A step-by-step framework for reducing cost per lead: offer, targeting, message match, conversion tracking — and the response-time fix most businesses skip.',
+    title_ar: 'كيف تخفض تكلفة العميل المحتمل | Ignite Scale',
+    description_ar: 'إطار خطوة بخطوة لخفض تكلفة العميل المحتمل: العرض والاستهداف وتطابق الرسالة وتتبّع التحويل — وإصلاح زمن الاستجابة الذي تتجاهله معظم الأنشطة.',
     changefreq: 'monthly', priority: 0.7,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },
       { name: 'Blog', name_ar: 'المدونة', url: '/blog' },
-      { name: 'Cut CPL by 60%', name_ar: 'خفض تكلفة العميل ٦٠٪', url: '/blog/reduce-cost-per-lead' },
+      { name: 'Cut Cost Per Lead', name_ar: 'خفض تكلفة العميل', url: '/blog/reduce-cost-per-lead' },
     ],
     article: {
       datePublished: '2026-04-12',
-      headline: 'How to Cut Your Ad Cost Per Lead by 60%',
-      headline_ar: 'كيف تخفض تكلفة العميل المحتمل بنسبة ٦٠٪',
+      headline: 'How to Cut Your Cost Per Lead',
+      headline_ar: 'كيف تخفض تكلفة العميل المحتمل',
     },
     howTo: {
-      name: 'How to reduce ad cost per lead by 60%',
+      name: 'How to reduce cost per lead',
       totalTime: 'P30D',
       steps: [
-        { name: 'Audit Your Landing Page', text: 'Strip your landing page down to one offer and one CTA. Remove navigation menus that pull attention away. Get page speed below 2 seconds.' },
+        { name: 'Fix Your Response Time First', text: 'Before touching targeting or creative, measure how long a new lead waits before anyone replies. Contacting every lead within three minutes, around the clock, typically moves booked appointments further than any campaign change.' },
         { name: 'Improve Your Offer', text: 'Replace generic lead forms with a free audit, time-bound offer, or lead magnet that provides immediate value. Soft guarantees reduce friction.' },
         { name: 'Tighten Your Targeting', text: 'Layer interests, behaviours and demographics. Exclude competitor audiences. Use lookalike audiences built from your existing high-value customers.' },
-        { name: 'Rewrite Your Ad Creative', text: 'Lead with the offer in the first 2 seconds of video. Show a real person speaking. Address the single biggest objection in the copy.' },
-        { name: 'Set Up Conversion Tracking', text: 'Install the Meta Pixel and Google Tag Manager. Verify offline conversion tracking. Without accurate data, no optimisation works.' },
+        { name: 'Match Message to Destination', text: 'The page a click lands on must answer the exact promise in the ad. Strip competing calls to action and get load time below two seconds.' },
+        { name: 'Set Up Conversion Tracking', text: 'Install platform pixels and server-side tracking, and feed booked appointments back from your CRM. Without accurate data, no optimisation works.' },
       ],
-    },
-  },
-  {
-    path: '/case-study/dubai-real-estate-4-8x-roas',
-    title: 'Real Estate: 4.8× ROAS in 90 Days | Case Study',
-    description: "How we lifted a Dubai property developer's ROAS from 1.2× to 4.8× in 90 days, with CPL down 68%. Complete strategy breakdown.",
-    title_ar: 'عقارات: عائد ٤٫٨× على الإنفاق في ٩٠ يوماً | دراسة حالة',
-    description_ar: 'كيف رفعنا العائد على الإنفاق لمطوّر عقاري في دبي من ١٫٢× إلى ٤٫٨× في ٩٠ يوماً، مع خفض تكلفة العميل ٦٨٪. تفصيل كامل للاستراتيجية.',
-    changefreq: 'yearly', priority: 0.75,
-    breadcrumbs: [
-      { name: 'Home', name_ar: 'الرئيسية', url: '/' },
-      { name: 'Case Studies', name_ar: 'دراسات الحالة', url: '/results' },
-      { name: 'Real Estate', name_ar: 'العقارات', url: '/case-study/dubai-real-estate-4-8x-roas' },
-    ],
-    article: {
-      datePublished: '2026-01-28',
-      headline: 'Real Estate Case Study: 4.8× ROAS in 90 Days',
-      headline_ar: 'دراسة حالة عقارية: عائد ٤٫٨× على الإنفاق في ٩٠ يوماً',
-    },
-  },
-  {
-    path: '/case-study/dubai-cosmetics-320-leads',
-    title: 'Cosmetic Clinic: 320 Leads in 60 Days | Case Study',
-    description: 'How a Dubai cosmetic clinic went from 0 to 320 qualified leads in 60 days. Lead generation strategy, conversion optimisation, ads management.',
-    title_ar: 'عيادة تجميل: ٣٢٠ عميلاً محتملاً في ٦٠ يوماً | دراسة حالة',
-    description_ar: 'كيف انتقلت عيادة تجميل في دبي من صفر إلى ٣٢٠ عميلاً محتملاً مؤهلاً في ٦٠ يوماً. استراتيجية توليد العملاء، تحسين التحويل، إدارة الإعلانات.',
-    changefreq: 'yearly', priority: 0.75,
-    breadcrumbs: [
-      { name: 'Home', name_ar: 'الرئيسية', url: '/' },
-      { name: 'Case Studies', name_ar: 'دراسات الحالة', url: '/results' },
-      { name: 'Cosmetics', name_ar: 'التجميل', url: '/case-study/dubai-cosmetics-320-leads' },
-    ],
-    article: {
-      datePublished: '2026-02-15',
-      headline: 'Cosmetic Clinic Case Study: 320 Qualified Leads in 60 Days',
-      headline_ar: 'دراسة حالة عيادة تجميل: ٣٢٠ عميلاً محتملاً مؤهلاً في ٦٠ يوماً',
     },
   },
 ]
 
-/* UAE growth architecture — service hubs, Dubai keyword pages and industry pages are
-   data-driven from src/lib/growthPages.js (same data renders the React pages), plus
-   the new static pages. Registered here so prerender + sitemap cover them. */
+/* Growth architecture — service hubs and industry pages are data-driven from
+   src/lib/growthPages.js (the same data renders the React pages), plus the static
+   pages below. Registered here so prerender + sitemap cover them. */
 import { GROWTH_PAGES } from '../src/lib/growthPages.js'
 
 const GROUP_CRUMB = {
   service: { name: 'Services', name_ar: 'الخدمات', url: '/services' },
-  keyword: { name: 'UAE Growth', name_ar: 'النمو في الإمارات', url: '/client-acquisition-system-uae' },
   industry: { name: 'Industries', name_ar: 'القطاعات', url: '/industries/aesthetic-clinics' },
 }
 
@@ -262,7 +195,7 @@ ROUTES.push(
     title: p.title,
     description: p.description,
     changefreq: 'monthly',
-    priority: p.group === 'keyword' ? 0.9 : 0.85,
+    priority: 0.85,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },
       GROUP_CRUMB[p.group],
@@ -274,7 +207,7 @@ ROUTES.push(
   {
     path: '/investment',
     title: 'Engagement Stages — How We Build Acquisition Systems | Ignite Scale',
-    description: 'How Ignite Scale scopes UAE client acquisition systems by stage: diagnostic map, foundation install, launch and validate, optimise and scale. Every build is scoped after the audit.',
+    description: 'How Ignite Scale scopes client acquisition systems by stage: diagnostic map, foundation install (including the 24/7 three-minute follow-up layer), launch and validate, optimise and scale. Every build is scoped after the audit.',
     changefreq: 'monthly', priority: 0.85,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },
@@ -283,8 +216,8 @@ ROUTES.push(
   },
   {
     path: '/about',
-    title: 'About Ignite Scale — UK-Founded, Built for the UAE Market',
-    description: 'Ignite Scale is a UK-founded client acquisition systems company serving UAE service businesses: clinics, real estate, consultants and premium services. UK standards, UAE focus, GBP pricing.',
+    title: 'About Ignite Scale — Client Acquisition Systems, Built Around Speed',
+    description: 'Ignite Scale is a UK-founded client acquisition systems company working with service businesses across many industries: clinics, real estate, home services, consultants and premium services. Every lead contacted within three minutes, 24/7.',
     changefreq: 'monthly', priority: 0.7,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },

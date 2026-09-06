@@ -19,15 +19,15 @@ const STAGES = [
     name: 'Foundation install',
     label: 'Stage 02',
     who: 'For teams that need the acquisition base installed before scaling traffic: tracking, CRM stages, landing paths and follow-up infrastructure.',
-    includes: ['Tracking and source attribution', 'CRM pipeline stages and lead routing', 'First conversion page and WhatsApp follow-up path'],
-    metrics: 'Speed-to-lead, lead capture rate, show-rate protection and source-level visibility.',
+    includes: ['Tracking and source attribution', 'CRM pipeline stages and lead routing', '24/7 follow-up layer held to the three-minute rule'],
+    metrics: 'Speed-to-lead against the three-minute rule, lead capture rate, show-rate protection and source-level visibility.',
   },
   {
     name: 'Launch and validate',
     label: 'Stage 03',
     who: 'For businesses ready to put controlled demand through the system and validate which offers, pages and channels produce qualified appointments.',
     featured: true,
-    includes: ['SEO and paid acquisition launch plan', 'Offer-specific landing page tests', 'Follow-up and booking-path optimisation'],
+    includes: ['Demand launch plan across paid and outbound channels', 'Offer and message testing', 'Follow-up and booking-path optimisation'],
     metrics: 'Cost per booked appointment, enquiry quality, booking rate and first pipeline value.',
   },
   {
@@ -40,10 +40,10 @@ const STAGES = [
 ]
 
 const FAQS = [
-  { q: 'Why do you show stages instead of public prices?', a: 'Because two UAE businesses can need completely different builds. A clinic with no CRM, a brokerage with ten agents, and a consultancy with a long sales cycle should not be sold the same package. We scope after the audit and explain the stage order before any engagement starts.' },
+  { q: 'Why do you show stages instead of public prices?', a: 'Because two growing businesses can need completely different builds. A clinic with no CRM, a brokerage with ten agents, and a consultancy with a long sales cycle should not be sold the same package. We scope after the audit and explain the stage order before any engagement starts.' },
   { q: 'Do you still charge in GBP?', a: 'Yes. Ignite Scale is UK-founded, so contracts and invoicing are handled in pounds sterling. The site does not publish package prices because scope depends on the acquisition system required.' },
   { q: 'Can we start with one stage only?', a: 'Yes. Some clients start with the diagnostic and foundation install, then launch demand once the follow-up layer is ready. The point is to build in the order that protects results.' },
-  { q: 'Who owns the assets?', a: 'You do. Ad accounts, CRM, landing pages, automations and data remain your property throughout and after the engagement.' },
+  { q: 'Who owns the assets?', a: 'You do. Ad accounts, CRM, automations and data remain your property throughout and after the engagement.' },
 ]
 
 export default function InvestmentPage() {
@@ -54,7 +54,7 @@ export default function InvestmentPage() {
     <>
       <SEOMeta
         title="Engagement Stages — How We Build Acquisition Systems | Ignite Scale"
-        description="See how Ignite Scale scopes UAE client acquisition systems by stage: diagnostic map, foundation install, launch and validate, optimise and scale. No public package prices; every build is scoped after audit."
+        description="See how Ignite Scale scopes client acquisition systems by stage: diagnostic map, foundation install, launch and validate, optimise and scale. No public package prices; every build is scoped after audit."
         canonical={`https://ignite-scale.com${base}/investment`}
         locale={locale}
         breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Engagement Stages', url: '/investment' }]}

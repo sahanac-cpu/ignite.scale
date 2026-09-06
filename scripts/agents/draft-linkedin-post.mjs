@@ -57,14 +57,14 @@ postType: linkedin
 linksTo: ${url}
 forBlogPost: ${slug}
 optimisedFor: engagement (hook + scannable + question close)
-suggestedPostTime: Tuesday or Wednesday, 8:00 AM Dubai time
+suggestedPostTime: Tuesday or Wednesday, 8:00 AM local time
 ---
 
 # LinkedIn post draft
 
 ${data.title}
 
-A few honest observations from the past few months running paid campaigns in Dubai:
+A few honest observations from the past few months running paid campaigns :
 
 ${(data.tags || []).slice(0, 3).map((tag, i) => `${i + 1}. ${tag} — replace with one specific data point from the full blog post.`).join('\n\n')}
 
@@ -91,9 +91,9 @@ ${url}
 
 # What to expect
 
-- Mid-tier Dubai marketing posts get 800-3000 impressions
+- Mid-tier marketing posts get 800-3000 impressions
 - The question-close format gets 5-15 comments on average
-- Best Dubai time slots: Tuesday 7:30-9:00am, Wednesday 12:00-13:30, Thursday 17:00-18:30
+- Best local time slots: Tuesday 7:30-9:00am, Wednesday 12:00-13:30, Thursday 17:00-18:30
 
 # Tip
 

@@ -75,13 +75,13 @@ function overlaySvg() {
             font-family="Cormorant Garamond, Georgia, serif"
             font-size="34" font-style="italic" font-weight="400"
             fill="#fffaf0" fill-opacity="0.82">
-        Paid social, content and funnels for Dubai's
+        Client acquisition systems with 24/7
       </text>
       <text x="80" y="438"
             font-family="Cormorant Garamond, Georgia, serif"
             font-size="34" font-style="italic" font-weight="400"
             fill="#fffaf0" fill-opacity="0.82">
-        most competitive niches.
+        lead response: 3 minutes, every lead.
       </text>
 
       <!-- Footer -->

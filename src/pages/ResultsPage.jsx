@@ -2,7 +2,6 @@ import SEOMeta from '../components/SEOMeta'
 import { useT } from '../i18n/locale'
 import Navbar from '../components/Navbar'
 import Results from '../components/Results'
-import Testimonials from '../components/Testimonials'
 import Booking from '../components/Booking'
 import Footer from '../components/Footer'
 
@@ -11,17 +10,16 @@ export default function ResultsPage() {
   return (
     <>
       <SEOMeta
-        title={t('Client Results & Case Studies | Ignite Scale', 'نتائج العملاء ودراسات الحالة | Ignite Scale')}
-        description={t('Real results from UAE businesses: +247% qualified leads in 90 days, 4.2× lower cost per reservation, 61% CPL reduction in luxury auto. No vanity metrics.', 'نتائج حقيقية من علامات الإمارات: +٢٤٧٪ عملاء مؤهلون في ٩٠ يوماً، ٤٫٢× خفض في تكلفة الحجز، ٦١٪ خفض في تكلفة العميل في السيارات الفاخرة. لا مقاييس مظهرية.')}
+        title={t('What We Measure | Ignite Scale', 'ما الذي نقيسه | Ignite Scale')}
+        description={t('The numbers the client acquisition system is judged on: speed-to-lead against the three-minute rule, lead-to-appointment rate, show rate, cost per booked appointment and attributed revenue.', 'الأرقام التي يُقاس بها نظام اكتساب العملاء: سرعة الاستجابة مقارنةً بقاعدة الثلاث دقائق، ومعدل التحويل إلى مواعيد، ومعدل الحضور، وتكلفة الموعد المحجوز، والإيراد المنسوب.')}
         canonical={locale === 'ar' ? 'https://ignite-scale.com/ar/results' : 'https://ignite-scale.com/results'}
         locale={locale}
-        breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Results', url: '/results' }]}
+        breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'What We Measure', url: '/results' }]}
       />
       <div style={{ background: '#03050F', minHeight: '100vh' }}>
         <Navbar />
         <main style={{ paddingTop: 80 }}>
           <Results />
-          <Testimonials />
           <Booking />
         </main>
         <Footer />

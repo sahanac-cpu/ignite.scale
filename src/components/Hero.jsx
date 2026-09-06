@@ -179,7 +179,7 @@ export default function Hero() {
                 fontWeight: 500,
               }}
             >
-              {t('UK-founded · UAE-focused · Built by industry', 'تأسست في المملكة المتحدة · تخدم الإمارات')}
+              {t('UK-founded · Multi-industry · Every lead answered in 3 minutes', 'تأسست في المملكة المتحدة · قطاعات متعددة · رد خلال ٣ دقائق')}
             </span>
           </motion.div>
 
@@ -231,7 +231,7 @@ export default function Hero() {
               }}
             >
               {t(
-                'Client acquisition systems for UAE businesses that need booked appointments — not just leads. SEO, paid ads, landing pages, CRM funnels and WhatsApp follow-up, engineered as one measurable machine.',
+                'A client acquisition system for businesses that need booked appointments — not just leads. Lead generation, routing, conversion tracking and 24/7 follow-up: every lead contacted within three minutes, any hour, any day. SEO available as an optional add-on layer.',
                 'أنظمة اكتساب عملاء لأنشطة الإمارات التي تريد مواعيد محجوزة — لا مجرد عملاء محتملين. تحسين محركات البحث والإعلانات وصفحات الهبوط وقمعات CRM ومتابعة واتساب، كمنظومة واحدة قابلة للقياس.'
               )}
             </motion.p>
@@ -308,7 +308,7 @@ export default function Hero() {
               visible: { transition: { staggerChildren: 0.08, delayChildren: 1.2 } },
             }}
           >
-            <StatPill val="<60s" label={t('First Response to Every Lead', 'أول استجابة لكل عميل')} />
+            <StatPill val="3 min" label={t('First Response, Every Lead, 24/7', 'أول رد لكل عميل على مدار الساعة')} />
             <StatPill val="90 days" label={t('Full System Install', 'تركيب النظام الكامل')} />
             <StatPill val="100%" label={t('Client-Owned Accounts & Data', 'حسابات وبيانات مملوكة للعميل')} />
             <StatPill val="CPBA" label={t('The Metric We Report On', 'المقياس الذي نُقاس به')} />

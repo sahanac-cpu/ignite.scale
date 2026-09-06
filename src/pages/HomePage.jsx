@@ -1,5 +1,6 @@
 import SEOMeta from '../components/SEOMeta'
 import Hero from '../components/Hero'
+import SpeedToLead from '../components/SpeedToLead'
 import AcquisitionSystem from '../components/AcquisitionSystem'
 import ServicesSummary from '../components/ServicesSummary'
 import Results from '../components/Results'
@@ -35,11 +36,11 @@ export default function HomePage() {
     <>
       <SEOMeta
         title={t(
-          'Client Acquisition Systems for UAE Businesses | Ignite Scale',
+          'Client Acquisition Systems — 24/7 Speed-to-Lead | Ignite Scale',
           'أنظمة اكتساب العملاء لأنشطة الإمارات | Ignite Scale'
         )}
         description={t(
-          'Ignite Scale builds industry-specific SEO, paid acquisition, landing pages, CRM funnels and WhatsApp follow-up systems that turn UAE demand into booked appointments and tracked revenue.',
+          'Ignite Scale builds client acquisition systems for businesses across many industries: lead generation, lead routing, conversion tracking and 24/7 follow-up — every lead contacted within three minutes. Optional SEO add-on layer.',
           'تبني Ignite Scale أنظمة تحسين البحث والإعلانات وقمعات CRM ومتابعة واتساب التي تحوّل الطلب في الإمارات إلى مواعيد محجوزة وإيرادات قابلة للتتبّع. معايير بريطانية وتسعير بالجنيه الإسترليني.'
         )}
         canonical={canonical}
@@ -48,6 +49,7 @@ export default function HomePage() {
       />
       <main>
         <Hero />
+        <SpeedToLead />
         <AcquisitionSystem />
         <ServicesSummary />
         <Results />

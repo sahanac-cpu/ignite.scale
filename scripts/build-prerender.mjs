@@ -25,8 +25,8 @@ function jsonScript(id, payload) {
   return `<script type="application/ld+json" data-schema="${id}">${JSON.stringify(payload)}</script>`
 }
 
-/* Canonical entity: UK-registered ProfessionalService whose areaServed is the UAE.
-   One identity everywhere — UK-founded company, UAE market focus, GBP pricing.
+/* Canonical entity: UK-registered ProfessionalService with no geographic restriction.
+   One identity everywhere — UK-founded, multi-industry, 24/7 speed-to-lead, GBP pricing.
    Must stay in sync with src/components/SEOMeta.jsx. */
 function organizationJsonLd() {
   return {
@@ -35,28 +35,24 @@ function organizationJsonLd() {
     '@id': `${SITE}#org`,
     name: 'Ignite Scale',
     alternateName: ['ignite-scale', 'ignite.scale', 'ignite-scale.com', 'IgniteScale'],
-    description: 'UK-founded client acquisition systems company serving UAE service businesses. We build the SEO, paid acquisition, landing page, CRM funnel and WhatsApp follow-up infrastructure that turns demand into booked appointments and reportable revenue. Priced in GBP.',
+    description: 'UK-founded client acquisition systems company working with service businesses across many industries and geographies. We build the lead generation, lead routing, conversion tracking and 24/7 follow-up infrastructure that turns demand into booked appointments and reportable revenue — every lead contacted within three minutes. SEO is available as an optional add-on layer. Priced in GBP.',
     url: SITE,
     logo: `${SITE}/logo.svg`,
     image: `${SITE}/og-image.jpg`,
     telephone: '+442079460958',
     email: 'admin@ignite-scale.com',
     address: { '@type': 'PostalAddress', addressLocality: 'London', addressCountry: 'GB' },
-    areaServed: [
-      { '@type': 'Country', name: 'United Arab Emirates' },
-      { '@type': 'City', name: 'Dubai' },
-      { '@type': 'City', name: 'Abu Dhabi' },
-      { '@type': 'City', name: 'Sharjah' },
-    ],
+    areaServed: { '@type': 'Place', name: 'Worldwide' },
     knowsAbout: [
       'Client acquisition systems',
-      'SEO',
-      'CRM funnels',
-      'WhatsApp follow-up automation',
-      'Google Ads',
-      'Meta Ads',
-      'Landing page conversion optimisation',
+      'Lead generation',
+      'Lead routing',
+      'Speed to lead',
+      '24/7 lead response',
+      'Follow-up automation',
+      'Conversion tracking',
       'Revenue attribution',
+      'SEO (optional add-on)',
     ],
     priceRange: '££££',
     currenciesAccepted: 'GBP',
@@ -66,26 +62,24 @@ function organizationJsonLd() {
       name: 'Client acquisition services',
       itemListElement: [
         { '@type': 'OfferCatalogItem', name: 'Client Acquisition Systems' },
-        { '@type': 'OfferCatalogItem', name: 'SEO for UAE Businesses' },
+        { '@type': 'OfferCatalogItem', name: '24/7 Speed-to-Lead Response' },
+        { '@type': 'OfferCatalogItem', name: 'Lead Capture & Routing' },
         { '@type': 'OfferCatalogItem', name: 'CRM Funnel Systems' },
-        { '@type': 'OfferCatalogItem', name: 'WhatsApp Follow-Up Automation' },
-        { '@type': 'OfferCatalogItem', name: 'Google Ads Management' },
-        { '@type': 'OfferCatalogItem', name: 'Meta Ads Management' },
-        { '@type': 'OfferCatalogItem', name: 'Landing Pages & Conversion Funnels' },
+        { '@type': 'OfferCatalogItem', name: 'Demand Generation (Paid & Outbound)' },
         { '@type': 'OfferCatalogItem', name: 'Reporting & Revenue Attribution' },
-        { '@type': 'OfferCatalogItem', name: 'Website Design for Lead Generation' },
+        { '@type': 'OfferCatalogItem', name: 'SEO (Optional Add-On Layer)' },
       ],
     },
+    /* Lead response runs around the clock — this reflects the 24/7 speed-to-lead commitment. */
     openingHoursSpecification: [{
       '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-      opens: '09:00', closes: '18:00',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      opens: '00:00', closes: '23:59',
     }],
     /* sameAs collects every authoritative profile we have. Google uses these to
        confirm the brand is real and consolidate identity across platforms. */
     sameAs: [
       'https://www.linkedin.com/company/119244218',
-      'https://www.trustpilot.com/review/ignite-scale.com',
     ],
   }
 }
@@ -117,7 +111,7 @@ function webpageJsonLd(route, canonical, locale) {
     description: route.description,
     url: canonical,
     image: `${SITE}/og-image.jpg`,
-    inLanguage: locale === 'ar' ? 'ar-AE' : 'en-AE',
+    inLanguage: locale === 'ar' ? 'ar' : 'en',
     isPartOf: { '@type': 'WebSite', name: 'Ignite Scale', alternateName: 'ignite-scale', url: SITE },
   }
 }
@@ -143,7 +137,7 @@ function articleJsonLd(route, canonical, locale) {
     headline: a.headline || route.title,
     description: route.description,
     image: `${SITE}/og-image.jpg`,
-    inLanguage: locale === 'ar' ? 'ar-AE' : 'en-AE',
+    inLanguage: locale === 'ar' ? 'ar' : 'en',
     author: { '@type': 'Organization', name: 'Ignite Scale', url: SITE },
     publisher: {
       '@type': 'Organization',
@@ -166,12 +160,7 @@ function serviceJsonLd(route, canonical) {
     description: s.description,
     url: canonical,
     provider: { '@type': 'Organization', name: 'Ignite Scale', url: SITE, '@id': `${SITE}#org` },
-    areaServed: [
-      { '@type': 'Country', name: 'United Arab Emirates' },
-      { '@type': 'City', name: 'Dubai' },
-      { '@type': 'City', name: 'Abu Dhabi' },
-      { '@type': 'City', name: 'Sharjah' },
-    ],
+    areaServed: { '@type': 'Place', name: 'Worldwide' },
   }
 }
 
@@ -249,7 +238,7 @@ function renderHead(route) {
     `<meta property="og:image" content="${SITE}/og-image.jpg" />`,
     `<meta property="og:image:width" content="1200" />`,
     `<meta property="og:image:height" content="630" />`,
-    `<meta property="og:image:alt" content="Ignite Scale, UK-founded client acquisition systems company for UAE businesses" />`,
+    `<meta property="og:image:alt" content="Ignite Scale, client acquisition systems with 24/7 speed-to-lead" />`,
     `<meta property="og:locale" content="${ogLocale}" />`,
     `<meta property="og:locale:alternate" content="${ogLocaleAlt}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,

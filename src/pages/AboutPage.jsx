@@ -21,8 +21,8 @@ export default function AboutPage() {
   return (
     <>
       <SEOMeta
-        title="About Ignite Scale — UK-Founded, Built for the UAE Market"
-        description="Ignite Scale is a UK-founded client acquisition systems company serving UAE service businesses: clinics, real estate, consultants and premium services. UK standards, UAE focus, GBP pricing."
+        title="About Ignite Scale — Client Acquisition Systems, Built Around Speed"
+        description="Ignite Scale is a UK-founded client acquisition systems company working with service businesses across many industries: clinics, real estate, home services, consultants and premium services. Every lead contacted within three minutes, 24/7."
         canonical={`https://ignite-scale.com${base}/about`}
         locale={locale}
         breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'About', url: '/about' }]}
@@ -39,16 +39,18 @@ export default function AboutPage() {
               initial={{ opacity: 0, y: 22 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.85, ease }}
               style={{ fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 'clamp(34px, 5.6vw, 66px)', lineHeight: 1.05, letterSpacing: '-0.02em', color: 'var(--ink)', margin: 0, maxWidth: '20ch' }}
             >
-              A UK-founded acquisition systems company, built for the <span style={{ fontStyle: 'italic', color: 'var(--accent)' }}>UAE market</span>.
+              A UK-founded acquisition systems company, built for the <span style={{ fontStyle: 'italic', color: 'var(--accent)' }}>market</span>.
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.85, ease, delay: 0.12 }}
               style={{ marginTop: 28, maxWidth: '64ch', fontFamily: 'var(--font-body)', fontSize: 'clamp(15px, 1.5vw, 17px)', lineHeight: 1.85, color: 'var(--ink-dim)' }}
             >
-              Ignite Scale builds client acquisition systems for UAE clinics and service businesses. We are not a
-              social media agency: we do not sell posts, reach or brand awareness. We design, install and run the
-              infrastructure — SEO, paid acquisition, landing pages, CRM funnels and WhatsApp follow-up — that
-              turns demand into booked appointments and reportable revenue.
+              Ignite Scale builds client acquisition systems for service businesses across many industries and
+              geographies — clinics, real estate, home services, education, consultancies and premium services.
+              We are not an advertising agency: we do not sell posts, reach or brand awareness. We design, install
+              and run the infrastructure — lead generation, lead capture, routing, 24/7 follow-up and attribution —
+              that turns demand into booked appointments and reportable revenue. Every lead is contacted within
+              three minutes, at any hour. SEO is available as an optional additional acquisition layer.
             </motion.p>
           </div>
         </section>
@@ -56,15 +58,15 @@ export default function AboutPage() {
         <section style={{ borderTop: '1px solid var(--line)', padding: 'clamp(48px, 8vh, 100px) clamp(22px, 7vw, 110px)', background: 'var(--sec-results)' }}>
           <div style={{ maxWidth: 1000, margin: '0 auto' }}>
             <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 'clamp(26px, 3.4vw, 42px)', letterSpacing: '-0.02em', color: 'var(--ink)', margin: '0 0 18px' }}>
-              Why a UK company serving the UAE
+              Why we price the way we do
             </h2>
             <p style={{ fontFamily: 'var(--font-body)', fontSize: 15, lineHeight: 1.85, color: 'var(--ink-dim)', maxWidth: '68ch', margin: 0 }}>
-              We are UK-registered and we price in pounds sterling, because that is what UK-grade senior work costs
-              — and because our clients are buying a revenue system, not a content calendar. Sophisticated UAE
-              businesses already pay international rates for their lawyers, architects and consultants; they work
-              with us for the same reason: UK-standard strategy and contracts, transparent reporting, and no
-              inflated promises. Our market focus, however, is entirely the UAE — Dubai, Abu Dhabi and Sharjah —
-              where our clients operate and where the systems we build are engineered to win.
+              We are UK-registered and we price in pounds sterling, because that is what senior work costs — and
+              because our clients are buying a revenue system, not a content calendar. Serious businesses already
+              pay international rates for their lawyers, architects and consultants; they work with us for the same
+              reason: rigorous strategy and contracts, transparent reporting, and no inflated promises. We are not
+              tied to one city or one industry — the system is the product, and it is installed wherever the
+              business operates.
             </p>
           </div>
         </section>

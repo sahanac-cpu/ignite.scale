@@ -6,8 +6,8 @@ const ease = [0.22, 1, 0.36, 1]
 
 const LAYERS = [
   { n: '01', h: 'Diagnose', p: 'We map your industry, competitors, offer, lead sources, response gaps and current revenue leaks before touching traffic.', to: '/audit' },
-  { n: '02', h: 'Capture demand', p: 'SEO, Google and paid social are matched to how your buyers actually search and compare in the UAE.', to: '/services/seo-uae' },
-  { n: '03', h: 'Convert intent', p: 'Offer-specific landing pages turn high-intent visitors into calls, WhatsApp enquiries and booked appointments.', to: '/landing-pages-dubai' },
+  { n: '02', h: 'Capture demand', p: 'Paid channels, outbound and referral feed the system with qualified enquiries. SEO is an optional extra layer.', to: '/services/client-acquisition-systems' },
+  { n: '03', h: 'Respond in 3 minutes', p: 'Every lead is contacted within three minutes, 24/7 — qualified, routed and offered a booking before a competitor replies.', to: '/services/speed-to-lead' },
   { n: '04', h: 'Route follow-up', p: 'CRM and WhatsApp automation route every lead, protect response time and keep follow-up moving after the first message.', to: '/services/crm-funnels' },
   { n: '05', h: 'Measure and scale', p: 'Attribution shows which industry page, campaign and follow-up path produced appointments, pipeline and revenue.', to: '/services/reporting-attribution' },
 ]
@@ -21,6 +21,7 @@ const INDUSTRIES = [
   { h: 'Immigration', p: 'Serious applicants filtered from browsers.', to: '/industries/immigration-consultants' },
   { h: 'Private Education', p: 'Enrolment funnels timed to the academic calendar.', to: '/industries/private-education' },
   { h: 'B2B Consultants', p: 'Pipeline that outgrows the founder’s network.', to: '/industries/b2b-consultants' },
+  { h: 'Home Services', p: 'Every after-hours job enquiry answered in three minutes.', to: '/industries/luxury-services' },
 ]
 
 export default function AcquisitionSystem() {
@@ -42,9 +43,9 @@ export default function AcquisitionSystem() {
               The problem isn’t leads. It’s everything <span style={{ fontStyle: 'italic', color: 'var(--accent)' }}>after</span> the lead.
             </h2>
             <p style={{ fontFamily: 'var(--font-body)', fontSize: 'clamp(14.5px, 1.4vw, 16.5px)', lineHeight: 1.85, color: 'var(--ink-dim)', margin: '24px 0 0', maxWidth: '64ch' }}>
-              Most UAE service businesses already generate enquiries. Then the system fails: leads sit unanswered
+              Most service businesses already generate enquiries. Then the system fails: leads sit unanswered
               for hours, WhatsApp messages go to a personal phone, no-shows aren’t rescheduled, and nobody can say
-              which dirham of ad spend produced which booked appointment. Agencies keep selling more traffic into a
+              which unit of ad spend produced which booked appointment. Agencies keep selling more traffic into a
               leaking bucket. We fix the bucket first.
             </p>
           </motion.div>
@@ -82,8 +83,13 @@ export default function AcquisitionSystem() {
             Who we help
           </span>
           <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 'clamp(28px, 4vw, 50px)', letterSpacing: '-0.02em', color: 'var(--ink)', margin: '18px 0 clamp(28px,4vw,44px)' }}>
-            Built for high-value <span style={{ fontStyle: 'italic', color: 'var(--accent)' }}>UAE service businesses</span>
+            Trusted by businesses across <span style={{ fontStyle: 'italic', color: 'var(--accent)' }}>many industries</span>
           </h2>
+          <p style={{ fontFamily: 'var(--font-body)', fontSize: 'clamp(14px, 1.35vw, 16px)', lineHeight: 1.8, color: 'var(--ink-dim)', margin: '-14px 0 clamp(28px,4vw,44px)', maxWidth: '64ch' }}>
+            Clinics, real estate, home services, business setup, immigration, private education and B2B
+            consulting are examples, not a closed list. If your business sells a high-value service and
+            enquiries arrive faster than anyone can answer them, the system applies.
+          </p>
           <div className="acq-ind-grid">
             {INDUSTRIES.map((ind, i) => (
               <motion.div

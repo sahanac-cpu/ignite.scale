@@ -10,7 +10,7 @@ export default function BlogCPLReductionPage() {
     <>
       <SEOMeta
         title={t('How to Cut Ad Cost Per Lead by 60% | Ignite Scale', 'كيف تخفض تكلفة العميل المحتمل بنسبة ٦٠٪ | Ignite Scale')}
-        description={t('Step-by-step framework for reducing CPL 60–80%: landing page optimisation, audience targeting, funnel design, copywriting. Tested on 50+ UAE campaigns.', 'إطار خطوة بخطوة لخفض تكلفة العميل المحتمل بنسبة ٦٠–٨٠٪: تحسين صفحات الهبوط، استهداف الجمهور، تصميم القمعات، كتابة النصوص. مُختبَر على أكثر من ٥٠ حملة في الإمارات.')}
+        description={t('A step-by-step framework for reducing cost per lead: response time, offer, targeting, message match and conversion tracking.', 'إطار خطوة بخطوة لخفض تكلفة العميل المحتمل بنسبة ٦٠–٨٠٪: تحسين صفحات الهبوط، استهداف الجمهور، تصميم القمعات، كتابة النصوص. مُختبَر على أكثر من ٥٠ حملة في الإمارات.')}
         canonical={locale === 'ar' ? 'https://ignite-scale.com/ar/blog/reduce-cost-per-lead' : 'https://ignite-scale.com/blog/reduce-cost-per-lead'}
         locale={locale}
         breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Blog', url: '/blog' }, { name: 'Cut CPL by 60%', url: '/blog/reduce-cost-per-lead' }]}
@@ -25,16 +25,16 @@ export default function BlogCPLReductionPage() {
                 How to Reduce Your Cost Per Lead by 60-80%
               </h1>
               <p style={{ fontSize: 16, lineHeight: 1.8, color: 'rgba(240,210,180,0.75)', margin: '0 0 48px 0' }}>
-                Most UAE brands overpay for leads because they don't optimize the complete funnel. Here's the exact framework we use to cut CPL by 60-80% within 30 days.
+                Most businesses overpay for leads because they optimise the ad account and ignore everything after the click. Here is the framework we work through, in the order that usually matters most.
               </p>
 
               {[
-                { title: '1. Fix Your Landing Page (Impact: 30-40% CPL reduction)', items: [
-                  '• Load time under 2 seconds (test with PageSpeed Insights)',
-                  '• Single, focused CTA above the fold',
-                  '• Match ad copy exactly to landing page headline',
-                  '• Remove navigation menu (distraction)',
-                  '• Add social proof (testimonials, numbers)',
+                { title: '1. Fix Your Response Time (the biggest single lever)', items: [
+                  '• Measure how long a new lead actually waits before anyone replies',
+                  '• Contact every lead within three minutes — not a receipt, a real reply',
+                  '• Cover nights, weekends and holidays: that is when the gap is widest',
+                  '• Reply on the channel the lead used, not the one that suits you',
+                  '• Route each enquiry automatically so nothing waits on someone remembering',
                 ] },
                 { title: '2. Improve Your Offer (Impact: 20-30% reduction)', items: [
                   '• Free audit/consultation > generic lead form',

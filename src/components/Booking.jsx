@@ -19,11 +19,12 @@ function getOptions(t) {
       t('Other', 'أخرى'),
     ],
     LOCATIONS: [
-      t('Dubai', 'دبي'),
-      t('Abu Dhabi', 'أبوظبي'),
-      t('Sharjah', 'الشارقة'),
-      t('Other UAE', 'إمارة أخرى'),
-      t('Outside UAE', 'خارج الإمارات'),
+      t('United Kingdom', 'المملكة المتحدة'),
+      t('Europe', 'أوروبا'),
+      t('North America', 'أمريكا الشمالية'),
+      t('Middle East', 'الشرق الأوسط'),
+      t('Asia Pacific', 'آسيا والمحيط الهادئ'),
+      t('Other', 'أخرى'),
     ],
     REVENUES: [
       t('Pre-revenue / validating offer', 'قبل الإيراد / اختبار العرض'),
@@ -221,7 +222,7 @@ export default function Booking() {
             <h3 className="text-white font-semibold mb-3">{t('Who this is for', 'لمن هذا التدقيق')}</h3>
             <p className="text-white/40 text-xs leading-relaxed">
               {t(
-                'Established UAE service businesses — clinics, real estate, consultancies, education and premium services — with an offer that already sells, a team ready to follow up enquiries and the ambition to build owned pipeline.',
+                'Established service businesses — clinics, real estate, consultancies, education and premium services — with an offer that already sells, a team ready to follow up enquiries and the ambition to build owned pipeline.',
                 'أنشطة خدمية إماراتية قائمة — عيادات وعقارات واستشارات وخدمات مميزة — بإيرادات ٥٠ ألف درهم شهرياً فأكثر، ولديها عرض ناجح وطموح للتوسّع.'
               )}
             </p>
@@ -239,7 +240,7 @@ export default function Booking() {
             <a href="mailto:admin@ignite-scale.com" className="text-white/60 text-sm hover:text-white transition-colors block">
               admin@ignite-scale.com
             </a>
-            <div className="text-white/25 text-xs">{t('UK-founded · Serving the UAE', 'تأسست في المملكة المتحدة · تخدم الإمارات')}</div>
+            <div className="text-white/25 text-xs">{t('UK-founded · Every lead answered in 3 minutes, 24/7', 'تأسست في المملكة المتحدة · رد خلال ٣ دقائق على مدار الساعة')}</div>
           </div>
         </motion.div>
 

@@ -14,8 +14,7 @@ for (const r of ALL) {
 
   const altLinks = `
     <xhtml:link rel="alternate" hreflang="en" href="${en}" />
-    <xhtml:link rel="alternate" hreflang="en-AE" href="${en}" />
-    <xhtml:link rel="alternate" hreflang="ar-AE" href="${ar}" />
+    <xhtml:link rel="alternate" hreflang="ar" href="${ar}" />
     <xhtml:link rel="alternate" hreflang="x-default" href="${en}" />`
 
   entries.push(`  <url>

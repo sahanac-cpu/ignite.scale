@@ -24,7 +24,7 @@ function getSteps(t) {
       num: '02',
       title: t('Content & Campaign Build', 'بناء المحتوى والحملات'),
       desc: t(
-        'We build your full content calendar, design creatives, set up ad campaigns, and optimise your profile for UAE search discovery, all before we go live.',
+        'We install the pipeline, routing rules and the 24/7 three-minute follow-up layer, then build the demand campaigns that feed them — all before we go live.',
         'نضع خارطة المحتوى الشاملة، ونصمّم المواد الإبداعية، ونجهّز الحملات الإعلانية، ونحسّن ملفاتك لاكتشاف البحث في الإمارات، كل ذلك قبل الإطلاق.'
       ),
       detail: t('Content calendar · Ad setup · Profile optimisation', 'تقويم المحتوى · إعداد الإعلانات · تحسين الملفات'),

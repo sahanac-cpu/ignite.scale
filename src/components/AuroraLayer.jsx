@@ -25,11 +25,6 @@ const presets = {
     b: 'radial-gradient(ellipse 45% 40% at 50% 0%,  rgba(124,84,42,0.18)   0%, transparent 50%), radial-gradient(ellipse 40% 35% at 70% 90%, rgba(54,82,60,0.18)    0%, transparent 48%)',
     durA: 7, durB: 10,
   },
-  testimonials: {
-    a: 'radial-gradient(ellipse 70% 60% at 10% 55%, rgba(56,84,62,0.30)  0%, transparent 58%), radial-gradient(ellipse 55% 45% at 90% 35%, rgba(124,100,58,0.24)   0%, transparent 54%)',
-    b: 'radial-gradient(ellipse 48% 42% at 50% 90%, rgba(136,90,46,0.20)   0%, transparent 52%), radial-gradient(ellipse 38% 34% at 25% 10%, rgba(58,86,62,0.18)    0%, transparent 48%)',
-    durA: 8, durB: 11,
-  },
   booking: {
     a: 'radial-gradient(ellipse 75% 60% at 5%  50%, rgba(128,86,44,0.30)   0%, transparent 58%), radial-gradient(ellipse 60% 52% at 95% 60%, rgba(52,80,58,0.32)   0%, transparent 55%)',
     b: 'radial-gradient(ellipse 50% 44% at 50% 5%,  rgba(112,90,50,0.22)   0%, transparent 52%), radial-gradient(ellipse 40% 36% at 60% 95%, rgba(54,82,60,0.20)    0%, transparent 48%)',

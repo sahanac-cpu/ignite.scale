@@ -1,50 +1,50 @@
 [
   {
-    "title": "How Dubai brands should think about WhatsApp marketing in 2026",
-    "slug": "whatsapp-marketing-dubai",
-    "notes": "Cover: WhatsApp Business setup, click-to-WhatsApp Meta ads, template messages, segmentation, automation tools, real CPL benchmarks. ~95% of UAE mobile users have WhatsApp.",
-    "tags": ["WhatsApp marketing", "Dubai marketing", "Conversion"]
+    "title": "Speed to lead: why three minutes decides who wins the booking",
+    "slug": "speed-to-lead-three-minute-rule",
+    "notes": "The core positioning piece. Why response latency beats targeting and creative as a lever, what happens to leads that wait hours, how to measure your own current first-response time, and how to cover nights and weekends without hiring a night shift.",
+    "tags": ["Speed to lead", "Lead response", "Client acquisition"]
   },
   {
-    "title": "The Dubai influencer marketing trap (and how to avoid it)",
-    "slug": "dubai-influencer-marketing-trap",
-    "notes": "Argue against chasing macro influencers. Recommend tiered nano/micro structure. White-listed amplification, ROI measurement, contract structures.",
-    "tags": ["Influencer marketing", "Dubai", "Paid social"]
+    "title": "The after-hours gap: what happens to enquiries that arrive at 9pm",
+    "slug": "after-hours-lead-response",
+    "notes": "Quantify the share of enquiries arriving outside office hours by industry. Cover the cost of Monday-morning replies, automated first response, qualification, and clean human handoff with context.",
+    "tags": ["24/7 response", "Lead response", "Follow-up"]
   },
   {
-    "title": "Why your Dubai e-commerce store is leaking conversions on mobile",
-    "slug": "dubai-ecommerce-mobile-conversion",
-    "notes": "Network conditions in UAE outside central Dubai, LCP/CLS impact on conversion, specific Shopify/Magento fixes, payment friction (Tabby/Postpay/Cash on Delivery patterns).",
-    "tags": ["E-commerce", "Conversion", "Dubai"]
+    "title": "Lead routing: the layer most businesses never build",
+    "slug": "lead-routing-explained",
+    "notes": "One pipeline for every source, source tagging, scoring, round-robin vs skill-based routing, SLAs, and why routing rules beat relying on someone remembering.",
+    "tags": ["Lead routing", "CRM", "Client acquisition"]
   },
   {
-    "title": "Meta Ads playbook for Dubai real estate developers in 2026",
-    "slug": "meta-ads-dubai-real-estate",
-    "notes": "Vertical-specific: how off-plan property campaigns differ from secondary market, lead-gen forms vs WhatsApp, Arabic vs English creative split, sales funnel timing.",
-    "tags": ["Real estate", "Meta Ads", "Dubai"]
+    "title": "Cost per booked appointment: the only acquisition metric that settles arguments",
+    "slug": "cost-per-booked-appointment",
+    "notes": "Why CPL misleads, how to define a booked appointment, feeding offline conversions back to ad platforms, and building source-to-revenue attribution.",
+    "tags": ["Attribution", "Metrics", "Client acquisition"]
   },
   {
-    "title": "The 2026 state of TikTok in the UAE (and what brands should do about it)",
-    "slug": "tiktok-uae-2026",
-    "notes": "Audience composition shifts, ad cost vs Meta, content formats winning, Snap as a complement, creator economy maturity.",
-    "tags": ["TikTok", "UAE", "Paid social"]
+    "title": "When SEO is worth adding, and when it is not",
+    "slug": "when-to-add-seo",
+    "notes": "Frame SEO strictly as an optional additional acquisition and optimisation layer. Cover the conditions that justify it, realistic timelines, and how organic enquiries join the same three-minute follow-up rule.",
+    "tags": ["SEO", "Optional add-on", "Acquisition"]
   },
   {
-    "title": "Conversion rate optimisation for Dubai service businesses",
-    "slug": "cro-dubai-service-businesses",
-    "notes": "Salons, clinics, restaurants, services. Booking flow optimisation, social proof in UAE, WhatsApp vs forms, payment trust signals for Khaleeji audience.",
-    "tags": ["CRO", "Dubai", "Service businesses"]
+    "title": "No-show recovery: the cheapest revenue in your pipeline",
+    "slug": "no-show-recovery",
+    "notes": "Reminder cadence, confirmation patterns, rescheduling sequences, and measuring show rate separately from booking volume.",
+    "tags": ["Show rate", "Follow-up", "Booking"]
   },
   {
-    "title": "How Dubai SMEs should structure their first AED 20,000/month marketing budget",
-    "slug": "dubai-sme-marketing-budget",
-    "notes": "Concrete allocation: paid media, content, tools, agency vs in-house. The mistakes most SMEs make when scaling up from AED 5k/mo to AED 20k/mo.",
-    "tags": ["SME marketing", "Dubai", "Budget"]
+    "title": "Home services: winning the job before the second call-back",
+    "slug": "home-services-lead-response",
+    "notes": "Industry example. Emergency and scheduled job enquiries, why the first responder usually wins, dispatch-aware routing, and out-of-hours cover.",
+    "tags": ["Home services", "Speed to lead", "Industry"]
   },
   {
-    "title": "The Arabic-only landing page test that lifted our client's CPL by 47%",
-    "slug": "arabic-landing-page-test",
-    "notes": "Case-study style. Anonymised real Dubai cosmetic clinic. Test methodology, layout differences, copy differences, what to copy and what not.",
-    "tags": ["Arabic content", "CRO", "Case study"]
+    "title": "Paid ads are an input, not a growth strategy",
+    "slug": "ads-are-an-input",
+    "notes": "Argue the system-over-channel position. What ads can and cannot fix, why more traffic into a leaking funnel makes things worse, and how to sequence the build.",
+    "tags": ["Paid ads", "Client acquisition", "Strategy"]
   }
 ]

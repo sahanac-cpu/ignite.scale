@@ -22,14 +22,10 @@ const AboutPage                 = lazy(() => import('./pages/AboutPage'))
 const ServicesPage              = lazy(() => import('./pages/ServicesPage'))
 const PaidSocialPage            = lazy(() => import('./pages/PaidSocialPage'))
 const ContentCreativePage       = lazy(() => import('./pages/ContentCreativePage'))
-const DubaiMarketingAgencyPage  = lazy(() => import('./pages/DubaiMarketingAgencyPage'))
-const WebDesignPage             = lazy(() => import('./pages/WebDesignPage'))
 const BlogMetaAdsMistakesPage   = lazy(() => import('./pages/BlogMetaAdsMistakesPage'))
 const BlogTikTokVsInstagramPage = lazy(() => import('./pages/BlogTikTokVsInstagramPage'))
 const BlogCPLReductionPage      = lazy(() => import('./pages/BlogCPLReductionPage'))
 const BlogPostPage              = lazy(() => import('./pages/BlogPostPage'))
-const CaseStudyRealEstateDAEPage = lazy(() => import('./pages/CaseStudyRealEstateDAEPage'))
-const CaseStudyCosmeticsPage    = lazy(() => import('./pages/CaseStudyCosmeticsPage'))
 const ResultsPage               = lazy(() => import('./pages/ResultsPage'))
 const ProcessPage               = lazy(() => import('./pages/ProcessPage'))
 const BookingPage               = lazy(() => import('./pages/BookingPage'))
@@ -46,31 +42,45 @@ const ROUTE_DEFS = [
   ['/services', ServicesPage],
   ['/services/paid-social', PaidSocialPage],
   ['/services/creative', ContentCreativePage],
-  ['/dubai-marketing-agency', DubaiMarketingAgencyPage],
-  ['/web-design-dubai', WebDesignPage],
   ['/investment', InvestmentPage],
   ['/about', AboutPage],
   ['/blog/meta-ads-mistakes', BlogMetaAdsMistakesPage],
   ['/blog/tiktok-vs-instagram-ads', BlogTikTokVsInstagramPage],
   ['/blog/reduce-cost-per-lead', BlogCPLReductionPage],
-  ['/case-study/dubai-real-estate-4-8x-roas', CaseStudyRealEstateDAEPage],
-  ['/case-study/dubai-cosmetics-320-leads', CaseStudyCosmeticsPage],
   ['/results', ResultsPage],
   ['/process', ProcessPage],
   ['/audit', BookingPage],
   ['/faq', FAQPage],
 ]
 
-/* Retired URLs → new canonical destinations (mirrors the 301s in vercel.json for client-side nav). */
+/* Retired URLs → new canonical destinations (mirrors the 301s in vercel.json for client-side nav).
+   The geo-targeted keyword pages were retired with the repositioning: every one of them now
+   points at the equivalent system, service or industry page. */
 const REDIRECTS = [
   ['/book', '/audit'],
   ['/services/funnels', '/services/crm-funnels'],
+  ['/services/seo-uae', '/services/seo'],
   ['/tiktok-ads-dubai', '/services/paid-social'],
-  ['/meta-ads-dubai', '/meta-ads-agency-dubai'],
+  ['/meta-ads-dubai', '/services/paid-social'],
+  ['/meta-ads-agency-dubai', '/services/paid-social'],
+  ['/google-ads-agency-dubai', '/services/google-ads'],
+  ['/seo-agency-dubai', '/services/seo'],
+  ['/seo-for-clinics-dubai', '/industries/medical-clinics'],
   ['/clinic-marketing-dubai', '/industries/medical-clinics'],
   ['/aesthetic-clinic-marketing-dubai', '/industries/aesthetic-clinics'],
   ['/dental-clinic-marketing-dubai', '/industries/dental-clinics'],
-  ['/seo-for-clinics-dubai', '/industries/medical-clinics'],
+  ['/crm-funnels-dubai', '/services/crm-funnels'],
+  ['/whatsapp-follow-up-automation-dubai', '/services/speed-to-lead'],
+  ['/lead-generation-agency-dubai', '/services/client-acquisition-systems'],
+  ['/landing-pages-dubai', '/services/client-acquisition-systems'],
+  ['/client-acquisition-system-uae', '/services/client-acquisition-systems'],
+  ['/client-acquisition-system-dubai', '/services/client-acquisition-systems'],
+  ['/real-estate-lead-generation-dubai', '/industries/real-estate'],
+  ['/business-setup-lead-generation-dubai', '/industries/business-setup'],
+  ['/dubai-marketing-agency', '/services/client-acquisition-systems'],
+  ['/web-design-dubai', '/services/client-acquisition-systems'],
+  ['/case-study/dubai-real-estate-4-8x-roas', '/results'],
+  ['/case-study/dubai-cosmetics-320-leads', '/results'],
 ]
 
 /* Minimal loading state matched to the brand. Avoids layout shift while a chunk loads. */
@@ -123,7 +133,7 @@ export default function App() {
               <Route key={`ar${path}`} path={`/ar${path}`} element={<Comp />} />
             ))}
 
-            {/* UAE growth architecture: service hubs, Dubai keyword pages, industry pages (data-driven). */}
+            {/* Growth architecture: service hubs and industry pages (data-driven). */}
             {GROWTH_PAGES.map((p) => (
               <Route key={p.path} path={p.path} element={<GrowthPage path={p.path} />} />
             ))}

@@ -2,42 +2,44 @@ import { useRef, useCallback } from 'react'
 import { motion } from 'framer-motion'
 import { useT } from '../i18n/locale'
 
+/* The metrics the acquisition system is judged on. These are definitions of what we
+   report, not claimed client outcomes — no numbers are attributed to any client here. */
 function getResults(t) {
   return [
     {
       num: '01',
-      headline: t('A launch that sold itself.', 'إطلاقٌ باع نفسه.'),
-      metric: '+247%',
-      label: t('Qualified leads', 'عملاء مؤهلون'),
-      detail: t('2.8× lower cost per lead in 90 days.', '٢.٨× انخفاض في تكلفة العميل خلال ٩٠ يوماً.'),
+      headline: t('The rule we hold ourselves to.', 'القاعدة التي نلتزم بها.'),
+      metric: '3 min',
+      label: t('Speed to lead', 'سرعة الاستجابة'),
+      detail: t('Every lead contacted within three minutes, 24/7 — measured on every enquiry, not sampled.', 'يتم التواصل مع كل عميل خلال ثلاث دقائق على مدار الساعة — يُقاس على كل استفسار.'),
     },
     {
       num: '02',
-      headline: t('Tables booked weeks ahead.', 'طاولات محجوزة قبل أسابيع.'),
-      metric: '4.2×',
-      label: t('Lower cost / reservation', 'تكلفة أقل للحجز'),
-      detail: t('185% more direct booking inquiries.', '١٨٥٪ زيادة في طلبات الحجز المباشر.'),
+      headline: t('Cover for the hours nobody watches.', 'تغطية للساعات التي لا يراقبها أحد.'),
+      metric: '24/7',
+      label: t('Response window', 'نافذة الاستجابة'),
+      detail: t('Nights, weekends and holidays included — a large share of enquiries arrive outside office hours.', 'الليالي وعطلات نهاية الأسبوع والأعياد — نسبة كبيرة من الاستفسارات تصل خارج الدوام.'),
     },
     {
       num: '03',
-      headline: t('Leads that actually convert.', 'عملاء يتحوّلون فعلاً.'),
-      metric: '−61%',
-      label: t('Cost per lead', 'تكلفة العميل'),
-      detail: t('3.2× more qualified leads month-on-month.', '٣.٢× مزيد من العملاء المؤهلين شهرياً.'),
+      headline: t('From enquiry to diary entry.', 'من الاستفسار إلى الموعد.'),
+      metric: 'L→A',
+      label: t('Lead-to-appointment rate', 'معدل التحويل إلى مواعيد'),
+      detail: t('Tracked per source, so channel decisions rest on bookings rather than clicks.', 'يُتتبَّع حسب المصدر لتُبنى قرارات القنوات على الحجوزات لا النقرات.'),
     },
     {
       num: '04',
-      headline: t('Every pound working harder.', 'كل جنيه يعمل بجدّ أكبر.'),
-      metric: '3.9×',
-      label: t('Return on ad spend', 'العائد على الإنفاق'),
-      detail: t('+220% engagement, 57% lower CPL.', '+٢٢٠٪ تفاعل، ٥٧٪ تكلفة أقل.'),
+      headline: t('Booked is not the same as attended.', 'المحجوز ليس كالحاضر.'),
+      metric: 'Show',
+      label: t('Show rate', 'معدل الحضور'),
+      detail: t('Reminder and no-show recovery sequences are measured separately from booking volume.', 'تُقاس تسلسلات التذكير واستعادة المواعيد الفائتة بمعزل عن حجم الحجوزات.'),
     },
     {
       num: '05',
-      headline: t('A calendar full of bookings.', 'جدولٌ مليء بالحجوزات.'),
-      metric: '−68%',
-      label: t('Cost per booking', 'تكلفة الحجز'),
-      detail: t('3.1× more bookings in 90 days.', '٣.١× مزيد من الحجوزات خلال ٩٠ يوماً.'),
+      headline: t('The only number that settles arguments.', 'الرقم الوحيد الذي يحسم النقاش.'),
+      metric: 'CPBA',
+      label: t('Cost per booked appointment', 'تكلفة الموعد المحجوز'),
+      detail: t('Every appointment traced back to the source that produced it, through to attributed revenue.', 'كل موعد يُنسب إلى المصدر الذي أنتجه وصولاً إلى الإيراد المنسوب.'),
     },
   ]
 }
@@ -104,7 +106,7 @@ export default function Results() {
             >
               <span aria-hidden="true" style={{ width: 6, height: 6, background: 'var(--accent)', display: 'inline-block' }} />
               <span style={{ fontFamily: 'var(--font-body)', fontSize: 10, letterSpacing: '0.4em', textTransform: 'uppercase', color: 'var(--ink-dim)', fontWeight: 500 }}>
-                {t('Selected Work', 'أعمال مختارة')}
+                {t('What We Measure', 'ما الذي نقيسه')}
               </span>
             </motion.div>
 
@@ -123,14 +125,14 @@ export default function Results() {
                 margin: 0,
               }}
             >
-              {t('Numbers that don’t ', 'أرقام لا ')}
-              <span style={{ fontStyle: 'italic', color: 'var(--accent)' }}>{t('lie', 'تكذب')}</span>
+              {t('The numbers we ', 'الأرقام التي ')}
+              <span style={{ fontStyle: 'italic', color: 'var(--accent)' }}>{t('report on', 'نقدّمها')}</span>
               {t('.', '.')}
             </motion.h2>
           </div>
 
           <p style={{ fontFamily: 'var(--font-body)', fontSize: 13, color: 'var(--ink-mute)', lineHeight: 1.7, maxWidth: 260 }}>
-            {t('No vanity metrics. Only CPL, ROAS and qualified leads.', 'لا مقاييس استعراضية. فقط تكلفة العميل والعائد والعملاء المؤهلون.')}
+            {t('No vanity metrics, and no borrowed case-study numbers. These are the measures every engagement is reported against.', 'لا مقاييس استعراضية ولا أرقام دراسات حالة مستعارة. هذه هي المقاييس التي يُقاس بها كل تعاون.')}
           </p>
         </div>
 

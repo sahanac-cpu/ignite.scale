@@ -6,8 +6,16 @@ import { useT } from '../i18n/locale'
 function getFaqs(t) {
   return [
     {
-      q: t('Do you work with specific UAE industries?', 'هل تعملون مع قطاعات محددة في الإمارات؟'),
-      a: t('Yes. The core focus is high-value service businesses: aesthetic, dental and medical clinics, real estate, business setup, immigration consulting, private education, luxury services and B2B consultancies. Each industry gets a different journey, offer structure and follow-up path.', 'نعم. نركز على أنشطة الخدمات عالية القيمة: العيادات التجميلية والأسنان والطبية، العقارات، تأسيس الشركات، استشارات الهجرة، التعليم الخاص، الخدمات الفاخرة واستشارات B2B. لكل قطاع رحلة وعرض ومسار متابعة مختلف.'),
+      q: t('How fast is a new lead actually contacted?', 'ما سرعة التواصل مع العميل المحتمل الجديد؟'),
+      a: t('Within three minutes, 24 hours a day, seven days a week — including nights, weekends and public holidays. That is the headline commitment of the system, measured on every enquiry rather than sampled, and reported back to you alongside lead-to-appointment and show rate.', 'خلال ثلاث دقائق، على مدار الساعة طوال أيام الأسبوع — بما في ذلك الليالي وعطلات نهاية الأسبوع والأعياد. هذا هو التزام النظام الأبرز، ويُقاس على كل استفسار لا بالعينة، ويُعرض إلى جانب معدل التحويل إلى مواعيد ومعدل الحضور.'),
+    },
+    {
+      q: t('Is SEO part of the package?', 'هل تحسين البحث جزء من الباقة؟'),
+      a: t('SEO is an optional add-on layer, never the primary service. Where organic search is a genuine source of demand in your market, we add it as an additional acquisition and optimisation layer on top of the system — and organic enquiries are answered under the same three-minute rule.', 'تحسين البحث طبقة إضافية اختيارية وليس الخدمة الأساسية. حين يكون البحث المجاني مصدر طلب حقيقياً في سوقك، نضيفه كطبقة اكتساب وتحسين إضافية فوق النظام — وتُعامل الاستفسارات المجانية بقاعدة الثلاث دقائق نفسها.'),
+    },
+    {
+      q: t('Which industries do you work with?', 'مع أي قطاعات تعملون؟'),
+      a: t('Businesses across many industries — aesthetic, dental and medical clinics, real estate, home services, business setup, immigration consulting, private education, premium services and B2B consultancies are all examples, not a closed list. Each industry gets a different journey, offer structure and follow-up path; the system underneath is the same.', 'أنشطة في قطاعات متعددة — عيادات التجميل والأسنان والعيادات الطبية، والعقارات، والخدمات المنزلية، وتأسيس الشركات، واستشارات الهجرة، والتعليم الخاص، والخدمات المميزة، واستشارات B2B، وهي أمثلة لا قائمة مغلقة. لكل قطاع رحلة وعرض ومسار متابعة مختلف، والنظام الأساسي واحد.'),
     },
     {
       q: t('Why do you not publish package prices?', 'لماذا لا تنشرون أسعار الباقات؟'),
@@ -22,12 +30,12 @@ function getFaqs(t) {
       a: t('Most builds move through diagnostic map, foundation install, launch and validate, then optimise and scale. This keeps traffic, conversion, follow-up and reporting growing in the right order.', 'غالباً نبدأ بخريطة التشخيص ثم تركيب الأساس ثم الإطلاق والتحقق ثم التحسين والتوسع. هذا يجعل الزيارات والتحويل والمتابعة والتقارير تنمو بالترتيب الصحيح.'),
     },
     {
-      q: t('Do we own the CRM, landing pages and data?', 'هل نملك CRM وصفحات الهبوط والبيانات؟'),
-      a: t('Yes. Ad accounts, CRM, landing pages, automations and data stay in your ownership. We build the acquisition infrastructure in your accounts, not a black box you lose later.', 'نعم. حسابات الإعلانات وCRM وصفحات الهبوط والأتمتة والبيانات تبقى ملكاً لك. نبني البنية داخل حساباتك وليس صندوقاً مغلقاً تخسره لاحقاً.'),
+      q: t('Do we own the CRM, automations and data?', 'هل نملك CRM والأتمتة والبيانات؟'),
+      a: t('Yes. Ad accounts, CRM, automations and data stay in your ownership. We build the acquisition infrastructure in your accounts, not a black box you lose later.', 'نعم. حسابات الإعلانات وCRM وصفحات الهبوط والأتمتة والبيانات تبقى ملكاً لك. نبني البنية داخل حساباتك وليس صندوقاً مغلقاً تخسره لاحقاً.'),
     },
     {
-      q: t('Can you support Arabic-speaking UAE audiences?', 'هل تدعمون الجمهور العربي في الإمارات؟'),
-      a: t('Yes where the data and offer justify it. We usually start English-first for premium UAE commercial searches, then add Arabic pages, ads and follow-up where they improve qualified pipeline.', 'نعم عندما تبرر البيانات والعرض ذلك. غالباً نبدأ بالإنجليزية لعمليات البحث التجارية المميزة في الإمارات ثم نضيف العربية حيث تحسن جودة خط الأنابيب.'),
+      q: t('Can you support Arabic-speaking audiences?', 'هل تدعمون الجمهور العربي في الإمارات؟'),
+      a: t('Yes where the data and offer justify it. We usually start English-first for premium commercial searches, then add Arabic pages, ads and follow-up where they improve qualified pipeline.', 'نعم عندما تبرر البيانات والعرض ذلك. غالباً نبدأ بالإنجليزية لعمليات البحث التجارية المميزة في الإمارات ثم نضيف العربية حيث تحسن جودة خط الأنابيب.'),
     },
   ]
 }
@@ -138,7 +146,7 @@ export default function FAQ() {
             </h2>
             <p className="text-white/35 text-sm leading-relaxed max-w-sm md:text-right">
               {t(
-                'Everything UAE businesses ask before building a client acquisition system: industries, stages, ownership, scope and follow-up.',
+                'Everything businesses ask before building a client acquisition system: response speed, industries, stages, ownership, scope and the optional SEO layer.',
                 'كل ما تسأل عنه الشركات في الإمارات قبل بناء نظام اكتساب عملاء: القطاعات والمراحل والملكية والنطاق والمتابعة.'
               )}
             </p>

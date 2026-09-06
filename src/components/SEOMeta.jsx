@@ -95,7 +95,7 @@ export default function SEOMeta({
       '@id': `${SITE}#org`,
       name: BRAND,
       alternateName: ['ignite-scale', 'ignite.scale', 'ignite-scale.com', 'IgniteScale'],
-      description: 'UK-founded client acquisition systems company serving UAE service businesses. We build industry-specific SEO, paid acquisition, landing page, CRM funnel and WhatsApp follow-up infrastructure that turns demand into booked appointments and reportable revenue.',
+      description: 'UK-founded client acquisition systems company working with service businesses across many industries and geographies. We build the lead generation, lead routing, conversion tracking and 24/7 follow-up infrastructure that turns demand into booked appointments and reportable revenue — every lead contacted within three minutes. SEO is available as an optional add-on layer.',
       url: SITE,
       logo: `${SITE}/logo.svg`,
       image: `${SITE}/og-image.jpg`,
@@ -106,33 +106,29 @@ export default function SEOMeta({
         addressLocality: 'London',
         addressCountry: 'GB',
       },
-      areaServed: [
-        { '@type': 'Country', name: 'United Arab Emirates' },
-        { '@type': 'City', name: 'Dubai' },
-        { '@type': 'City', name: 'Abu Dhabi' },
-        { '@type': 'City', name: 'Sharjah' },
-      ],
+      areaServed: { '@type': 'Place', name: 'Worldwide' },
       knowsAbout: [
         'Client acquisition systems',
-        'SEO',
-        'CRM funnels',
-        'WhatsApp follow-up automation',
-        'Google Ads',
-        'Meta Ads',
-        'Landing page conversion optimisation',
+        'Lead generation',
+        'Lead routing',
+        'Speed to lead',
+        '24/7 lead response',
+        'Follow-up automation',
+        'Conversion tracking',
         'Revenue attribution',
+        'SEO (optional add-on)',
       ],
       priceRange: '££££',
       currenciesAccepted: 'GBP',
+      /* Lead response runs around the clock — the opening hours reflect the 24/7 speed-to-lead commitment. */
       openingHoursSpecification: [{
         '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-        opens: '09:00',
-        closes: '18:00',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+        opens: '00:00',
+        closes: '23:59',
       }],
       sameAs: [
         'https://www.linkedin.com/company/119244218',
-        'https://www.trustpilot.com/review/ignite-scale.com',
       ],
     })
 
@@ -143,7 +139,7 @@ export default function SEOMeta({
       description,
       url: absCanonical,
       image: ogImage,
-      inLanguage: locale === 'ar' ? 'ar-AE' : 'en-AE',
+      inLanguage: locale === 'ar' ? 'ar' : 'en',
       isPartOf: { '@type': 'WebSite', name: BRAND, url: SITE },
     })
 
@@ -191,12 +187,7 @@ export default function SEOMeta({
         serviceType: service.serviceType || service.name,
         description: service.description || description,
         provider: { '@id': `${SITE}#org` },
-        areaServed: [
-          { '@type': 'Country', name: 'United Arab Emirates' },
-          { '@type': 'City', name: 'Dubai' },
-          { '@type': 'City', name: 'Abu Dhabi' },
-          { '@type': 'City', name: 'Sharjah' },
-        ],
+        areaServed: { '@type': 'Place', name: 'Worldwide' },
         url: absCanonical,
       })
     } else {

@@ -10,7 +10,6 @@ const ease = [0.22, 1, 0.36, 1]
 
 const GROUP_CRUMB = {
   service: { name: 'Services', url: '/services' },
-  keyword: { name: 'UAE Growth', url: '/client-acquisition-system-uae' },
   industry: { name: 'Industries', url: '/industries/aesthetic-clinics' },
 }
 

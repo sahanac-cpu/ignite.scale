@@ -10,21 +10,21 @@ export default function Footer() {
       title: t('The System', 'النظام'),
       links: [
         { label: t('Client Acquisition Systems', 'أنظمة اكتساب العملاء'), href: `${base}/services/client-acquisition-systems` },
-        { label: t('SEO for UAE Businesses', 'تحسين محركات البحث'), href: `${base}/services/seo-uae` },
+        { label: t('24/7 Speed-to-Lead', 'الاستجابة على مدار الساعة'), href: `${base}/services/speed-to-lead` },
         { label: t('CRM Funnels', 'قمعات CRM'), href: `${base}/services/crm-funnels` },
-        { label: t('WhatsApp Automation', 'أتمتة واتساب'), href: `${base}/services/whatsapp-automation` },
+        { label: t('SEO (optional add-on)', 'تحسين البحث (إضافة اختيارية)'), href: `${base}/services/seo` },
         { label: t('Google Ads', 'إعلانات قوقل'), href: `${base}/services/google-ads` },
         { label: t('Paid Social', 'إعلانات ممولة'), href: `${base}/services/paid-social` },
       ],
     },
     {
-      title: t('UAE Markets', 'أسواق الإمارات'),
+      title: t('Industries', 'القطاعات'),
       links: [
-        { label: t('Clinic Marketing Dubai', 'تسويق العيادات دبي'), href: `${base}/clinic-marketing-dubai` },
-        { label: t('SEO Agency Dubai', 'وكالة SEO دبي'), href: `${base}/seo-agency-dubai` },
-        { label: t('Lead Generation Dubai', 'توليد العملاء دبي'), href: `${base}/lead-generation-agency-dubai` },
-        { label: t('Real Estate Leads Dubai', 'عملاء العقارات دبي'), href: `${base}/real-estate-lead-generation-dubai` },
-        { label: t('Business Setup Leads', 'عملاء تأسيس الشركات'), href: `${base}/business-setup-lead-generation-dubai` },
+        { label: t('Medical Clinics', 'العيادات الطبية'), href: `${base}/industries/medical-clinics` },
+        { label: t('Aesthetic Clinics', 'عيادات التجميل'), href: `${base}/industries/aesthetic-clinics` },
+        { label: t('Real Estate', 'العقارات'), href: `${base}/industries/real-estate` },
+        { label: t('Home & Premium Services', 'الخدمات المنزلية والمميزة'), href: `${base}/industries/luxury-services` },
+        { label: t('B2B Consultants', 'استشارات B2B'), href: `${base}/industries/b2b-consultants` },
       ],
     },
     {
@@ -74,12 +74,15 @@ export default function Footer() {
                   WebkitTextFillColor: 'transparent',
                 }}
               >
-                {t('Ignite?', 'الانطلاق؟')}
-              </em>
+                {/* The question mark is part of the same text node as the word, so it never
+                    gets dropped by the gradient clip or by any per-word animation. */}
+                {t('Scale?', 'التوسّع؟')}
+              </em>{' '}
+              <span className="text-white/35">{t('Not Ignite.', 'لا الانطلاق.')}</span>
             </h3>
             <p className="text-white/25 text-sm mt-4 max-w-xs font-body font-light leading-relaxed">
               {t(
-                'You already know something in your funnel is leaking. Find out exactly where — and what it’s costing you.',
+                'You already know something in your funnel is leaking — usually the hours between an enquiry arriving and someone answering it. Find out exactly where, and what it’s costing you.',
                 'أنت تعلم أن شيئاً ما في قمعك يتسرّب. اكتشف أين بالضبط — وكم يكلّفك.'
               )}
             </p>
@@ -101,12 +104,12 @@ export default function Footer() {
             </div>
             <p className="text-white/25 text-sm leading-relaxed max-w-xs mb-6 font-body font-light">
               {t(
-                'A UK-founded client acquisition systems company serving high-value service businesses across the UAE — Dubai, Abu Dhabi and Sharjah. We build industry-specific SEO, advertising, landing page, CRM and follow-up infrastructure that turns demand into booked appointments and reportable revenue.',
+                'A UK-founded client acquisition systems company working with high-value service businesses across many industries and geographies. We build the lead generation, routing, 24/7 follow-up and attribution infrastructure that turns demand into booked appointments and reportable revenue — every lead contacted within three minutes.',
                 'شركة أنظمة اكتساب عملاء تأسست في المملكة المتحدة وتخدم الأنشطة الخدمية عالية القيمة في الإمارات — دبي وأبوظبي والشارقة. نبني بنية تحسين البحث والإعلانات وصفحات الهبوط وCRM والمتابعة التي تحوّل الطلب إلى مواعيد محجوزة وإيرادات قابلة للقياس.'
               )}
             </p>
             <div className="space-y-2">
-              <div className="label-sm">{t('UK-founded · Serving the UAE', 'تأسست في المملكة المتحدة · تخدم الإمارات')}</div>
+              <div className="label-sm">{t('UK-founded · Every lead answered in 3 minutes, 24/7', 'تأسست في المملكة المتحدة · رد خلال ٣ دقائق على مدار الساعة')}</div>
               <div className="text-white/35 text-sm font-body">{t('Registered in London, UK', 'مسجّلة في لندن، المملكة المتحدة')}</div>
               <a href="mailto:admin@ignite-scale.com" className="text-white/35 text-sm hover:text-accent transition-colors block font-body" style={{ direction: 'ltr' }}>
                 admin@ignite-scale.com
@@ -135,7 +138,7 @@ export default function Footer() {
 
         <div className="pt-8 border-t border-white/[0.05] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="label-sm">
-            {t('© 2026 Ignite Scale. All rights reserved. UK-founded, serving the UAE.', '© ٢٠٢٦ Ignite Scale. جميع الحقوق محفوظة. تأسست في المملكة المتحدة وتخدم الإمارات.')}
+            {t('© 2026 Ignite Scale. All rights reserved.', '© ٢٠٢٦ Ignite Scale. جميع الحقوق محفوظة.')}
           </div>
           <div className="flex items-center gap-5">
             {['Instagram', 'TikTok', 'LinkedIn', 'X'].map((s) => (

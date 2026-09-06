@@ -7,47 +7,58 @@ function getServices(t) {
   return [
     {
       num: '01',
-      title: t('Paid Social & Performance Ads', 'الإعلانات الممولة والأداء'),
-      tagline: 'Meta · TikTok · Snapchat · Google',
+      title: t('24/7 Speed-to-Lead', 'الاستجابة على مدار الساعة'),
+      tagline: t('Every lead · Every channel · Every hour', 'كل عميل · كل قناة · كل ساعة'),
       body: t(
-        'Full-funnel paid campaigns engineered around your CPL and ROAS targets. We architect the audience, the creative, and the bidding strategy, then optimise daily until every pound works harder.',
-        'حملات إعلانية مدفوعة شاملة، مصممة بدقة حول أهداف تكلفة العميل والعائد على الإنفاق. نبني الجمهور والمحتوى الإبداعي واستراتيجية المزايدة، ثم نحسّن يومياً حتى يعمل كل جنيه بكفاءة أكبر.'
+        'The headline feature of the system. Every new lead is contacted within three minutes, 24 hours a day, seven days a week — by WhatsApp, SMS, email or call, whichever channel they used. The sequence qualifies the enquiry, offers a booking slot, sends reminders and recovers no-shows, then hands to a human with full context.',
+        'الميزة الأبرز في النظام. يتم التواصل مع كل عميل محتمل خلال ثلاث دقائق، على مدار الساعة طوال أيام الأسبوع — عبر واتساب أو الرسائل أو البريد أو الاتصال. يؤهّل التسلسل الاستفسار ويعرض موعداً ويرسل التذكيرات ويستعيد المواعيد الفائتة، ثم يسلّم المحادثة لفريقك بكامل السياق.'
       ),
-      metric: t('2–5× avg ROAS', '٢–٥× متوسط العائد'),
-      tags: [t('Meta Ads', 'إعلانات ميتا'), t('TikTok Ads', 'إعلانات تيك توك'), t('A/B Testing', 'اختبار أ/ب'), t('Retargeting', 'إعادة الاستهداف')],
+      metric: t('3 min · 24/7', '٣ دقائق · على مدار الساعة'),
+      tags: [t('3-Minute Rule', 'قاعدة الثلاث دقائق'), t('Out-of-Hours Cover', 'تغطية خارج الدوام'), t('Qualification', 'التأهيل'), t('No-Show Recovery', 'استعادة المواعيد')],
     },
     {
       num: '02',
-      title: t('Content Creation & Creative Strategy', 'إنتاج المحتوى والاستراتيجية الإبداعية'),
-      tagline: t('Video · Photography · Copy', 'فيديو · تصوير · نصوص'),
+      title: t('Lead Capture & Routing', 'التقاط العملاء وتوجيههم'),
+      tagline: t('One pipeline for every source', 'خط أنابيب واحد لكل المصادر'),
       body: t(
-        "Scroll-stopping content built for the UAE's high-intent audience. Our in-house creative team produces UGC-style video, luxury editorial photography, and data-backed copy that converts.",
-        'محتوى يوقف التمرير، مصمَّم لجمهور لندن عالي النية. يُنتج فريقنا الإبداعي الداخلي فيديوهات على نمط محتوى المستخدم، وتصويراً تحريرياً فاخراً، ونصوصاً مدعومة بالبيانات تحوّل المشاهدات إلى عملاء.'
+        'Every enquiry — web form, ad lead form, WhatsApp, phone call, referral — lands in one CRM pipeline, tagged by origin and scored. Routing rules send each lead to the right person or sequence immediately, so nothing depends on someone remembering.',
+        'كل استفسار — نموذج الموقع أو الإعلانات أو واتساب أو مكالمة أو توصية — يصل إلى خط أنابيب CRM واحد، موسوماً بمصدره ومصنّفاً. قواعد التوجيه ترسل كل عميل إلى الشخص أو التسلسل الصحيح فوراً، دون الاعتماد على الذاكرة.'
       ),
-      metric: t('3–5× engagement lift', '٣–٥× ارتفاع التفاعل'),
-      tags: [t('UGC Video', 'فيديو المستخدم'), t('Reels', 'ريلز'), t('Ad Creatives', 'محتوى إعلاني'), t('Copywriting', 'كتابة المحتوى')],
+      metric: t('One pipeline', 'خط أنابيب واحد'),
+      tags: [t('CRM Pipeline', 'خط أنابيب CRM'), t('Lead Routing', 'توجيه العملاء'), t('Qualification', 'التأهيل'), t('Source Tagging', 'وسم المصدر')],
     },
     {
       num: '03',
-      title: t('Community Growth & Management', 'إدارة المجتمعات ونموّها'),
-      tagline: 'Instagram · LinkedIn · TikTok',
+      title: t('Demand Generation', 'توليد الطلب'),
+      tagline: t('Paid ads are one input, not the product', 'الإعلانات مدخل واحد وليست المنتج'),
       body: t(
-        "Daily channel management, proactive community building, and influencer co-ordination. We turn your brand's social presence into a trust-building engine that warms leads before they ever reach your inbox.",
-        'إدارة يومية للقنوات، وبناء استباقي للمجتمع، وتنسيق مع المؤثرين. نحوّل حضور علامتك التجارية على المنصات الاجتماعية إلى محرك بناء ثقة يهيّئ العملاء المحتملين قبل وصولهم إلى بريدك.'
+        'Ads on Google, Meta and other channels are one of several inputs that feed the acquisition system, alongside outbound, referral and organic sources. We run them against cost per booked appointment rather than impressions — but the system, not the channel, is what we are building.',
+        'الإعلانات على قوقل وميتا وغيرها هي أحد المدخلات التي تغذي نظام الاكتساب، إلى جانب التواصل الخارجي والتوصيات والقنوات المجانية. ندير الإعلانات وفق تكلفة الموعد المحجوز لا الانطباعات — لكن ما نبنيه هو النظام لا القناة.'
       ),
-      metric: t('+180% qualified reach', '+١٨٠٪ وصول مؤهَّل'),
-      tags: [t('Channel Management', 'إدارة القنوات'), t('Influencer Outreach', 'التواصل مع المؤثرين'), t('Posting Strategy', 'استراتيجية النشر')],
+      metric: t('Cost per booked appointment', 'تكلفة الموعد المحجوز'),
+      tags: [t('Google Ads', 'إعلانات قوقل'), t('Meta Ads', 'إعلانات ميتا'), t('Outbound', 'التواصل الخارجي'), t('Offer Testing', 'اختبار العروض')],
     },
     {
       num: '04',
-      title: t('Funnel Design & Landing Pages', 'تصميم القمعات وصفحات الهبوط'),
-      tagline: t('Conversion-Optimised Web Experiences', 'تجارب ويب مُحسَّنة للتحويل'),
+      title: t('Tracking & Revenue Attribution', 'التتبّع ونسب الإيرادات'),
+      tagline: t('Source → lead → appointment → revenue', 'المصدر ← العميل ← الموعد ← الإيراد'),
       body: t(
-        "High-converting landing pages and lead funnels designed for the UAE's most competitive niches — real estate, hospitality, luxury retail, and professional services. CRO baked in from day one.",
-        'صفحات هبوط وقمعات تحويل عالية الأداء، مصممة لأكثر قطاعات لندن تنافسية: العقارات، الضيافة، التجزئة الفاخرة، والخدمات المهنية. تحسين التحويل مدمج من اليوم الأول.'
+        'Every booked appointment is traced back to the source that produced it, so channel decisions rest on revenue rather than opinion. Dashboards show response time against the three-minute rule, lead-to-appointment rate, show rate and pipeline value by source.',
+        'كل موعد محجوز يُنسب إلى المصدر الذي أنتجه، لتُبنى قرارات القنوات على الإيراد لا الرأي. تعرض اللوحات زمن الاستجابة مقارنةً بقاعدة الثلاث دقائق، ومعدل التحويل إلى مواعيد، ومعدل الحضور، وقيمة خط الأنابيب حسب المصدر.'
       ),
-      metric: t('60%+ CPL reduction', '+٦٠٪ خفض تكلفة العميل'),
-      tags: [t('Landing Pages', 'صفحات هبوط'), t('CRO', 'تحسين التحويل'), t('Lead Funnels', 'قمعات تحويل'), t('Analytics', 'تحليلات')],
+      metric: t('Attributed revenue', 'إيراد منسوب'),
+      tags: [t('Attribution', 'النسب'), t('Dashboards', 'لوحات المتابعة'), t('Offline Conversions', 'تحويلات خارج الإنترنت'), t('Reporting', 'التقارير')],
+    },
+    {
+      num: '05',
+      title: t('SEO — Optional Add-On', 'تحسين البحث — إضافة اختيارية'),
+      tagline: t('An extra acquisition and optimisation layer', 'طبقة اكتساب وتحسين إضافية'),
+      body: t(
+        'SEO is never the primary service. Where organic search is a genuine source of demand in your market, it can be added on top of the system as an additional acquisition and optimisation layer — with organic enquiries answered by the same three-minute rule.',
+        'تحسين البحث ليس الخدمة الأساسية أبداً. حين يكون البحث المجاني مصدر طلب حقيقياً في سوقك، يمكن إضافته فوق النظام كطبقة اكتساب وتحسين إضافية — مع الرد على الاستفسارات المجانية بالقاعدة نفسها: ثلاث دقائق.'
+      ),
+      metric: t('Optional layer', 'طبقة اختيارية'),
+      tags: [t('Technical SEO', 'تحسين تقني'), t('Commercial Keywords', 'كلمات تجارية'), t('AI Search (AEO)', 'بحث الذكاء الاصطناعي'), t('Local Visibility', 'الحضور المحلي')],
     },
   ]
 }
@@ -259,7 +270,7 @@ export default function Services() {
             lineHeight: 1.1,
             margin: 0,
           }}>
-            {t('Services built for', 'خدمات مصمَّمة لـ')}<br />
+            {t('A system built for', 'نظام مصمَّم لـ')}<br />
             <span style={{
               background: 'linear-gradient(135deg, #A8895A 0%, #C9A96E 100%)',
               WebkitBackgroundClip: 'text',

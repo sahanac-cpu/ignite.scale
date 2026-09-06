@@ -18,7 +18,7 @@ const RESPONSES = {
     opts: ['Book a Client Acquisition Audit', 'What do you actually build?'],
   },
   services: {
-    text: "We install client acquisition systems for UAE service businesses — five connected layers:\n\n🔍 SEO built for UAE commercial searches\n🎯 Paid acquisition (Google + Meta)\n📄 Landing pages engineered per offer\n📇 CRM funnels holding every lead\n💬 WhatsApp follow-up that answers in under 60 seconds\n\nEverything is measured in booked appointments and attributed revenue.",
+    text: "We install client acquisition systems for service businesses — five connected layers:\n\n🎯 Demand: paid, outbound and referral channels feeding the system\n📇 Capture: a CRM pipeline holding every lead\n🔀 Routing: every enquiry qualified and sent to the right place\n⏱️ 24/7 follow-up: every lead contacted within 3 minutes, any hour\n📊 Measurement: booked appointments and attributed revenue\n\nSEO is available as an optional extra acquisition layer.",
     opts: ['How are engagements staged?', 'Book a Client Acquisition Audit'],
   },
   book: {
@@ -27,7 +27,7 @@ const RESPONSES = {
     opts: [],
   },
   location: {
-    text: "Ignite Scale is UK-founded and registered in London — and our market focus is entirely the UAE. We build acquisition systems for businesses in Dubai, Abu Dhabi and Sharjah, working remotely with structured onboarding and live reporting.",
+    text: "Ignite Scale is UK-founded and registered in London, and we work with businesses across multiple industries and geographies — remotely, with structured onboarding and live reporting.",
     opts: ['Book a Client Acquisition Audit', 'Why GBP pricing?'],
   },
   gbp: {
@@ -184,7 +184,7 @@ export default function Chatbot() {
 
             {/* Footer */}
             <div className="px-4 py-3 border-t border-white/[0.05] flex items-center justify-between">
-              <span className="text-[10px] text-white/15 uppercase tracking-[0.2em]">ignite.scale · UK-founded · UAE-focused</span>
+              <span className="text-[10px] text-white/15 uppercase tracking-[0.2em]">ignite.scale · UK-founded · industry-focused</span>
               <a
                 href="#booking"
                 onClick={() => setOpen(false)}
