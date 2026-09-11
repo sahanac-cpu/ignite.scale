@@ -20,11 +20,6 @@ const GrowthPage                = lazy(() => import('./pages/GrowthPage'))
 const InvestmentPage            = lazy(() => import('./pages/InvestmentPage'))
 const AboutPage                 = lazy(() => import('./pages/AboutPage'))
 const ServicesPage              = lazy(() => import('./pages/ServicesPage'))
-const PaidSocialPage            = lazy(() => import('./pages/PaidSocialPage'))
-const ContentCreativePage       = lazy(() => import('./pages/ContentCreativePage'))
-const BlogMetaAdsMistakesPage   = lazy(() => import('./pages/BlogMetaAdsMistakesPage'))
-const BlogTikTokVsInstagramPage = lazy(() => import('./pages/BlogTikTokVsInstagramPage'))
-const BlogCPLReductionPage      = lazy(() => import('./pages/BlogCPLReductionPage'))
 const BlogPostPage              = lazy(() => import('./pages/BlogPostPage'))
 const ResultsPage               = lazy(() => import('./pages/ResultsPage'))
 const ProcessPage               = lazy(() => import('./pages/ProcessPage'))
@@ -40,17 +35,13 @@ const ROUTE_DEFS = [
   ['/terms', TermsPage],
   ['/cookies', CookiesPage],
   ['/services', ServicesPage],
-  ['/services/paid-social', PaidSocialPage],
-  ['/services/creative', ContentCreativePage],
   ['/investment', InvestmentPage],
   ['/about', AboutPage],
-  ['/blog/meta-ads-mistakes', BlogMetaAdsMistakesPage],
-  ['/blog/tiktok-vs-instagram-ads', BlogTikTokVsInstagramPage],
-  ['/blog/reduce-cost-per-lead', BlogCPLReductionPage],
   ['/results', ResultsPage],
   ['/process', ProcessPage],
   ['/audit', BookingPage],
   ['/faq', FAQPage],
+  /* ['/pricing', PricingPage], — wired once src/pages/PricingPage.jsx lands. */
 ]
 
 /* Retired URLs → new canonical destinations (mirrors the 301s in vercel.json for client-side nav).
@@ -58,12 +49,20 @@ const ROUTE_DEFS = [
    points at the equivalent system, service or industry page. */
 const REDIRECTS = [
   ['/book', '/audit'],
+  /* Advertising was retired as a service: the ad-service pages and the ad-tactic blog
+     posts now point at the system pages that replaced them. */
+  ['/services/paid-social', '/services/client-acquisition-systems'],
+  ['/services/google-ads', '/services/client-acquisition-systems'],
+  ['/services/creative', '/services/client-acquisition-systems'],
+  ['/blog/meta-ads-mistakes', '/services/client-acquisition-systems'],
+  ['/blog/tiktok-vs-instagram-ads', '/services/client-acquisition-systems'],
+  ['/blog/reduce-cost-per-lead', '/services/speed-to-lead'],
   ['/services/funnels', '/services/crm-funnels'],
   ['/services/seo-uae', '/services/seo'],
-  ['/tiktok-ads-dubai', '/services/paid-social'],
-  ['/meta-ads-dubai', '/services/paid-social'],
-  ['/meta-ads-agency-dubai', '/services/paid-social'],
-  ['/google-ads-agency-dubai', '/services/google-ads'],
+  ['/tiktok-ads-dubai', '/services/client-acquisition-systems'],
+  ['/meta-ads-dubai', '/services/client-acquisition-systems'],
+  ['/meta-ads-agency-dubai', '/services/client-acquisition-systems'],
+  ['/google-ads-agency-dubai', '/services/client-acquisition-systems'],
   ['/seo-agency-dubai', '/services/seo'],
   ['/seo-for-clinics-dubai', '/industries/medical-clinics'],
   ['/clinic-marketing-dubai', '/industries/medical-clinics'],
