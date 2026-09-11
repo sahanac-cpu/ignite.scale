@@ -37,11 +37,11 @@ export default function HomePage() {
       <SEOMeta
         title={t(
           'Client Acquisition Systems — 24/7 Speed-to-Lead | Ignite Scale',
-          'أنظمة اكتساب العملاء لأنشطة الإمارات | Ignite Scale'
+          'أنظمة اكتساب العملاء — استجابة على مدار الساعة | Ignite Scale'
         )}
         description={t(
-          'Ignite Scale builds client acquisition systems for businesses across many industries: lead generation, lead routing, conversion tracking and 24/7 follow-up — every lead contacted within three minutes. Optional SEO add-on layer.',
-          'تبني Ignite Scale أنظمة تحسين البحث والإعلانات وقمعات CRM ومتابعة واتساب التي تحوّل الطلب في الإمارات إلى مواعيد محجوزة وإيرادات قابلة للتتبّع. معايير بريطانية وتسعير بالجنيه الإسترليني.'
+          'Ignite Scale installs 24/7 speed-to-lead systems with SEO for businesses across many industries: lead capture into one CRM, a first call within three minutes, scripted qualification, booking or handoff, and SEO on your priority pages.',
+          'تُركّب Ignite Scale أنظمة استجابة على مدار الساعة مع تحسين البحث للأنشطة في قطاعات متعددة: التقاط العملاء في CRM واحد، واتصال أول خلال ثلاث دقائق، وتأهيل بنص معتمد، وحجز أو تسليم، وتحسين صفحاتك ذات الأولوية.'
         )}
         canonical={canonical}
         locale={locale}

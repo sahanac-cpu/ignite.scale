@@ -10,8 +10,8 @@ export default function ServicesPage() {
   return (
     <>
       <SEOMeta
-        title={t('Digital Marketing Services | Ignite Scale', 'خدمات التسويق الرقمي في الإمارات | Ignite Scale')}
-        description={t('Paid social on Meta, TikTok and Google, conversion websites, lead generation and creative production for growing businesses. Book a free consultation.', 'إعلانات ممولة على ميتا وتيك توك وجوجل، مواقع تحويلية، توليد عملاء محتملين، وإنتاج إبداعي لعلامات الإمارات. احجز استشارة مجانية.')}
+        title={t('What We Build — Speed-to-Lead & SEO | Ignite Scale', 'ما نبنيه — الاستجابة السريعة وتحسين البحث | Ignite Scale')}
+        description={t('What the system installs: 24/7 speed-to-lead calling within three minutes, lead capture and routing in one CRM, scripted qualification, tracking and attribution, and SEO on your priority pages.', 'ما يركّبه النظام: اتصال خلال ثلاث دقائق على مدار الساعة، والتقاط العملاء وتوجيههم في CRM واحد، وتأهيل بنص معتمد، وتتبّع ونسب الإيرادات، وتحسين البحث لصفحاتك ذات الأولوية.')}
         canonical={locale === 'ar' ? 'https://ignite-scale.com/ar/services' : 'https://ignite-scale.com/services'}
         locale={locale}
         breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Services', url: '/services' }]}

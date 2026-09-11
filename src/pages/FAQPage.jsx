@@ -11,7 +11,7 @@ export default function FAQPage() {
     <>
       <SEOMeta
         title={t('Client Acquisition FAQ | Ignite Scale', 'أسئلة شائعة حول اكتساب العملاء | Ignite Scale')}
-        description={t('Answers to the most common questions growing businesses ask before building a client acquisition system with Ignite Scale: industries, stages, ownership, scope, CRM and follow-up.', 'إجابات لأكثر الأسئلة التي تطرحها شركات الإمارات قبل بناء نظام اكتساب عملاء مع Ignite Scale: القطاعات والمراحل والملكية والنطاق وCRM والمتابعة.')}
+        description={t('Answers to the most common questions businesses ask before installing the system with Ignite Scale: response speed, industries, what SEO covers, ownership, scope and cost.', 'إجابات لأكثر الأسئلة التي تطرحها الشركات قبل تركيب النظام مع Ignite Scale: سرعة الاستجابة والقطاعات وما يغطيه تحسين البحث والملكية والنطاق والتكلفة.')}
         canonical={locale === 'ar' ? 'https://ignite-scale.com/ar/faq' : 'https://ignite-scale.com/faq'}
         locale={locale}
         breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'FAQ', url: '/faq' }]}

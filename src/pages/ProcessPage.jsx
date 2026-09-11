@@ -10,8 +10,8 @@ export default function ProcessPage() {
   return (
     <>
       <SEOMeta
-        title={t('Our Growth Process for Growing Businesses | Ignite Scale', 'عمليتنا للنمو في علامات الإمارات | Ignite Scale')}
-        description={t('Our 4-step growth process: strategy discovery, content and campaign build, launch and optimise, then scale. Transparent and data-driven.', 'عمليتنا للنمو في ٤ خطوات: استكشاف الاستراتيجية، بناء المحتوى والحملات، الإطلاق والتحسين، ثم التوسّع. شفّافة ومدفوعة بالبيانات.')}
+        title={t('How It Works — Capture, Respond, Qualify, Book, Optimise | Ignite Scale', 'كيف يعمل — التقاط واستجابة وتأهيل وحجز وتحسين | Ignite Scale')}
+        description={t('The five steps of the system: enquiries captured in one CRM, a first call within three minutes 24/7, scripted qualification, booking or handoff, then ongoing optimisation of calls, outcomes and search performance.', 'خطوات النظام الخمس: التقاط الاستفسارات في CRM واحد، واتصال أول خلال ثلاث دقائق على مدار الساعة، وتأهيل بنص معتمد، وحجز أو تسليم، ثم تحسين مستمر للمكالمات والنتائج وأداء البحث.')}
         canonical={locale === 'ar' ? 'https://ignite-scale.com/ar/process' : 'https://ignite-scale.com/process'}
         locale={locale}
         breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Process', url: '/process' }]}

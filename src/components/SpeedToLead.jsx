@@ -15,7 +15,7 @@ export default function SpeedToLead() {
       n: '01',
       h: t('Three minutes, every time', 'ثلاث دقائق في كل مرة'),
       p: t(
-        'Every new lead gets a useful first response within three minutes of arriving — not a receipt, an actual reply that qualifies and offers a booking slot.',
+        'Every valid new enquiry gets a first call within three minutes of arriving — not an automated receipt, a real first contact that qualifies and offers a booking slot.',
         'كل عميل محتمل يتلقى رداً مفيداً خلال ثلاث دقائق من وصوله — ليس إشعار استلام، بل رد فعلي يؤهّل ويعرض موعداً.'
       ),
     },
@@ -31,8 +31,8 @@ export default function SpeedToLead() {
       n: '03',
       h: t('Every channel the lead used', 'كل قناة استخدمها العميل'),
       p: t(
-        'WhatsApp, SMS, email, web form, ad lead form or phone. The response goes back on the channel the lead chose, logged against the record in your CRM.',
-        'واتساب أو الرسائل أو البريد أو نموذج الموقع أو نموذج الإعلان أو الهاتف. يعود الرد على القناة التي اختارها العميل، ويُسجَّل في CRM.'
+        'WhatsApp, SMS, email, web form or phone. The response goes back on the channel the lead chose, logged against the record in your CRM.',
+        'واتساب أو الرسائل أو البريد أو نموذج الموقع أو الهاتف. يعود الرد على القناة التي اختارها العميل، ويُسجَّل في CRM.'
       ),
     },
     {
