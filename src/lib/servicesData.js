@@ -9,7 +9,7 @@ export function getServices(t) {
       title: t('Diagnostic Map', 'خريطة التشخيص'),
       short: t('We identify your industry demand, competitors, funnel leaks, response gaps and fastest route to booked appointments.', 'نحدد طلب القطاع والمنافسين وتسريبات القمع وفجوات الاستجابة وأسرع طريق للمواعيد المحجوزة.'),
       lede: t('A diagnostic map shows where demand exists, where your website loses it, where follow-up breaks, and what to build first.', 'خريطة التشخيص توضح أين يوجد الطلب وأين يضيع داخل الموقع والمتابعة وما يجب بناؤه أولاً.'),
-      points: [t('Competitor visibility snapshot', 'لقطة حضور المنافسين'), t('Current funnel and CRM review', 'مراجعة القمع ونظام CRM'), t('Industry-specific 90-day roadmap', 'خارطة ٩٠ يوماً حسب القطاع')],
+      points: [t('Competitor visibility snapshot', 'لقطة حضور المنافسين'), t('Current funnel and CRM review', 'مراجعة القمع ونظام CRM'), t('Confirmed implementation scope', 'نطاق التنفيذ المؤكَّد')],
       metric: '90d',
       metricLabel: t('Build plan', 'خطة البناء'),
     },
