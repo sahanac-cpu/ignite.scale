@@ -231,3 +231,21 @@
     .hero-desc-pc     { display: flex; }
   }
 }
+/* ─── Accessibility: visible keyboard focus + reduced motion ───
+   Focus rings use the existing gold accent so they read as part of the brand.
+   Framer Motion animations are handled by <MotionConfig reducedMotion="user"> in App.jsx. */
+:where(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid rgba(201, 169, 110, 0.85);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

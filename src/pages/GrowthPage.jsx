@@ -165,8 +165,8 @@ export default function GrowthPage({ path }) {
               Find out where your acquisition system is <span style={{ fontStyle: 'italic', color: 'var(--accent)' }}>leaking</span>.
             </h2>
             <p style={{ fontFamily: 'var(--font-body)', fontSize: 15, lineHeight: 1.8, color: 'var(--ink-dim)', margin: '22px auto 34px', maxWidth: '52ch' }}>
-              In 45 minutes we map your current funnel, show you where leads are being lost, and give you a
-              prioritised 90-day plan — whether or not we work together. Limited to six audits per month.
+              We map the current process, identify the response gaps and confirm the right implementation
+              scope — and the map is yours whether or not we work together.
             </p>
             <Link to={`${base}${AUDIT_PATH}`} className="btn-primary" data-cursor="hover" style={{ fontSize: 12, padding: '16px 38px', textDecoration: 'none', display: 'inline-block', fontWeight: 600, letterSpacing: '0.05em' }}>
               {cta}

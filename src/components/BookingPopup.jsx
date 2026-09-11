@@ -112,7 +112,7 @@ export default function BookingPopup() {
               color: 'var(--ink-dim)', margin: '0 0 26px', maxWidth: '40ch',
             }}>
               {t(
-                'A 45-minute diagnostic of your acquisition funnel: where leads are lost, what it costs you, and the 90-day plan to fix it — yours to keep either way.',
+                'A diagnostic of your enquiry routes and response times: where leads are lost, what it costs you, and the scope needed to fix it — yours to keep either way.',
                 'تشخيص لمدة ٤٥ دقيقة لقمع اكتساب العملاء لديك: أين يضيع العملاء، وكم يكلّفك ذلك، وخطة ٩٠ يوماً للإصلاح — تحتفظ بها في كل الأحوال.'
               )}
             </p>

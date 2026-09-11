@@ -1,5 +1,6 @@
 import { lazy, Suspense } from 'react'
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
+import { MotionConfig } from 'framer-motion'
 import { GROWTH_PAGES } from './lib/growthPages'
 import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/react'
@@ -115,6 +116,8 @@ function RouteLoader() {
 export default function App() {
   return (
     <BrowserRouter>
+      {/* reducedMotion="user" makes every framer-motion animation respect the OS setting. */}
+      <MotionConfig reducedMotion="user">
       <ScrollToTop />
       <Preloader />
       <Cursor />
@@ -163,6 +166,7 @@ export default function App() {
       </div>
       <Analytics />
       <SpeedInsights />
+      </MotionConfig>
     </BrowserRouter>
   )
 }

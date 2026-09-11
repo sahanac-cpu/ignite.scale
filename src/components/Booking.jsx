@@ -172,7 +172,7 @@ export default function Booking() {
       >
         <div className="flex items-center gap-4 mb-5">
           <span className="w-8 h-px bg-accent" />
-          <span className="text-accent text-[10px] font-medium tracking-[0.4em] uppercase">{t('Six audits per month', 'ستة تدقيقات شهرياً')}</span>
+          <span className="text-accent text-[10px] font-medium tracking-[0.4em] uppercase">{t('Limited audit slots', 'مواعيد تدقيق محدودة')}</span>
         </div>
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <h2
@@ -185,7 +185,7 @@ export default function Booking() {
           </h2>
           <p className="text-white/35 text-sm leading-relaxed max-w-sm md:text-right">
             {t(
-              'A 45-minute diagnostic of your funnel — where leads come from, where they die, and the 90-day plan to fix it. You keep the roadmap whether or not we work together.',
+              'A diagnostic of your enquiry routes and response times — where leads come from, how long a first response actually takes, and the scope needed to fix it. You keep the map whether or not we work together.',
               'تشخيص لمدة ٤٥ دقيقة لقمعك التسويقي — من أين يأتي العملاء، وأين يضيعون، وخطة ٩٠ يوماً لإصلاح ذلك. تحتفظ بخارطة الطريق سواء عملنا معاً أم لا.'
             )}
           </p>
