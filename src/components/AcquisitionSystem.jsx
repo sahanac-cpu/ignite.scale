@@ -5,11 +5,11 @@ import { useT } from '../i18n/locale'
 const ease = [0.22, 1, 0.36, 1]
 
 const LAYERS = [
-  { n: '01', h: 'Diagnose', p: 'We map your industry, competitors, offer, lead sources, response gaps and current revenue leaks before touching traffic.', to: '/audit' },
-  { n: '02', h: 'Capture demand', p: 'The channels that feed the system — outbound, referral, partnerships and organic — bring qualified enquiries in. SEO is an optional extra layer.', to: '/services/client-acquisition-systems' },
-  { n: '03', h: 'Respond in 3 minutes', p: 'Every lead is contacted within three minutes, 24/7 — qualified, routed and offered a booking before a competitor replies.', to: '/services/speed-to-lead' },
-  { n: '04', h: 'Route follow-up', p: 'CRM and WhatsApp automation route every lead, protect response time and keep follow-up moving after the first message.', to: '/services/crm-funnels' },
-  { n: '05', h: 'Measure and scale', p: 'Attribution shows which industry page, source and follow-up path produced appointments, pipeline and revenue.', to: '/services/reporting-attribution' },
+  { n: '01', h: 'Capture', p: 'Forms, message sources and every other approved enquiry route feed one CRM, each lead tagged with the source that produced it.', to: '/services/crm-funnels' },
+  { n: '02', h: 'Respond', p: 'The system calls every valid new enquiry within three minutes, 24/7 — including nights, weekends and public holidays.', to: '/services/speed-to-lead' },
+  { n: '03', h: 'Qualify', p: 'Your approved script guides the first conversation and records every answer against the lead in the CRM.', to: '/services/speed-to-lead' },
+  { n: '04', h: 'Book', p: 'Qualified prospects are booked or handed to the right next step with full context, then held by one permission-based follow-up sequence.', to: '/services/crm-funnels' },
+  { n: '05', h: 'Optimise', p: 'Calls, outcomes, source data and search performance stay visible — with SEO review of the included priority pages.', to: '/services/reporting-attribution' },
 ]
 
 const INDUSTRIES = [
@@ -52,7 +52,7 @@ export default function AcquisitionSystem() {
 
           <div style={{ marginTop: 'clamp(48px, 6vw, 72px)' }}>
             <span style={{ fontFamily: 'var(--font-body)', fontSize: 10, letterSpacing: '0.4em', textTransform: 'uppercase', color: 'var(--ink-dim)', fontWeight: 500 }}>
-              Your journey · five build stages
+              How it works · capture, respond, qualify, book, optimise
             </span>
             <div style={{ marginTop: 22, borderTop: '1px solid var(--line)' }}>
               {LAYERS.map((l, i) => (
@@ -70,7 +70,7 @@ export default function AcquisitionSystem() {
               ))}
             </div>
             <p style={{ fontFamily: 'var(--font-body)', fontSize: 13.5, lineHeight: 1.8, color: 'var(--ink-mute)', margin: '20px 0 0', maxWidth: '58ch' }}>
-              Every click takes prospects to the next decision, not a dead-end service page. That is why we build by stage and by industry.
+              Every step links to the part of the system that carries it, so you can see exactly what is installed and what it is measured on.
             </p>
           </div>
         </div>

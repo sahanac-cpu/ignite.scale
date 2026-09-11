@@ -7,61 +7,75 @@ function getSteps(t) {
   return [
     {
       num: '01',
-      title: t('Free Strategy Discovery', 'استكشاف استراتيجي مجاني'),
+      title: t('Capture', 'الالتقاط'),
       desc: t(
-        'A 45-minute deep-dive into your brand, audience, and goals. We audit your current social presence, analyse your top competitors, and map a custom growth strategy. No obligation.',
-        'جلسة معمَّقة مدتها ٤٥ دقيقة في علامتك التجارية وجمهورك وأهدافك. نراجع حضورك الحالي على المنصات الاجتماعية، ونحلّل أقوى منافسيك، ونرسم استراتيجية نمو مخصَّصة. دون أي التزام.'
+        'Forms, message sources and every other approved enquiry route feed one CRM, so nothing arrives somewhere nobody is watching. Each lead is tagged with the source that produced it the moment it lands.',
+        'النماذج وقنوات الرسائل وكل مسار استفسار معتمد تصل إلى نظام CRM واحد، فلا يصل أي عميل محتمل إلى مكان لا يراقبه أحد. يُوسم كل عميل بمصدره لحظة وصوله.'
       ),
-      detail: t('Competitor audit · Brand analysis · Growth roadmap', 'مراجعة المنافسين · تحليل العلامة · خارطة طريق النمو'),
+      detail: t('One CRM · Every source · Source tagging', 'CRM واحد · كل المصادر · وسم المصدر'),
       icon: (
         <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
-          <circle cx="9" cy="9" r="6" stroke="#C9A96E" strokeWidth="1.5"/>
-          <path d="M13.5 13.5L19 19" stroke="#C9A96E" strokeWidth="1.5" strokeLinecap="round"/>
+          <path d="M3 6h16M3 11h16M3 16h9" stroke="#C9A96E" strokeWidth="1.5" strokeLinecap="round"/>
         </svg>
       ),
     },
     {
       num: '02',
-      title: t('Content & Campaign Build', 'بناء المحتوى والحملات'),
+      title: t('Respond', 'الاستجابة'),
       desc: t(
-        'We install the pipeline, routing rules and the 24/7 three-minute follow-up layer, then build the demand campaigns that feed them — all before we go live.',
-        'نضع خارطة المحتوى الشاملة، ونصمّم المواد الإبداعية، ونجهّز الحملات الإعلانية، ونحسّن ملفاتك لاكتشاف البحث في الإمارات، كل ذلك قبل الإطلاق.'
+        'The system calls every valid new enquiry within three minutes, 24 hours a day — including nights, weekends and public holidays. No enquiry waits until the morning shift.',
+        'يتصل النظام بكل استفسار جديد صالح خلال ثلاث دقائق، على مدار الساعة — بما في ذلك الليالي وعطلات نهاية الأسبوع والأعياد. لا ينتظر أي استفسار حتى دوام الصباح.'
       ),
-      detail: t('Content calendar · Ad setup · Profile optimisation', 'تقويم المحتوى · إعداد الإعلانات · تحسين الملفات'),
+      detail: t('3 minutes · 24/7 · After hours covered', '٣ دقائق · على مدار الساعة · تغطية خارج الدوام'),
       icon: (
         <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
-          <rect x="3" y="3" width="16" height="16" rx="2" stroke="#C9A96E" strokeWidth="1.5"/>
-          <path d="M7 11h8M7 7h4M7 15h6" stroke="#C9A96E" strokeWidth="1.5" strokeLinecap="round"/>
+          <circle cx="11" cy="11" r="7.5" stroke="#C9A96E" strokeWidth="1.5"/>
+          <path d="M11 7v4.5l3 2" stroke="#D8BD8A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
         </svg>
       ),
     },
     {
       num: '03',
-      title: t('Launch & Optimise', 'الإطلاق والتحسين'),
+      title: t('Qualify', 'التأهيل'),
       desc: t(
-        "We go live and immediately begin split-testing creatives, audiences, and copy. Every week we optimise what's working and cut what isn't. Pure data, no guesswork.",
-        'ننطلق فوراً ونبدأ باختبار المحتوى الإبداعي والجماهير والنصوص. كل أسبوع نعزّز ما ينجح ونوقف ما لا يجدي. قرارات قائمة على البيانات لا على التخمين.'
+        'Your approved script guides the first conversation: the questions you want asked, asked the same way every time, with every answer recorded against the lead in the CRM.',
+        'يوجّه النص المعتمد من قبلك المحادثة الأولى: الأسئلة التي تريد طرحها، بالطريقة نفسها في كل مرة، مع تسجيل كل إجابة في ملف العميل داخل CRM.'
       ),
-      detail: t('A/B testing · Weekly optimisation · Real-time reporting', 'اختبار أ/ب · تحسين أسبوعي · تقارير فورية'),
+      detail: t('Approved script · Consistent questions · Answers logged', 'نص معتمد · أسئلة موحّدة · إجابات مسجّلة'),
       icon: (
         <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
-          <path d="M3 17l5-7 4 3 3-5 4 9" stroke="#C9A96E" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-          <circle cx="18" cy="5" r="2.5" stroke="#D8BD8A" strokeWidth="1.5"/>
+          <rect x="4" y="3" width="14" height="16" rx="2" stroke="#C9A96E" strokeWidth="1.5"/>
+          <path d="M8 8h6M8 12h6M8 16h3" stroke="#D8BD8A" strokeWidth="1.5" strokeLinecap="round"/>
         </svg>
       ),
     },
     {
       num: '04',
-      title: t('Scale & Report', 'التوسّع والتقارير'),
+      title: t('Book', 'الحجز'),
       desc: t(
-        'Monthly performance reviews with full ROI breakdowns, attributed revenue, and a clear plan for the next 30 days. We scale winning campaigns and reinvest into growth.',
-        'مراجعات شهرية للأداء، مع تفصيل كامل للعائد على الاستثمار، والإيرادات المنسوبة، وخطة واضحة لـ ٣٠ يوماً قادمة. نوسّع الحملات الناجحة ونعيد الاستثمار في النمو.'
+        'Qualified prospects are booked straight into the calendar or handed to the right next step with full context, then kept warm by one permission-based follow-up sequence.',
+        'يُحجز المؤهلون مباشرة في التقويم أو يُسلّمون إلى الخطوة التالية الصحيحة بكامل السياق، ثم تتابعهم سلسلة متابعة واحدة قائمة على الإذن.'
       ),
-      detail: t('Monthly reports · ROI tracking · Scale strategy', 'تقارير شهرية · تتبّع العائد · استراتيجية التوسّع'),
+      detail: t('Calendar booking · Warm handoff · 7-day follow-up', 'حجز في التقويم · تسليم بكامل السياق · متابعة ٧ أيام'),
       icon: (
         <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
-          <path d="M11 3v4M11 15v4M3 11h4M15 11h4" stroke="#C9A96E" strokeWidth="1.5" strokeLinecap="round"/>
-          <circle cx="11" cy="11" r="4" stroke="#D8BD8A" strokeWidth="1.5"/>
+          <rect x="3" y="5" width="16" height="14" rx="2" stroke="#C9A96E" strokeWidth="1.5"/>
+          <path d="M7 3v4M15 3v4M7 13l2.5 2.5L15 10" stroke="#D8BD8A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+        </svg>
+      ),
+    },
+    {
+      num: '05',
+      title: t('Optimise', 'التحسين'),
+      desc: t(
+        'Calls, outcomes, source data and search performance stay visible on one dashboard. Monthly management covers call-flow QA, script and workflow changes, and SEO review of the included pages.',
+        'تبقى المكالمات والنتائج وبيانات المصدر وأداء البحث ظاهرة على لوحة واحدة. تشمل الإدارة الشهرية مراجعة جودة مسار المكالمات وتعديل النصوص ومسارات العمل ومراجعة تحسين البحث للصفحات المشمولة.'
+      ),
+      detail: t('Dashboard · Call-flow QA · SEO review', 'لوحة متابعة · مراجعة المكالمات · مراجعة تحسين البحث'),
+      icon: (
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+          <path d="M3 17l5-7 4 3 3-5 4 9" stroke="#C9A96E" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+          <circle cx="18" cy="5" r="2.5" stroke="#D8BD8A" strokeWidth="1.5"/>
         </svg>
       ),
     },
@@ -95,9 +109,9 @@ export default function Process() {
           className="font-display text-white leading-none tracking-tight"
           style={{ fontSize: 'clamp(44px, 7vw, 90px)' }}
         >
-          {t('FROM ZERO TO', 'من الصفر إلى')}
+          {t('SPEED TO LEAD.', 'سرعة الاستجابة.')}
           <br />
-          <span className="gradient-text">{t('DOMINANT', 'الهيمنة')}</span>
+          <span className="gradient-text">{t('SAVE HOURS. 24/7.', 'وفّر الساعات. على مدار الساعة.')}</span>
         </h2>
       </motion.div>
 
@@ -164,8 +178,14 @@ export default function Process() {
         className="mt-16 text-center"
       >
         <a href="#booking" className="btn-primary inline-block">
-          {t("Start Your Strategy Call · It's Free", 'ابدأ مكالمتك الاستراتيجية · مجاناً')}
+          {t('Book a Speed-to-Lead System Audit', 'احجز تدقيق نظام سرعة الاستجابة')}
         </a>
+        <p className="text-white/35 text-sm leading-relaxed font-body mt-5 mx-auto" style={{ maxWidth: '52ch' }}>
+          {t(
+            'We will map the current process, identify the response gaps and confirm the right implementation scope.',
+            'سنرسم خريطة العملية الحالية ونحدد فجوات الاستجابة ونؤكد نطاق التنفيذ المناسب.'
+          )}
+        </p>
       </motion.div>
       </div>
     </section>
