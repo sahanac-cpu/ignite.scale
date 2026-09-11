@@ -12,7 +12,7 @@ const STAGES = [
     name: 'Diagnostic map',
     label: 'Stage 01',
     who: 'For businesses that need clarity before spend: what industry demand exists, what competitors own, where the funnel leaks and what should be built first.',
-    includes: ['Competitor and search-demand snapshot', 'Current funnel, CRM and follow-up review', 'Industry-specific 90-day acquisition roadmap'],
+    includes: ['Competitor and search-demand snapshot', 'Current funnel, CRM and follow-up review', 'Confirmed implementation scope for the build'],
     metrics: 'Clarity on channel priority, funnel leaks, first build order and the appointment metric to manage.',
   },
   {
@@ -27,7 +27,7 @@ const STAGES = [
     label: 'Stage 03',
     who: 'For businesses ready to put controlled demand through the system and validate which offers, pages and channels produce qualified appointments.',
     featured: true,
-    includes: ['Demand launch plan across paid and outbound channels', 'Offer and message testing', 'Follow-up and booking-path optimisation'],
+    includes: ['Demand plan across the channels that feed the system', 'Offer, script and message testing', 'Follow-up and booking-path optimisation'],
     metrics: 'Cost per booked appointment, enquiry quality, booking rate and first pipeline value.',
   },
   {
@@ -40,10 +40,10 @@ const STAGES = [
 ]
 
 const FAQS = [
-  { q: 'Why do you show stages instead of public prices?', a: 'Because two growing businesses can need completely different builds. A clinic with no CRM, a brokerage with ten agents, and a consultancy with a long sales cycle should not be sold the same package. We scope after the audit and explain the stage order before any engagement starts.' },
-  { q: 'Do you still charge in GBP?', a: 'Yes. Ignite Scale is UK-founded, so contracts and invoicing are handled in pounds sterling. The site does not publish package prices because scope depends on the acquisition system required.' },
+  { q: 'How do the stages relate to the published packages?', a: 'The packages set what is installed and what monthly management covers; the stages describe the order it is built in. Both system tiers and their figures are on the pricing page, and the audit confirms which one fits.' },
+  { q: 'What currency do you invoice in?', a: 'Setup and monthly management are quoted and invoiced in pounds sterling (£). The figures on the pricing page are the figures on the contract.' },
   { q: 'Can we start with one stage only?', a: 'Yes. Some clients start with the diagnostic and foundation install, then launch demand once the follow-up layer is ready. The point is to build in the order that protects results.' },
-  { q: 'Who owns the assets?', a: 'You do. Ad accounts, CRM, automations and data remain your property throughout and after the engagement.' },
+  { q: 'Who owns the assets?', a: 'You do. The CRM, the automations, the tracking and the data remain your property throughout and after the engagement.' },
 ]
 
 export default function InvestmentPage() {
@@ -54,7 +54,7 @@ export default function InvestmentPage() {
     <>
       <SEOMeta
         title="Engagement Stages — How We Build Acquisition Systems | Ignite Scale"
-        description="See how Ignite Scale scopes client acquisition systems by stage: diagnostic map, foundation install, launch and validate, optimise and scale. No public package prices; every build is scoped after audit."
+        description="See how Ignite Scale builds the 24/7 speed-to-lead system in stages: diagnostic map, foundation install, launch and validate, optimise and scale — with both published package tiers scoped against your own response gaps."
         canonical={`https://ignite-scale.com${base}/investment`}
         locale={locale}
         breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Engagement Stages', url: '/investment' }]}
@@ -78,9 +78,10 @@ export default function InvestmentPage() {
               initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.85, ease, delay: 0.12 }}
               style={{ marginTop: 28, maxWidth: '66ch', fontFamily: 'var(--font-body)', fontSize: 'clamp(15px, 1.5vw, 17px)', lineHeight: 1.85, color: 'var(--ink-dim)' }}
             >
-              We do not publish prices because the right scope depends on your industry, sales cycle, existing CRM,
-              follow-up capacity and how much demand already exists. We scope after the Client Acquisition Audit, then
-              build in stages so traffic, conversion, follow-up and reporting mature together.
+              Both system tiers are published with their setup and monthly figures. What the audit decides is the
+              order of the build: which foundations go in first for your industry, sales cycle, existing CRM and
+              follow-up capacity, so demand, conversion, response and reporting mature together rather than in
+              the wrong sequence.
             </motion.p>
           </div>
         </section>
@@ -130,9 +131,14 @@ export default function InvestmentPage() {
               ))}
             </div>
             <div style={{ marginTop: 44, textAlign: 'center' }}>
-              <Link to={`${base}/audit`} className="btn-primary" data-cursor="hover" style={{ fontSize: 12, padding: '16px 38px', textDecoration: 'none', display: 'inline-block', fontWeight: 600, letterSpacing: '0.05em' }}>
-                Book a Client Acquisition Audit
-              </Link>
+              <div style={{ display: 'flex', gap: 14, justifyContent: 'center', flexWrap: 'wrap' }}>
+                <Link to={`${base}/audit`} className="btn-primary" data-cursor="hover" style={{ fontSize: 12, padding: '16px 38px', textDecoration: 'none', display: 'inline-block', fontWeight: 600, letterSpacing: '0.05em' }}>
+                  Book a Speed-to-Lead System Audit
+                </Link>
+                <Link to={`${base}/pricing`} data-cursor="hover" style={{ fontSize: 12, letterSpacing: '0.16em', textTransform: 'uppercase', padding: '16px 30px', borderRadius: 999, border: '1px solid var(--line-strong)', color: 'var(--ink-dim)', fontFamily: 'var(--font-body)', fontWeight: 500, textDecoration: 'none', display: 'inline-block' }}>
+                  See packages &amp; pricing →
+                </Link>
+              </div>
             </div>
           </div>
         </section>

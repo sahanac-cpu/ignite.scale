@@ -32,6 +32,7 @@ export default function Footer() {
         { label: t('About', 'من نحن'), href: `${base}/about` },
         { label: t('Process', 'العملية'), href: `${base}/process` },
         { label: t('Results', 'النتائج'), href: `${base}/results` },
+        { label: t('Packages & Pricing', 'الحزم والأسعار'), href: `${base}/pricing` },
         { label: t('Build Stages', 'مراحل البناء'), href: `${base}/investment` },
         { label: t('FAQ', 'الأسئلة الشائعة'), href: `${base}/faq` },
         { label: t('Book an Audit', 'احجز تدقيقاً'), href: `${base}/audit` },
@@ -89,7 +90,7 @@ export default function Footer() {
             </p>
           </div>
           <Link to={`${base}/audit`} className="btn-primary text-[11px] px-10 py-5 shrink-0">
-            {t('Book a Client Acquisition Audit', 'احجز تدقيق اكتساب العملاء')}
+            {t('Book a Speed-to-Lead System Audit', 'احجز تدقيق نظام سرعة الاستجابة')}
           </Link>
         </div>
       </div>

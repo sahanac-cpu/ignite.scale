@@ -18,6 +18,7 @@ import HomePage from './pages/HomePage'
 
 const GrowthPage                = lazy(() => import('./pages/GrowthPage'))
 const InvestmentPage            = lazy(() => import('./pages/InvestmentPage'))
+const PricingPage               = lazy(() => import('./pages/PricingPage'))
 const AboutPage                 = lazy(() => import('./pages/AboutPage'))
 const ServicesPage              = lazy(() => import('./pages/ServicesPage'))
 const BlogPostPage              = lazy(() => import('./pages/BlogPostPage'))
@@ -41,7 +42,7 @@ const ROUTE_DEFS = [
   ['/process', ProcessPage],
   ['/audit', BookingPage],
   ['/faq', FAQPage],
-  /* ['/pricing', PricingPage], — wired once src/pages/PricingPage.jsx lands. */
+  ['/pricing', PricingPage],
 ]
 
 /* Retired URLs → new canonical destinations (mirrors the 301s in vercel.json for client-side nav).

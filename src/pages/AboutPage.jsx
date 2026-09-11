@@ -11,7 +11,7 @@ const PRINCIPLES = [
   { h: 'Systems over campaigns', p: 'A campaign expires; infrastructure compounds. Everything we build — pipelines, automations, pages, tracking — keeps working and belongs to the client.' },
   { h: 'Booked appointments, not vanity metrics', p: 'We do not report reach. The chain we manage and measure is source → lead → appointment → show → revenue, and clients see the same live dashboard we do.' },
   { h: 'Honesty as a feature', p: 'If a channel underperforms, clients hear it from us first, with the fix or the recommendation to switch it off. Honest reporting is cheaper than a wasted quarter.' },
-  { h: 'You own everything', p: 'Ad accounts stay in the client’s name. Media spend bills to the client’s card. CRM, data and assets are client property — during the engagement and after it.' },
+  { h: 'You own everything', p: 'The CRM, the automations, the tracking and the data are client property, held in the client’s own accounts — during the engagement and after it.' },
 ]
 
 export default function AboutPage() {
@@ -22,7 +22,7 @@ export default function AboutPage() {
     <>
       <SEOMeta
         title="About Ignite Scale — Client Acquisition Systems, Built Around Speed"
-        description="Ignite Scale is a UK-founded client acquisition systems company working with service businesses across many industries: clinics, real estate, home services, consultants and premium services. Every lead contacted within three minutes, 24/7."
+        description="Ignite Scale installs 24/7 speed-to-lead systems with SEO for service businesses across many industries: clinics, real estate, home services, consultants and premium services. Every valid new enquiry called within three minutes, day or night."
         canonical={`https://ignite-scale.com${base}/about`}
         locale={locale}
         breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'About', url: '/about' }]}
@@ -39,18 +39,19 @@ export default function AboutPage() {
               initial={{ opacity: 0, y: 22 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.85, ease }}
               style={{ fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 'clamp(34px, 5.6vw, 66px)', lineHeight: 1.05, letterSpacing: '-0.02em', color: 'var(--ink)', margin: 0, maxWidth: '20ch' }}
             >
-              A UK-founded acquisition systems company, built for the <span style={{ fontStyle: 'italic', color: 'var(--accent)' }}>market</span>.
+              Speed to lead. Save hours. <span style={{ fontStyle: 'italic', color: 'var(--accent)' }}>24/7</span>.
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.85, ease, delay: 0.12 }}
               style={{ marginTop: 28, maxWidth: '64ch', fontFamily: 'var(--font-body)', fontSize: 'clamp(15px, 1.5vw, 17px)', lineHeight: 1.85, color: 'var(--ink-dim)' }}
             >
-              Ignite Scale builds client acquisition systems for service businesses across many industries and
-              geographies — clinics, real estate, home services, education, consultancies and premium services.
-              We are not an advertising agency: we do not sell posts, reach or brand awareness. We design, install
-              and run the infrastructure — lead generation, lead capture, routing, 24/7 follow-up and attribution —
-              that turns demand into booked appointments and reportable revenue. Every lead is contacted within
-              three minutes, at any hour. SEO is available as an optional additional acquisition layer.
+              Ignite Scale installs 24/7 speed-to-lead systems for service businesses across many industries —
+              clinics, real estate, home services, education, consultancies and premium services. We are not an
+              advertising agency: we do not sell posts, reach, brand awareness or media management. We design,
+              install and run the infrastructure — lead capture into one CRM, a first call within three minutes,
+              scripted qualification, booking or handoff, tracking and attribution — and we optimise your priority
+              pages for search visibility and enquiry conversion. Every valid new enquiry is called within three
+              minutes, including after hours.
             </motion.p>
           </div>
         </section>
@@ -58,13 +59,12 @@ export default function AboutPage() {
         <section style={{ borderTop: '1px solid var(--line)', padding: 'clamp(48px, 8vh, 100px) clamp(22px, 7vw, 110px)', background: 'var(--sec-results)' }}>
           <div style={{ maxWidth: 1000, margin: '0 auto' }}>
             <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 'clamp(26px, 3.4vw, 42px)', letterSpacing: '-0.02em', color: 'var(--ink)', margin: '0 0 18px' }}>
-              Why we price the way we do
+              How we scope and price
             </h2>
             <p style={{ fontFamily: 'var(--font-body)', fontSize: 15, lineHeight: 1.85, color: 'var(--ink-dim)', maxWidth: '68ch', margin: 0 }}>
-              We are UK-registered and we price in pounds sterling, because that is what senior work costs — and
-              because our clients are buying a revenue system, not a content calendar. Serious businesses already
-              pay international rates for their lawyers, architects and consultants; they work with us for the same
-              reason: rigorous strategy and contracts, transparent reporting, and no inflated promises. We are not
+              There is a one-time setup investment for the build and a monthly management fee from go-live, and
+              both figures are published rather than negotiated in the dark. Clients are buying a revenue system,
+              not a content calendar: rigorous scoping, transparent reporting and no inflated promises. We are not
               tied to one city or one industry — the system is the product, and it is installed wherever the
               business operates.
             </p>
@@ -100,7 +100,7 @@ export default function AboutPage() {
             </h2>
             <div style={{ marginTop: 32 }}>
               <Link to={`${base}/audit`} className="btn-primary" data-cursor="hover" style={{ fontSize: 12, padding: '16px 38px', textDecoration: 'none', display: 'inline-block', fontWeight: 600, letterSpacing: '0.05em' }}>
-                Book a Client Acquisition Audit
+                Book a Speed-to-Lead System Audit
               </Link>
             </div>
           </div>
