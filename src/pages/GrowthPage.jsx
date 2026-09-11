@@ -21,7 +21,7 @@ export default function GrowthPage({ path }) {
   const page = getGrowthPage(pagePath)
   if (!page) return null
 
-  const cta = page.cta || 'Book a Client Acquisition Audit'
+  const cta = page.cta || 'Book a Speed-to-Lead System Audit'
 
   return (
     <>

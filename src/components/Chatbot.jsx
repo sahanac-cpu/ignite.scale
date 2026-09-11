@@ -6,7 +6,7 @@ const BOT_NAME = 'Zara'
 const OPTIONS = [
   { label: 'How are engagements staged?', key: 'pricing' },
   { label: 'What do you actually build?', key: 'services' },
-  { label: 'Book a Client Acquisition Audit', key: 'book' },
+  { label: 'Book a Speed-to-Lead System Audit', key: 'book' },
   { label: 'How does the 24/7 calling work?', key: 'speed' },
   { label: 'Is SEO included?', key: 'seo' },
 ]
@@ -15,11 +15,11 @@ const RESPONSES = {
   pricing: {
     text: "Scope and investment are confirmed after the Speed-to-Lead System Audit: a one-time setup for the build, then monthly management from go-live. The audit maps your current process, identifies the response gaps and confirms which implementation scope fits.",
     action: { label: 'View Build Stages', href: '/investment' },
-    opts: ['Book a Client Acquisition Audit', 'What do you actually build?'],
+    opts: ['Book a Speed-to-Lead System Audit', 'What do you actually build?'],
   },
   services: {
     text: "We install a 24/7 speed-to-lead system, with SEO as the second half of the product. Five steps:\n\n📇 Capture: forms and approved message sources feed one CRM\n⏱️ Respond: every valid new enquiry called within 3 minutes, any hour\n✅ Qualify: your approved script guides the questions and records the answers\n📅 Book: qualified prospects booked or handed to the right next step\n📊 Optimise: calls, outcomes, source data and SEO performance stay visible",
-    opts: ['How are engagements staged?', 'Book a Client Acquisition Audit'],
+    opts: ['How are engagements staged?', 'Book a Speed-to-Lead System Audit'],
   },
   book: {
     text: "Good move. In the Speed-to-Lead System Audit we map the current process, identify the response gaps and confirm the right implementation scope — and the map is yours to keep whether or not we work together.",
@@ -28,11 +28,11 @@ const RESPONSES = {
   },
   speed: {
     text: "The system calls every valid new enquiry within three minutes, 24 hours a day — including nights, weekends and public holidays. It asks the questions on your approved script, records the answers in the CRM, then books the prospect or hands them to the right next step with full context.",
-    opts: ['Is SEO included?', 'Book a Client Acquisition Audit'],
+    opts: ['Is SEO included?', 'Book a Speed-to-Lead System Audit'],
   },
   seo: {
     text: "Yes — SEO is part of the core system, not an add-on. Your priority pages get an audit and on-page optimisation for search visibility and enquiry conversion, and search performance is reviewed as part of monthly management alongside the call data.",
-    opts: ['How does the 24/7 calling work?', 'Book a Client Acquisition Audit'],
+    opts: ['How does the 24/7 calling work?', 'Book a Speed-to-Lead System Audit'],
   },
 }
 

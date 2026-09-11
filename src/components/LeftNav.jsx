@@ -15,6 +15,7 @@ export default function LeftNav() {
     { id: 'home', label: t('Home', 'الرئيسية'), kind: 'home' },
     { id: 'services', label: t('Services', 'الخدمات'), kind: 'section' },
     { id: 'results', label: t('Results', 'النتائج'), kind: 'section' },
+    { id: 'pricing', label: t('Pricing', 'الأسعار'), kind: 'route', to: `${base}/pricing` },
     { id: 'faq', label: t('FAQ', 'الأسئلة'), kind: 'route', to: `${base}/faq` },
   ]
 

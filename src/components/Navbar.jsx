@@ -18,6 +18,7 @@ export default function Navbar() {
     { label: t('Home', 'الرئيسية'), id: 'hero', kind: 'section' },
     { label: t('Services', 'الخدمات'), id: 'services', kind: 'section' },
     { label: t('Results', 'النتائج'), id: 'results', kind: 'section' },
+    { label: t('Pricing', 'الأسعار'), to: `${base}/pricing`, kind: 'route' },
     { label: t('FAQ', 'الأسئلة'), to: `${base}/faq`, kind: 'route' },
   ]
 
@@ -71,7 +72,7 @@ export default function Navbar() {
               {locale === 'ar' ? 'EN' : 'AR'}
             </Link>
 
-            {/* Book a Client Acquisition Audit */}
+            {/* Book a Speed-to-Lead System Audit */}
             <Link to={`${base}/audit`} className="hidden sm:inline-flex btn-primary text-[10px] px-6 py-3">
               {t('Book an Audit', 'احجز تدقيقاً')}
             </Link>

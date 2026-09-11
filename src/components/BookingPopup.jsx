@@ -91,7 +91,7 @@ export default function BookingPopup() {
                 fontFamily: 'var(--font-body)', fontSize: 10, letterSpacing: '0.34em',
                 textTransform: 'uppercase', color: 'var(--ink-dim)', fontWeight: 500,
               }}>
-                {t('Client Acquisition Audit · 6 per month', 'تدقيق اكتساب العملاء · ٦ شهرياً')}
+                {t('Speed-to-Lead System Audit', 'تدقيق نظام سرعة الاستجابة')}
               </span>
             </div>
 

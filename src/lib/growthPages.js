@@ -56,7 +56,7 @@ export const GROWTH_PAGES = [
       {
         h: 'Installed in 90 days',
         ps: [
-          'Week 0 is the Client Acquisition Audit. Weeks 1–2 build foundations: tracking, CRM pipeline, lead routing and the 24/7 three-minute follow-up layer. Weeks 3–6 switch demand on. Weeks 7–12 optimise against one number: cost per booked appointment.',
+          'Week 0 is the Speed-to-Lead System Audit. Weeks 1–2 build foundations: tracking, CRM pipeline, lead routing and the 24/7 three-minute follow-up layer. Weeks 3–6 switch demand on. Weeks 7–12 optimise against one number: cost per booked appointment.',
         ],
       },
     ],
