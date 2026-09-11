@@ -1,25 +1,37 @@
 # Ignite Scale
 
-Marketing site for **Ignite Scale** — a client acquisition systems company.
+Marketing site for **Ignite Scale** — a 24/7 speed-to-lead and SEO company.
 
 ## Positioning
 
-Ignite Scale builds **client acquisition systems** for growing service businesses across many
-industries and geographies (clinics, real estate, home services, business setup, immigration,
-private education, premium services, B2B consulting — examples, not a closed list).
+The product is **24/7 Speed-to-Lead + SEO**. Two things, both core:
 
-The product is the **system**, not a channel:
+> Ignite Scale's speed-to-lead system works 24/7, calling every valid new enquiry within three
+> minutes, including after hours. It manages first contact, qualification, booking or handoff
+> and CRM logging, with SEO optimisation on priority pages.
 
-- **24/7 speed-to-lead — the headline feature.** Every lead, on every channel, at any hour, is
-  contacted within **three minutes**. Nights, weekends and holidays included.
-- **Lead capture and routing** — one CRM pipeline for every source, tagged and routed on arrival.
-- **Demand generation** — organic and outbound inputs that feed the system, not the offer.
-- **Conversion tracking and revenue attribution** — measured in cost per booked appointment.
-- **SEO is an optional add-on layer** — an additional acquisition and optimisation layer, never
-  the primary service.
+The five-step system: **Capture, Respond, Qualify, Book, Optimise.**
 
-The site does not claim advertising, landing-page or web-design services, states no geographic
-target, and carries no testimonials, star ratings or client-result figures.
+**SEO is core, not an add-on.** Any copy framing it as optional is out of date.
+
+**What is in scope, and what is not.** The system configures measurement — Meta Pixel, key
+events, UTM tracking and retargeting audiences. It does **not** sell ad management. No SEO
+surface should mention Google Ads, paid social or paid media management as a service.
+
+Pricing (publishable, from the client's brochure — use these figures only):
+
+| Package | Setup | Monthly |
+| --- | --- | --- |
+| Single Location | £1,950 | £975 |
+| Multi-Location (up to 3) | £2,650 | £1,250 |
+
+GBP is the billing currency, not a target market. The site states **no geographic target**: no
+UAE, Dubai, UK, London, geo meta, `addressCountry`, or `PostalAddress`. An Organization schema
+with no address is correct here — the previous "Registered in London, UK" was fabricated and has
+been removed, not relocated.
+
+Primary CTA: **"Book a Speed-to-Lead System Audit"**. Contact: admin@ignite-scale.com,
++971 56 321 0551. The site carries no testimonials, star ratings or client-result figures.
 
 ## Stack
 
@@ -42,6 +54,7 @@ npm run lint
 - `src/lib/growthPages.js` — data-driven service hubs (`/services/*`) and industry pages
   (`/industries/*`). The same data renders the React pages and feeds prerender + sitemap.
 - `scripts/seo-routes.mjs` — single source of truth for per-route metadata (EN + AR).
+  `/pricing` carries the real `offers` figures, emitted as Offer JSON-LD by the prerender script.
 - `scripts/build-sitemap.mjs` / `scripts/build-prerender.mjs` — run automatically around
   `npm run build`. Organisation JSON-LD in the prerender script must stay in sync with
   `src/components/SEOMeta.jsx`.

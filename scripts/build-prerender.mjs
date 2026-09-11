@@ -26,7 +26,8 @@ function jsonScript(id, payload) {
 }
 
 /* Canonical entity: ProfessionalService with no geographic restriction or targeting.
-   One identity everywhere — multi-industry, 24/7 speed-to-lead.
+   One identity everywhere — 24/7 speed-to-lead plus SEO on priority pages. GBP pricing is
+   a currency, not a target market, so no address or addressCountry is asserted.
    Must stay in sync with src/components/SEOMeta.jsx. */
 function organizationJsonLd() {
   return {
@@ -35,38 +36,47 @@ function organizationJsonLd() {
     '@id': `${SITE}#org`,
     name: 'Ignite Scale',
     alternateName: ['ignite-scale', 'ignite.scale', 'ignite-scale.com', 'IgniteScale'],
-    description: 'Client acquisition systems company working with service businesses across many industries and geographies. We build the lead generation, lead routing, conversion tracking and 24/7 follow-up infrastructure that turns demand into booked appointments and reportable revenue — every lead contacted within three minutes. SEO is available as an optional add-on layer.',
+    description: "Ignite Scale's speed-to-lead system works 24/7, calling every valid new enquiry within three minutes, including after hours. It manages first contact, qualification, booking or handoff and CRM logging, with SEO optimisation on priority pages.",
     url: SITE,
     logo: `${SITE}/logo.svg`,
     image: `${SITE}/og-image.jpg`,
     telephone: '+971563210551',
     email: 'admin@ignite-scale.com',
+    contactPoint: {
+      '@type': 'ContactPoint',
+      contactType: 'sales',
+      telephone: '+971563210551',
+      email: 'admin@ignite-scale.com',
+      availableLanguage: ['en', 'ar'],
+    },
     areaServed: { '@type': 'Place', name: 'Worldwide' },
     knowsAbout: [
-      'Client acquisition systems',
-      'Lead generation',
-      'Lead routing',
       'Speed to lead',
       '24/7 lead response',
-      'Follow-up automation',
-      'Conversion tracking',
-      'Revenue attribution',
-      'SEO (optional add-on)',
+      'Three-minute callback',
+      'Search engine optimisation',
+      'SEO for priority pages',
+      'Lead qualification',
+      'Appointment booking',
+      'CRM logging',
+      'Conversion tracking and attribution setup',
     ],
-    priceRange: '££££',
+    priceRange: '£975-£2650',
     currenciesAccepted: 'GBP',
-    /* Service catalogue tells Google what categories to rank us under. */
+    /* Service catalogue tells Google what categories to rank us under. The offer is two
+       things: 24/7 speed-to-lead response and SEO on priority pages. We configure
+       measurement (Meta Pixel, key events, UTM tracking, retargeting audiences); we do
+       not manage ad spend, so no advertising service appears here. */
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Client acquisition services',
+      name: '24/7 Speed-to-Lead + SEO',
       itemListElement: [
-        { '@type': 'OfferCatalogItem', name: 'Client Acquisition Systems' },
         { '@type': 'OfferCatalogItem', name: '24/7 Speed-to-Lead Response' },
-        { '@type': 'OfferCatalogItem', name: 'Lead Capture & Routing' },
-        { '@type': 'OfferCatalogItem', name: 'CRM Funnel Systems' },
-        { '@type': 'OfferCatalogItem', name: 'Demand Generation & Outbound' },
-        { '@type': 'OfferCatalogItem', name: 'Reporting & Revenue Attribution' },
-        { '@type': 'OfferCatalogItem', name: 'SEO (Optional Add-On Layer)' },
+        { '@type': 'OfferCatalogItem', name: 'Three-Minute Callback on Every Valid Enquiry' },
+        { '@type': 'OfferCatalogItem', name: 'SEO Optimisation on Priority Pages' },
+        { '@type': 'OfferCatalogItem', name: 'Lead Qualification & Booking' },
+        { '@type': 'OfferCatalogItem', name: 'CRM Logging & Handoff' },
+        { '@type': 'OfferCatalogItem', name: 'Tracking & Attribution Setup' },
       ],
     },
     /* Lead response runs around the clock — this reflects the 24/7 speed-to-lead commitment. */
@@ -163,6 +173,71 @@ function serviceJsonLd(route, canonical) {
   }
 }
 
+/* Priced packages, from the client's own brochure. Only these figures are publishable:
+   Single Location  £1,950 setup + £975/month
+   Multi-Location (up to 3)  £2,650 setup + £1,250/month
+   Emitted as a Service with an OfferCatalog of Offers, each carrying two
+   UnitPriceSpecifications — a one-off setup fee and a recurring monthly fee. */
+function offerCatalogJsonLd(route, canonical) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: '24/7 Speed-to-Lead + SEO',
+    serviceType: 'Speed-to-Lead Response and SEO',
+    description: route.description,
+    url: canonical,
+    provider: { '@id': `${SITE}#org` },
+    areaServed: { '@type': 'Place', name: 'Worldwide' },
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Speed-to-Lead System packages',
+      itemListElement: route.offers.map((o) => ({
+        '@type': 'Offer',
+        name: o.name,
+        description: o.description,
+        category: 'Speed-to-Lead System',
+        priceCurrency: 'GBP',
+        availability: 'https://schema.org/InStock',
+        priceSpecification: [
+          {
+            '@type': 'UnitPriceSpecification',
+            name: 'Setup',
+            price: o.setup,
+            priceCurrency: 'GBP',
+            valueAddedTaxIncluded: false,
+          },
+          {
+            '@type': 'UnitPriceSpecification',
+            name: 'Monthly',
+            price: o.monthly,
+            priceCurrency: 'GBP',
+            valueAddedTaxIncluded: false,
+            referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: 'MON' },
+            billingDuration: 1,
+            billingIncrement: 1,
+            unitCode: 'MON',
+          },
+        ],
+      })),
+    },
+  }
+}
+
+/* The five-step system, used wherever a process is described. */
+function processJsonLd(route) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    name: 'How the 24/7 speed-to-lead system works',
+    step: ['Capture', 'Respond', 'Qualify', 'Book', 'Optimise'].map((name, i) => ({
+      '@type': 'HowToStep',
+      position: i + 1,
+      name,
+      text: route.processSteps[name],
+    })),
+  }
+}
+
 function faqJsonLd(route) {
   return {
     '@context': 'https://schema.org',
@@ -215,6 +290,12 @@ function renderHead(route) {
   }
   if (route.howTo) {
     scripts.push(jsonScript('howto', howToJsonLd(route)))
+  }
+  if (route.offers && route.offers.length) {
+    scripts.push(jsonScript('offers', offerCatalogJsonLd(route, canonical)))
+  }
+  if (route.processSteps) {
+    scripts.push(jsonScript('process', processJsonLd(route)))
   }
   if (route.faqs && route.faqs.length) {
     scripts.push(jsonScript('faq', faqJsonLd(route)))

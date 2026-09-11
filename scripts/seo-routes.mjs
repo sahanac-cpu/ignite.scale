@@ -7,19 +7,19 @@ export const SITE = 'https://ignite-scale.com'
 export const ROUTES = [
   {
     path: '/',
-    title: 'Client Acquisition Systems — 24/7 Speed-to-Lead | Ignite Scale',
-    description: 'Ignite Scale builds client acquisition systems for businesses across many industries: lead generation, lead routing, conversion tracking and 24/7 follow-up — every lead contacted within three minutes. SEO available as an optional add-on layer.',
-    title_ar: 'أنظمة اكتساب العملاء — استجابة على مدار الساعة | Ignite Scale',
-    description_ar: 'تبني Ignite Scale أنظمة اكتساب عملاء لقطاعات متعددة: توليد العملاء وتوجيههم وتتبّع التحويل والمتابعة على مدار الساعة — يتم التواصل مع كل عميل خلال ثلاث دقائق. وتحسين البحث إضافة اختيارية.',
+    title: '24/7 Speed-to-Lead + SEO | Ignite Scale',
+    description: "Ignite Scale's speed-to-lead system works 24/7, calling every valid new enquiry within three minutes, including after hours. It manages first contact, qualification, booking or handoff and CRM logging, with SEO optimisation on priority pages.",
+    title_ar: 'الاستجابة الفورية على مدار الساعة + تحسين محركات البحث | Ignite Scale',
+    description_ar: 'يعمل نظام Ignite Scale على مدار الساعة، فيتصل بكل استفسار جديد صالح خلال ثلاث دقائق، بما في ذلك خارج ساعات العمل. يتولى الاتصال الأول والتأهيل والحجز أو التحويل والتسجيل في نظام إدارة العلاقات، مع تحسين محركات البحث على الصفحات ذات الأولوية.',
     changefreq: 'weekly', priority: 1.0,
     breadcrumbs: [{ name: 'Home', name_ar: 'الرئيسية', url: '/' }],
   },
   {
     path: '/services',
-    title: 'Client Acquisition Services — Lead Response, Routing & Follow-Up | Ignite Scale',
-    description: 'What we build: 24/7 speed-to-lead with a three-minute rule, lead capture and routing, demand generation, conversion tracking and revenue attribution. SEO is an optional add-on layer.',
+    title: 'What We Build — 24/7 Lead Response & SEO | Ignite Scale',
+    description: 'Two things: 24/7 speed-to-lead response and SEO on priority pages. Capture, respond within three minutes, qualify, book and optimise — plus tracking and attribution setup. We configure measurement; we do not manage ad spend.',
     title_ar: 'خدمات اكتساب العملاء — الاستجابة والتوجيه والمتابعة | Ignite Scale',
-    description_ar: 'ما نبنيه: استجابة على مدار الساعة بقاعدة الثلاث دقائق، والتقاط العملاء وتوجيههم، وتوليد الطلب، وتتبّع التحويل، ونسب الإيرادات. تحسين البحث إضافة اختيارية.',
+    description_ar: 'أمران: الاستجابة الفورية على مدار الساعة وتحسين محركات البحث على الصفحات ذات الأولوية. الالتقاط، والرد خلال ثلاث دقائق، والتأهيل، والحجز، والتحسين — مع إعداد التتبّع والقياس. نحن نهيّئ القياس ولا ندير ميزانيات الإعلانات.',
     changefreq: 'monthly', priority: 0.9,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },
@@ -71,7 +71,7 @@ export const ROUTES = [
   },
   {
     path: '/audit',
-    title: 'Book a Client Acquisition Audit | Ignite Scale',
+    title: 'Book a Speed-to-Lead System Audit | Ignite Scale',
     description: 'A 45-minute diagnostic of your acquisition funnel: where leads come from, how long they wait before anyone answers, where they die, and the prioritised 90-day plan to fix it.',
     title_ar: 'احجز تدقيق اكتساب العملاء | Ignite Scale',
     description_ar: 'تشخيص لمدة ٤٥ دقيقة لقمع اكتساب العملاء: من أين يأتي العملاء، وكم ينتظرون قبل أن يرد أحد، وأين يضيعون، وخطة ٩٠ يوماً لإصلاح ذلك.',
@@ -82,11 +82,45 @@ export const ROUTES = [
     ],
   },
   {
+    path: '/pricing',
+    title: 'Pricing — Speed-to-Lead System Packages | Ignite Scale',
+    description: 'Single Location: £1,950 setup plus £975 per month. Multi-Location (up to 3): £2,650 setup plus £1,250 per month. Both include 24/7 three-minute lead response and SEO optimisation on priority pages.',
+    title_ar: 'الأسعار — حزم نظام الاستجابة الفورية | Ignite Scale',
+    description_ar: 'موقع واحد: ١٩٥٠ جنيهاً إسترلينياً للتأسيس و٩٧٥ شهرياً. مواقع متعددة (حتى ٣): ٢٦٥٠ للتأسيس و١٢٥٠ شهرياً. تشمل الحزمتان الاستجابة خلال ثلاث دقائق على مدار الساعة وتحسين محركات البحث على الصفحات ذات الأولوية.',
+    changefreq: 'monthly', priority: 0.9,
+    breadcrumbs: [
+      { name: 'Home', name_ar: 'الرئيسية', url: '/' },
+      { name: 'Pricing', name_ar: 'الأسعار', url: '/pricing' },
+    ],
+    /* Exact figures from the client's brochure. Do not alter or interpolate. */
+    offers: [
+      {
+        name: 'Single Location',
+        description: 'One location. 24/7 speed-to-lead response with a three-minute callback on every valid new enquiry, plus SEO optimisation on priority pages.',
+        setup: 1950,
+        monthly: 975,
+      },
+      {
+        name: 'Multi-Location (up to 3)',
+        description: 'Up to three locations. 24/7 speed-to-lead response with a three-minute callback on every valid new enquiry, plus SEO optimisation on priority pages.',
+        setup: 2650,
+        monthly: 1250,
+      },
+    ],
+    processSteps: {
+      Capture: 'Every enquiry from every source lands in one pipeline, tagged on arrival.',
+      Respond: 'A valid new enquiry is called within three minutes, 24/7, including after hours.',
+      Qualify: 'First contact establishes intent, fit and urgency before anything is booked.',
+      Book: 'The enquiry is booked into the calendar, or handed off to your team with context.',
+      Optimise: 'SEO on priority pages and tracking and attribution setup improve what arrives next.',
+    },
+  },
+  {
     path: '/faq',
     title: 'Client Acquisition FAQ | Ignite Scale',
-    description: 'Answers to the questions businesses ask before building a client acquisition system: how fast leads are contacted, industries, engagement stages, ownership, scope and the optional SEO layer.',
+    description: 'Answers to the questions businesses ask before installing the system: how fast enquiries are called, what happens after hours, how SEO on priority pages works, pricing, ownership and scope.',
     title_ar: 'أسئلة شائعة حول اكتساب العملاء | Ignite Scale',
-    description_ar: 'إجابات للأسئلة التي تُطرح قبل بناء نظام اكتساب العملاء: سرعة التواصل مع العملاء، والقطاعات، ومراحل التعاون، والملكية، والنطاق، وطبقة تحسين البحث الاختيارية.',
+    description_ar: 'إجابات للأسئلة التي تُطرح قبل تركيب النظام: سرعة الاتصال بالاستفسارات، وما يحدث خارج ساعات العمل، وكيف يعمل تحسين محركات البحث على الصفحات ذات الأولوية، والأسعار، والملكية، والنطاق.',
     changefreq: 'monthly', priority: 0.6,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },
