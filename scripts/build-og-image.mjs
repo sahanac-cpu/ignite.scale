@@ -59,7 +59,7 @@ function overlaySvg() {
             font-family="DM Sans, Inter, system-ui, sans-serif"
             font-size="22" font-weight="500"
             fill="#ff6b35" letter-spacing="6">
-        DUBAI GROWTH AGENCY
+        CLIENT ACQUISITION SYSTEMS
       </text>
 
       <!-- Wordmark -->

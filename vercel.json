@@ -2,69 +2,312 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/book", "destination": "/audit", "permanent": true },
-    { "source": "/services/funnels", "destination": "/services/crm-funnels", "permanent": true },
-    { "source": "/services/seo-uae", "destination": "/services/seo", "permanent": true },
-    { "source": "/services/whatsapp-automation", "destination": "/services/speed-to-lead", "permanent": true },
-    { "source": "/tiktok-ads-dubai", "destination": "/services/paid-social", "permanent": true },
-    { "source": "/meta-ads-dubai", "destination": "/services/paid-social", "permanent": true },
-    { "source": "/meta-ads-agency-dubai", "destination": "/services/paid-social", "permanent": true },
-    { "source": "/google-ads-agency-dubai", "destination": "/services/google-ads", "permanent": true },
-    { "source": "/seo-agency-dubai", "destination": "/services/seo", "permanent": true },
-    { "source": "/seo-for-clinics-dubai", "destination": "/industries/medical-clinics", "permanent": true },
-    { "source": "/clinic-marketing-dubai", "destination": "/industries/medical-clinics", "permanent": true },
-    { "source": "/aesthetic-clinic-marketing-dubai", "destination": "/industries/aesthetic-clinics", "permanent": true },
-    { "source": "/dental-clinic-marketing-dubai", "destination": "/industries/dental-clinics", "permanent": true },
-    { "source": "/crm-funnels-dubai", "destination": "/services/crm-funnels", "permanent": true },
-    { "source": "/whatsapp-follow-up-automation-dubai", "destination": "/services/speed-to-lead", "permanent": true },
-    { "source": "/lead-generation-agency-dubai", "destination": "/services/client-acquisition-systems", "permanent": true },
-    { "source": "/landing-pages-dubai", "destination": "/services/client-acquisition-systems", "permanent": true },
-    { "source": "/client-acquisition-system-uae", "destination": "/services/client-acquisition-systems", "permanent": true },
-    { "source": "/client-acquisition-system-dubai", "destination": "/services/client-acquisition-systems", "permanent": true },
-    { "source": "/real-estate-lead-generation-dubai", "destination": "/industries/real-estate", "permanent": true },
-    { "source": "/business-setup-lead-generation-dubai", "destination": "/industries/business-setup", "permanent": true },
-    { "source": "/dubai-marketing-agency", "destination": "/services/client-acquisition-systems", "permanent": true },
-    { "source": "/web-design-dubai", "destination": "/services/client-acquisition-systems", "permanent": true },
-    { "source": "/case-study/dubai-real-estate-4-8x-roas", "destination": "/results", "permanent": true },
-    { "source": "/case-study/dubai-cosmetics-320-leads", "destination": "/results", "permanent": true },
-
-    { "source": "/ar/book", "destination": "/ar/audit", "permanent": true },
-    { "source": "/ar/services/funnels", "destination": "/ar/services/crm-funnels", "permanent": true },
-    { "source": "/ar/services/seo-uae", "destination": "/ar/services/seo", "permanent": true },
-    { "source": "/ar/services/whatsapp-automation", "destination": "/ar/services/speed-to-lead", "permanent": true },
-    { "source": "/ar/tiktok-ads-dubai", "destination": "/ar/services/paid-social", "permanent": true },
-    { "source": "/ar/meta-ads-dubai", "destination": "/ar/services/paid-social", "permanent": true },
-    { "source": "/ar/meta-ads-agency-dubai", "destination": "/ar/services/paid-social", "permanent": true },
-    { "source": "/ar/google-ads-agency-dubai", "destination": "/ar/services/google-ads", "permanent": true },
-    { "source": "/ar/seo-agency-dubai", "destination": "/ar/services/seo", "permanent": true },
-    { "source": "/ar/seo-for-clinics-dubai", "destination": "/ar/industries/medical-clinics", "permanent": true },
-    { "source": "/ar/clinic-marketing-dubai", "destination": "/ar/industries/medical-clinics", "permanent": true },
-    { "source": "/ar/aesthetic-clinic-marketing-dubai", "destination": "/ar/industries/aesthetic-clinics", "permanent": true },
-    { "source": "/ar/dental-clinic-marketing-dubai", "destination": "/ar/industries/dental-clinics", "permanent": true },
-    { "source": "/ar/crm-funnels-dubai", "destination": "/ar/services/crm-funnels", "permanent": true },
-    { "source": "/ar/whatsapp-follow-up-automation-dubai", "destination": "/ar/services/speed-to-lead", "permanent": true },
-    { "source": "/ar/lead-generation-agency-dubai", "destination": "/ar/services/client-acquisition-systems", "permanent": true },
-    { "source": "/ar/landing-pages-dubai", "destination": "/ar/services/client-acquisition-systems", "permanent": true },
-    { "source": "/ar/client-acquisition-system-uae", "destination": "/ar/services/client-acquisition-systems", "permanent": true },
-    { "source": "/ar/client-acquisition-system-dubai", "destination": "/ar/services/client-acquisition-systems", "permanent": true },
-    { "source": "/ar/real-estate-lead-generation-dubai", "destination": "/ar/industries/real-estate", "permanent": true },
-    { "source": "/ar/business-setup-lead-generation-dubai", "destination": "/ar/industries/business-setup", "permanent": true },
-    { "source": "/ar/dubai-marketing-agency", "destination": "/ar/services/client-acquisition-systems", "permanent": true },
-    { "source": "/ar/web-design-dubai", "destination": "/ar/services/client-acquisition-systems", "permanent": true },
-    { "source": "/ar/case-study/dubai-real-estate-4-8x-roas", "destination": "/ar/results", "permanent": true },
-    { "source": "/ar/case-study/dubai-cosmetics-320-leads", "destination": "/ar/results", "permanent": true }
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.ignite-scale.com"
+        }
+      ],
+      "destination": "https://ignite-scale.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/services/paid-social",
+      "destination": "/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/ar/services/paid-social",
+      "destination": "/ar/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/services/google-ads",
+      "destination": "/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/ar/services/google-ads",
+      "destination": "/ar/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/book",
+      "destination": "/audit",
+      "permanent": true
+    },
+    {
+      "source": "/services/funnels",
+      "destination": "/services/crm-funnels",
+      "permanent": true
+    },
+    {
+      "source": "/services/seo-uae",
+      "destination": "/services/seo",
+      "permanent": true
+    },
+    {
+      "source": "/services/whatsapp-automation",
+      "destination": "/services/speed-to-lead",
+      "permanent": true
+    },
+    {
+      "source": "/tiktok-ads-dubai",
+      "destination": "/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/meta-ads-dubai",
+      "destination": "/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/meta-ads-agency-dubai",
+      "destination": "/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/google-ads-agency-dubai",
+      "destination": "/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/seo-agency-dubai",
+      "destination": "/services/seo",
+      "permanent": true
+    },
+    {
+      "source": "/seo-for-clinics-dubai",
+      "destination": "/industries/medical-clinics",
+      "permanent": true
+    },
+    {
+      "source": "/clinic-marketing-dubai",
+      "destination": "/industries/medical-clinics",
+      "permanent": true
+    },
+    {
+      "source": "/aesthetic-clinic-marketing-dubai",
+      "destination": "/industries/aesthetic-clinics",
+      "permanent": true
+    },
+    {
+      "source": "/dental-clinic-marketing-dubai",
+      "destination": "/industries/dental-clinics",
+      "permanent": true
+    },
+    {
+      "source": "/crm-funnels-dubai",
+      "destination": "/services/crm-funnels",
+      "permanent": true
+    },
+    {
+      "source": "/whatsapp-follow-up-automation-dubai",
+      "destination": "/services/speed-to-lead",
+      "permanent": true
+    },
+    {
+      "source": "/lead-generation-agency-dubai",
+      "destination": "/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/landing-pages-dubai",
+      "destination": "/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/client-acquisition-system-uae",
+      "destination": "/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/client-acquisition-system-dubai",
+      "destination": "/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/real-estate-lead-generation-dubai",
+      "destination": "/industries/real-estate",
+      "permanent": true
+    },
+    {
+      "source": "/business-setup-lead-generation-dubai",
+      "destination": "/industries/business-setup",
+      "permanent": true
+    },
+    {
+      "source": "/dubai-marketing-agency",
+      "destination": "/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/web-design-dubai",
+      "destination": "/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/case-study/dubai-real-estate-4-8x-roas",
+      "destination": "/results",
+      "permanent": true
+    },
+    {
+      "source": "/case-study/dubai-cosmetics-320-leads",
+      "destination": "/results",
+      "permanent": true
+    },
+    {
+      "source": "/ar/book",
+      "destination": "/ar/audit",
+      "permanent": true
+    },
+    {
+      "source": "/ar/services/funnels",
+      "destination": "/ar/services/crm-funnels",
+      "permanent": true
+    },
+    {
+      "source": "/ar/services/seo-uae",
+      "destination": "/ar/services/seo",
+      "permanent": true
+    },
+    {
+      "source": "/ar/services/whatsapp-automation",
+      "destination": "/ar/services/speed-to-lead",
+      "permanent": true
+    },
+    {
+      "source": "/ar/tiktok-ads-dubai",
+      "destination": "/ar/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/ar/meta-ads-dubai",
+      "destination": "/ar/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/ar/meta-ads-agency-dubai",
+      "destination": "/ar/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/ar/google-ads-agency-dubai",
+      "destination": "/ar/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/ar/seo-agency-dubai",
+      "destination": "/ar/services/seo",
+      "permanent": true
+    },
+    {
+      "source": "/ar/seo-for-clinics-dubai",
+      "destination": "/ar/industries/medical-clinics",
+      "permanent": true
+    },
+    {
+      "source": "/ar/clinic-marketing-dubai",
+      "destination": "/ar/industries/medical-clinics",
+      "permanent": true
+    },
+    {
+      "source": "/ar/aesthetic-clinic-marketing-dubai",
+      "destination": "/ar/industries/aesthetic-clinics",
+      "permanent": true
+    },
+    {
+      "source": "/ar/dental-clinic-marketing-dubai",
+      "destination": "/ar/industries/dental-clinics",
+      "permanent": true
+    },
+    {
+      "source": "/ar/crm-funnels-dubai",
+      "destination": "/ar/services/crm-funnels",
+      "permanent": true
+    },
+    {
+      "source": "/ar/whatsapp-follow-up-automation-dubai",
+      "destination": "/ar/services/speed-to-lead",
+      "permanent": true
+    },
+    {
+      "source": "/ar/lead-generation-agency-dubai",
+      "destination": "/ar/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/ar/landing-pages-dubai",
+      "destination": "/ar/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/ar/client-acquisition-system-uae",
+      "destination": "/ar/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/ar/client-acquisition-system-dubai",
+      "destination": "/ar/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/ar/real-estate-lead-generation-dubai",
+      "destination": "/ar/industries/real-estate",
+      "permanent": true
+    },
+    {
+      "source": "/ar/business-setup-lead-generation-dubai",
+      "destination": "/ar/industries/business-setup",
+      "permanent": true
+    },
+    {
+      "source": "/ar/dubai-marketing-agency",
+      "destination": "/ar/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/ar/web-design-dubai",
+      "destination": "/ar/services/client-acquisition-systems",
+      "permanent": true
+    },
+    {
+      "source": "/ar/case-study/dubai-real-estate-4-8x-roas",
+      "destination": "/ar/results",
+      "permanent": true
+    },
+    {
+      "source": "/ar/case-study/dubai-cosmetics-320-leads",
+      "destination": "/ar/results",
+      "permanent": true
+    }
   ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ],
   "headers": [
     {
       "source": "/og-image.jpg",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/(.*)\\.(svg|png|jpg|jpeg|webp|woff2)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
   ]
 }

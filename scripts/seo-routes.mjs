@@ -27,25 +27,6 @@ export const ROUTES = [
     ],
   },
   {
-    path: '/services/paid-social',
-    title: 'Paid Social as an Acquisition Channel | Ignite Scale',
-    description: 'Paid social on Meta, TikTok and Google is one input feeding the client acquisition system — run against cost per booked appointment, with every resulting lead contacted within three minutes, 24/7.',
-    title_ar: 'الإعلانات الممولة كقناة اكتساب | Ignite Scale',
-    description_ar: 'الإعلانات الممولة على ميتا وتيك توك وقوقل هي أحد مدخلات نظام اكتساب العملاء — تُدار وفق تكلفة الموعد المحجوز، ويتم التواصل مع كل عميل ناتج خلال ثلاث دقائق على مدار الساعة.',
-    changefreq: 'monthly', priority: 0.85,
-    breadcrumbs: [
-      { name: 'Home', name_ar: 'الرئيسية', url: '/' },
-      { name: 'Services', name_ar: 'الخدمات', url: '/services' },
-      { name: 'Paid Social', name_ar: 'الإعلانات الممولة', url: '/services/paid-social' },
-    ],
-    service: {
-      name: 'Paid Social as an Acquisition Channel',
-      name_ar: 'الإعلانات الممولة كقناة اكتساب',
-      serviceType: 'Lead Generation',
-      description: 'Paid campaigns on Meta, TikTok and Google run as one demand input to the client acquisition system.',
-    },
-  },
-  {
     path: '/services/creative',
     title: 'Creative & Messaging for Acquisition Campaigns | Ignite Scale',
     description: 'Ad creative, video and copy produced to feed the acquisition system with qualified enquiries — tested against booked appointments rather than engagement.',
@@ -189,8 +170,12 @@ const GROUP_CRUMB = {
   industry: { name: 'Industries', name_ar: 'القطاعات', url: '/industries/aesthetic-clinics' },
 }
 
+/* Routes retired in the advertising-services removal. Filtered defensively so a stale
+   entry in growthPages.js can never reintroduce a URL that vercel.json now 301s away. */
+export const RETIRED_PATHS = new Set(['/services/google-ads', '/services/paid-social'])
+
 ROUTES.push(
-  ...GROWTH_PAGES.map((p) => ({
+  ...GROWTH_PAGES.filter((p) => !RETIRED_PATHS.has(p.path)).map((p) => ({
     path: p.path,
     title: p.title,
     description: p.description,
@@ -217,7 +202,7 @@ ROUTES.push(
   {
     path: '/about',
     title: 'About Ignite Scale — Client Acquisition Systems, Built Around Speed',
-    description: 'Ignite Scale is a UK-founded client acquisition systems company working with service businesses across many industries: clinics, real estate, home services, consultants and premium services. Every lead contacted within three minutes, 24/7.',
+    description: 'Ignite Scale is a client acquisition systems company working with service businesses across many industries: clinics, real estate, home services, consultants and premium services. Every lead contacted within three minutes, 24/7.',
     changefreq: 'monthly', priority: 0.7,
     breadcrumbs: [
       { name: 'Home', name_ar: 'الرئيسية', url: '/' },

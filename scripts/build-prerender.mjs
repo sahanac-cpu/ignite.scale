@@ -25,8 +25,8 @@ function jsonScript(id, payload) {
   return `<script type="application/ld+json" data-schema="${id}">${JSON.stringify(payload)}</script>`
 }
 
-/* Canonical entity: UK-registered ProfessionalService with no geographic restriction.
-   One identity everywhere — UK-founded, multi-industry, 24/7 speed-to-lead, GBP pricing.
+/* Canonical entity: ProfessionalService with no geographic restriction or targeting.
+   One identity everywhere — multi-industry, 24/7 speed-to-lead.
    Must stay in sync with src/components/SEOMeta.jsx. */
 function organizationJsonLd() {
   return {
@@ -35,13 +35,12 @@ function organizationJsonLd() {
     '@id': `${SITE}#org`,
     name: 'Ignite Scale',
     alternateName: ['ignite-scale', 'ignite.scale', 'ignite-scale.com', 'IgniteScale'],
-    description: 'UK-founded client acquisition systems company working with service businesses across many industries and geographies. We build the lead generation, lead routing, conversion tracking and 24/7 follow-up infrastructure that turns demand into booked appointments and reportable revenue — every lead contacted within three minutes. SEO is available as an optional add-on layer. Priced in GBP.',
+    description: 'Client acquisition systems company working with service businesses across many industries and geographies. We build the lead generation, lead routing, conversion tracking and 24/7 follow-up infrastructure that turns demand into booked appointments and reportable revenue — every lead contacted within three minutes. SEO is available as an optional add-on layer.',
     url: SITE,
     logo: `${SITE}/logo.svg`,
     image: `${SITE}/og-image.jpg`,
-    telephone: '+442079460958',
+    telephone: '+971563210551',
     email: 'admin@ignite-scale.com',
-    address: { '@type': 'PostalAddress', addressLocality: 'London', addressCountry: 'GB' },
     areaServed: { '@type': 'Place', name: 'Worldwide' },
     knowsAbout: [
       'Client acquisition systems',
@@ -65,7 +64,7 @@ function organizationJsonLd() {
         { '@type': 'OfferCatalogItem', name: '24/7 Speed-to-Lead Response' },
         { '@type': 'OfferCatalogItem', name: 'Lead Capture & Routing' },
         { '@type': 'OfferCatalogItem', name: 'CRM Funnel Systems' },
-        { '@type': 'OfferCatalogItem', name: 'Demand Generation (Paid & Outbound)' },
+        { '@type': 'OfferCatalogItem', name: 'Demand Generation & Outbound' },
         { '@type': 'OfferCatalogItem', name: 'Reporting & Revenue Attribution' },
         { '@type': 'OfferCatalogItem', name: 'SEO (Optional Add-On Layer)' },
       ],
@@ -198,8 +197,8 @@ function renderHead(route) {
   const arUrl = route.path === '/' ? `${SITE}/ar` : `${SITE}/ar${route.path}`
   const canonical = locale === 'ar' ? arUrl : enUrl
   const ogType = route.article ? 'article' : 'website'
-  const ogLocale = locale === 'ar' ? 'ar_AE' : 'en_US'
-  const ogLocaleAlt = locale === 'ar' ? 'en_US' : 'ar_AE'
+  const ogLocale = locale === 'ar' ? 'ar' : 'en_US'
+  const ogLocaleAlt = locale === 'ar' ? 'en_US' : 'ar'
 
   const scripts = []
   scripts.push(jsonScript('organization', organizationJsonLd()))

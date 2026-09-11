@@ -13,13 +13,13 @@ The product is the **system**, not a channel:
 - **24/7 speed-to-lead — the headline feature.** Every lead, on every channel, at any hour, is
   contacted within **three minutes**. Nights, weekends and holidays included.
 - **Lead capture and routing** — one CRM pipeline for every source, tagged and routed on arrival.
-- **Demand generation** — paid ads and outbound are *inputs that feed the system*, not the offer.
+- **Demand generation** — organic and outbound inputs that feed the system, not the offer.
 - **Conversion tracking and revenue attribution** — measured in cost per booked appointment.
 - **SEO is an optional add-on layer** — an additional acquisition and optimisation layer, never
   the primary service.
 
-The site does not claim landing-page or web-design services, is not positioned around any single
-city or country, and carries no testimonials, star ratings or client-result figures.
+The site does not claim advertising, landing-page or web-design services, states no geographic
+target, and carries no testimonials, star ratings or client-result figures.
 
 ## Stack
 

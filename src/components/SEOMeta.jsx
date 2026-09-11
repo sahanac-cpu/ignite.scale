@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 
 const SITE = 'https://ignite-scale.com'
 const BRAND = 'Ignite Scale'
-const PHONE = '+442079460958'
+const PHONE = '+971563210551'
 const EMAIL = 'admin@ignite-scale.com'
 
 function upsertMeta(selector, attrs) {
@@ -82,7 +82,7 @@ export default function SEOMeta({
     upsertMeta('meta[property="og:image"]', { create: { property: 'og:image' }, value: ogImage })
     upsertMeta('meta[property="og:image:width"]', { create: { property: 'og:image:width' }, value: '1200' })
     upsertMeta('meta[property="og:image:height"]', { create: { property: 'og:image:height' }, value: '630' })
-    upsertMeta('meta[property="og:locale"]', { create: { property: 'og:locale' }, value: locale === 'ar' ? 'ar_AE' : 'en_US' })
+    upsertMeta('meta[property="og:locale"]', { create: { property: 'og:locale' }, value: locale === 'ar' ? 'ar' : 'en_US' })
 
     upsertMeta('meta[name="twitter:card"]', { create: { name: 'twitter:card' }, value: 'summary_large_image' })
     upsertMeta('meta[name="twitter:title"]', { create: { name: 'twitter:title' }, value: title })
@@ -95,17 +95,12 @@ export default function SEOMeta({
       '@id': `${SITE}#org`,
       name: BRAND,
       alternateName: ['ignite-scale', 'ignite.scale', 'ignite-scale.com', 'IgniteScale'],
-      description: 'UK-founded client acquisition systems company working with service businesses across many industries and geographies. We build the lead generation, lead routing, conversion tracking and 24/7 follow-up infrastructure that turns demand into booked appointments and reportable revenue — every lead contacted within three minutes. SEO is available as an optional add-on layer.',
+      description: 'Client acquisition systems company working with service businesses across many industries and geographies. We build the lead generation, lead routing, conversion tracking and 24/7 follow-up infrastructure that turns demand into booked appointments and reportable revenue — every lead contacted within three minutes. SEO is available as an optional add-on layer.',
       url: SITE,
       logo: `${SITE}/logo.svg`,
       image: `${SITE}/og-image.jpg`,
       telephone: PHONE,
       email: EMAIL,
-      address: {
-        '@type': 'PostalAddress',
-        addressLocality: 'London',
-        addressCountry: 'GB',
-      },
       areaServed: { '@type': 'Place', name: 'Worldwide' },
       knowsAbout: [
         'Client acquisition systems',
