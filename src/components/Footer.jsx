@@ -13,8 +13,7 @@ export default function Footer() {
         { label: t('24/7 Speed-to-Lead', 'الاستجابة على مدار الساعة'), href: `${base}/services/speed-to-lead` },
         { label: t('CRM Funnels', 'قمعات CRM'), href: `${base}/services/crm-funnels` },
         { label: t('SEO (optional add-on)', 'تحسين البحث (إضافة اختيارية)'), href: `${base}/services/seo` },
-        { label: t('Google Ads', 'إعلانات قوقل'), href: `${base}/services/google-ads` },
-        { label: t('Paid Social', 'إعلانات ممولة'), href: `${base}/services/paid-social` },
+        { label: t('Reporting & Attribution', 'التقارير ونسب الإيرادات'), href: `${base}/services/reporting-attribution` },
       ],
     },
     {
@@ -57,11 +56,13 @@ export default function Footer() {
 
       {/* CTA band */}
       <div className="border-b border-white/[0.05] py-20 px-6 md:px-12 lg:px-24">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
-          <div>
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:flex-wrap items-start md:items-center justify-between gap-8">
+          {/* min-w-0 + a flexible basis stop the headline forcing the row wider than the
+              viewport: below ~1100px the CTA button wraps onto its own line instead. */}
+          <div className="min-w-0 flex-1 basis-[min(100%,30rem)]">
             <h3
-              className="text-white font-body font-semibold leading-[0.95] tracking-tight"
-              style={{ fontSize: 'clamp(36px, 5.5vw, 72px)' }}
+              className="text-white font-body font-semibold leading-[1.06] tracking-tight break-words [text-wrap:balance]"
+              style={{ fontSize: 'clamp(30px, 4.4vw, 64px)', maxWidth: '20ch' }}
             >
               {t('Ready to', 'هل أنت مستعد لِـ')}{' '}
               <em
@@ -104,18 +105,17 @@ export default function Footer() {
             </div>
             <p className="text-white/25 text-sm leading-relaxed max-w-xs mb-6 font-body font-light">
               {t(
-                'A UK-founded client acquisition systems company working with high-value service businesses across many industries and geographies. We build the lead generation, routing, 24/7 follow-up and attribution infrastructure that turns demand into booked appointments and reportable revenue — every lead contacted within three minutes.',
-                'شركة أنظمة اكتساب عملاء تأسست في المملكة المتحدة وتخدم الأنشطة الخدمية عالية القيمة في الإمارات — دبي وأبوظبي والشارقة. نبني بنية تحسين البحث والإعلانات وصفحات الهبوط وCRM والمتابعة التي تحوّل الطلب إلى مواعيد محجوزة وإيرادات قابلة للقياس.'
+                'A client acquisition systems company working with high-value service businesses. We build the lead capture, routing, 24/7 follow-up and attribution infrastructure that turns demand into booked appointments and reportable revenue — every lead contacted within three minutes.',
+                'شركة أنظمة اكتساب عملاء تعمل مع الأنشطة الخدمية عالية القيمة. نبني بنية التقاط العملاء والتوجيه والمتابعة على مدار الساعة ونسب الإيرادات التي تحوّل الطلب إلى مواعيد محجوزة وإيرادات قابلة للقياس.'
               )}
             </p>
             <div className="space-y-2">
-              <div className="label-sm">{t('UK-founded · Every lead answered in 3 minutes, 24/7', 'تأسست في المملكة المتحدة · رد خلال ٣ دقائق على مدار الساعة')}</div>
-              <div className="text-white/35 text-sm font-body">{t('Registered in London, UK', 'مسجّلة في لندن، المملكة المتحدة')}</div>
+              <div className="label-sm">{t('Every lead answered in 3 minutes, 24/7', 'رد على كل عميل خلال ٣ دقائق على مدار الساعة')}</div>
               <a href="mailto:admin@ignite-scale.com" className="text-white/35 text-sm hover:text-accent transition-colors block font-body" style={{ direction: 'ltr' }}>
                 admin@ignite-scale.com
               </a>
-              <a href="tel:+442079460958" className="text-white/35 text-sm hover:text-accent transition-colors block font-body" style={{ direction: 'ltr' }}>
-                +44 20 7946 0958
+              <a href="tel:+971563210551" className="text-white/35 text-sm hover:text-accent transition-colors block font-body" style={{ direction: 'ltr' }}>
+                +971 56 321 0551
               </a>
             </div>
           </div>

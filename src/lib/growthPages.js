@@ -31,7 +31,7 @@ export const GROWTH_PAGES = [
       {
         h: 'Why campaigns fail and systems don’t',
         ps: [
-          'Most growing businesses don’t have a traffic problem. They have a system problem. Ads generate enquiries that sit unanswered for hours. SEO drives visitors to pages that don’t convert. Leads live in WhatsApp threads on someone’s personal phone, and nobody can say which unit of spend produced which booked appointment.',
+          'Most growing businesses don’t have a traffic problem. They have a system problem. Demand generation produces enquiries that sit unanswered for hours. SEO drives visitors to pages that don’t convert. Leads live in WhatsApp threads on someone’s personal phone, and nobody can say which unit of spend produced which booked appointment.',
           'Agencies keep selling more traffic into that leaking bucket, because traffic is what they’re paid to deliver. We’re paid to deliver something else: a system where every layer is connected and every result is traceable.',
         ],
       },
@@ -40,7 +40,7 @@ export const GROWTH_PAGES = [
         ps: ['Remove any layer and the others underperform. That is why we do not sell channels — we install systems.'],
         bulletsTitle: 'What we install',
         bullets: [
-          'Demand — paid channels are one input feeding the system, alongside referral, organic and outbound sources',
+          'Demand — the channels that feed the system, alongside referral, organic and outbound sources',
           'Capture — a CRM pipeline that collects every lead from every source: forms, WhatsApp, calls, ad lead forms',
           'Routing — every enquiry is qualified and routed to the right person or sequence the moment it lands',
           'Follow-up — 24/7 response: every lead is contacted within three minutes, then followed up for weeks',
@@ -50,7 +50,7 @@ export const GROWTH_PAGES = [
       {
         h: 'What you own',
         ps: [
-          'Everything. Ad accounts stay in your name with us added as a partner. Ad spend bills directly to your card. The CRM, the automations and the data are your property. If we ever part ways, the system keeps working — that is the difference between infrastructure and a retainer.',
+          'Everything. The CRM, the automations, the tracking and the data are your property, held in your own accounts. If we ever part ways, the system keeps working — that is the difference between infrastructure and a retainer.',
         ],
       },
       {
@@ -66,8 +66,7 @@ export const GROWTH_PAGES = [
       { q: 'What is the three-minute rule?', a: 'Every new lead, on every channel, at any hour, receives a first response within three minutes. Response speed is the single largest lever on booking rate, so we treat it as the system’s headline commitment rather than a nice-to-have.' },
       { q: 'Is SEO included?', a: 'SEO is an optional add-on layer, not the core product. Where organic search is a meaningful source for your market, we add it as an additional acquisition and optimisation layer on top of the system.' },
       { q: 'Why do you scope after the audit?', a: 'Because the right build depends on your industry, offer, CRM maturity, follow-up capacity and current demand. We explain the required stages after the audit rather than publishing generic packages.' },
-      { q: 'Do we own the system?', a: 'Yes. Ad accounts, CRM, automations and data all remain your property. We build in your accounts, not ours.' },
-      { q: 'Why do you charge in GBP?', a: 'Ignite Scale is a UK-founded company delivering UK-standard strategy, contracts and reporting to growing businesses. GBP pricing reflects that standard — clients evaluate the investment on cost per booked appointment, not currency.' },
+      { q: 'Do we own the system?', a: 'Yes. The CRM, automations, tracking and data all remain your property. We build in your accounts, not ours.' },
     ],
     related: [
       { label: '24/7 Speed-to-Lead', to: '/services/speed-to-lead' },
@@ -107,12 +106,12 @@ export const GROWTH_PAGES = [
       {
         h: 'Timeline, honestly',
         ps: [
-          'Lower-competition terms move in 3–4 months. Competitive competitive commercial keywords take 6–12 months. That is the truth of the channel — which is why our systems pair SEO with paid acquisition to cover the gap while organic compounds.',
+          'Lower-competition terms move in 3–4 months. Competitive commercial keywords take 6–12 months. That is the truth of the channel — which is why our systems pair SEO with the other channels that feed demand, so the gap is covered while organic compounds.',
         ],
       },
     ],
     faqs: [
-      { q: 'How long does SEO take to work ?', a: 'Meaningful movement typically appears in 3–4 months for lower-competition terms and 6–12 months for competitive competitive commercial keywords. Paid acquisition covers the gap while SEO compounds.' },
+      { q: 'How long does SEO take to work?', a: 'Meaningful movement typically appears in 3–4 months for lower-competition terms and 6–12 months for competitive commercial keywords. The other demand channels cover the gap while SEO compounds.' },
       { q: 'How do you measure SEO revenue?', a: 'Organic enquiries are captured in your CRM tagged by entry page and query theme, then followed through to booked appointments and closed revenue. SEO reports in pipeline, not positions.' },
       { q: 'Do you optimise for AI search like ChatGPT and Google AI Overviews?', a: 'Yes. Every key page carries extraction-ready answer blocks, FAQ schema and citation-ready definitions designed to be quoted by AI search engines — where a growing share of buyers now start.' },
       { q: 'Do you do Arabic SEO?', a: 'Our core programs are English-first, where most commercial search value for premium services sits. Arabic content is added where the data justifies it.' },
@@ -129,9 +128,9 @@ export const GROWTH_PAGES = [
     group: 'service',
     kicker: 'CRM infrastructure',
     title: 'CRM Funnel Systems — Lead-to-Revenue Pipelines | Ignite Scale',
-    description: 'CRM funnels that stop paid leads going to waste: one pipeline for every lead source, automated follow-up, booking integration and revenue reporting. Built for growing businesses.',
-    h1: 'CRM Funnels: The System That Stops Paid Leads Going to Waste',
-    answer: 'A CRM funnel connects every paid lead to follow-up, booking, and revenue reporting. Ignite Scale builds CRM funnels for growing businesses that capture leads from forms, WhatsApp, calls and ad lead forms into one pipeline — with automation that responds in seconds and reporting that shows what each lead is worth.',
+    description: 'CRM funnels that stop hard-won leads going to waste: one pipeline for every lead source, automated follow-up, booking integration and revenue reporting. Built for growing businesses.',
+    h1: 'CRM Funnels: The System That Stops Hard-Won Leads Going to Waste',
+    answer: 'A CRM funnel connects every lead to follow-up, booking, and revenue reporting. Ignite Scale builds CRM funnels for growing businesses that capture leads from forms, WhatsApp and calls into one pipeline — with automation that responds in seconds and reporting that shows what each lead is worth.',
     sections: [
       {
         h: 'You are paying for leads twice',
@@ -144,7 +143,7 @@ export const GROWTH_PAGES = [
         ps: [],
         bullets: [
           'Pipeline design — stages that mirror how your business actually sells, from new enquiry to closed revenue',
-          'Lead routing — every source (website forms, Meta and Google lead forms, WhatsApp, calls) lands in one place, tagged by origin',
+          'Lead routing — every source (website forms, channel lead forms, WhatsApp, calls) lands in one place, tagged by origin',
           'Speed-to-lead automation — instant WhatsApp and email response the moment an enquiry arrives',
           'Booking integration — calendar links, reminders and no-show recovery sequences',
           'Dashboards — spend, leads, appointments and revenue on one screen',
@@ -159,9 +158,9 @@ export const GROWTH_PAGES = [
       },
     ],
     faqs: [
-      { q: 'What is a CRM funnel?', a: 'A CRM funnel is a pipeline that captures every lead from every source, triggers automated follow-up by WhatsApp and email, books appointments, and reports which campaigns produced revenue.' },
+      { q: 'What is a CRM funnel?', a: 'A CRM funnel is a pipeline that captures every lead from every source, triggers automated follow-up by WhatsApp and email, books appointments, and reports which sources produced revenue.' },
       { q: 'Which CRM do you use?', a: 'We implement on proven platforms suited to service businesses and integrate with what you already have. The pipeline, automations and data are configured in your account and remain yours.' },
-      { q: 'Can it connect to Meta and Google lead forms?', a: 'Yes. Ad-platform lead forms sync into the pipeline in real time, trigger instant follow-up, and send conversion data back to the ad platforms to improve lead quality.' },
+      { q: 'Can it connect to the lead forms we already use?', a: 'Yes. Lead forms and enquiry sources sync into the pipeline in real time and trigger instant follow-up, so a lead is contacted within three minutes regardless of where it came from.' },
       { q: 'What if my team won’t use it?', a: 'Adoption is part of the build. We design stages around how your team already works, train them directly, and keep dashboards simple enough that managers actually check them.' },
     ],
     related: [
@@ -221,46 +220,6 @@ export const GROWTH_PAGES = [
     service: { name: '24/7 Speed-to-Lead Response', serviceType: 'Lead Response and Follow-Up Automation', description: 'Round-the-clock lead response held to a three-minute rule: instant qualification, booking, reminders, no-show recovery and human handoff.' },
   },
   {
-    path: '/services/google-ads',
-    group: 'service',
-    kicker: 'Paid search',
-    title: 'Google Ads for High-Intent Leads | Ignite Scale',
-    description: 'Google Ads for high-intent searches: intent-tiered keywords, disciplined negatives, message-matched destinations and CRM-fed offline conversions. Measured in cost per booked appointment.',
-    h1: 'Google Ads for High-Intent Searches — Not Wasted Clicks',
-    answer: 'Ignite Scale runs Google Ads for growing businesses against one metric: cost per booked appointment. Intent-tiered keywords capture buyers who are ready to enquire, disciplined negative keywords cut waste, and CRM-fed offline conversions teach Google to find leads that actually book — not just click.',
-    sections: [
-      {
-        h: 'clicks are expensive. Waste is optional.',
-        ps: [
-          'Premium competitive niches carry some of the highest CPCs in the region — which makes discipline the whole game. Broad match on a homepage with no negative keyword list is how budgets die. Every campaign we run pairs tightly-themed ad groups with the page on your site that answers that exact search, and a negative list that grows weekly.',
-        ],
-      },
-      {
-        h: 'The build',
-        ps: [],
-        bullets: [
-          'Intent-tiered keyword strategy — “ready now” terms funded first, research terms only when the economics work',
-          'Message-matched destinations — each ad group points at the page on your site that answers that exact search',
-          'Offline conversion imports — your CRM tells Google which clicks became booked appointments, so the algorithm optimises for revenue, not form-fills',
-          'Call and WhatsApp tracking — buyers often skip forms entirely; we track those paths too',
-          'Weekly negative keyword mining and search-term review',
-          'Transparent reporting — spend, leads, appointments and CPBA, in your account, visible any time',
-        ],
-      },
-    ],
-    faqs: [
-      { q: 'How do you size Google Ads spend?', a: 'We size media after the audit based on competition, expected conversion rate, sales capacity and how quickly the business needs statistically useful data. Spend is billed directly to your own ad accounts.' },
-      { q: 'Why is cost per lead the wrong metric?', a: 'Because a cheap lead that never answers the phone is worthless. Cost per booked appointment counts what acquisition actually delivers, and our CRM integration makes it measurable.' },
-      { q: 'Do you work in our ad account or yours?', a: 'Yours, always. You keep the account, the history and the data; we operate as a partner with admin access.' },
-    ],
-    related: [
-      { label: 'Google Ads', to: '/services/google-ads' },
-      { label: '24/7 Speed-to-Lead', to: '/services/speed-to-lead' },
-      { label: 'Reporting & Revenue Attribution', to: '/services/reporting-attribution' },
-    ],
-    service: { name: 'Google Ads Management', serviceType: 'Pay Per Click Advertising', description: 'High-intent Google Ads for growing businesses with CRM-fed offline conversions and CPBA reporting.' },
-  },
-  {
     path: '/services/reporting-attribution',
     group: 'service',
     kicker: 'Measurement',
@@ -282,7 +241,7 @@ export const GROWTH_PAGES = [
           'Pixel and server-side tracking on every page and form, with UTMs preserved end-to-end',
           'WhatsApp and call attribution — the enquiry paths buyers actually use',
           'CRM stage tracking — every lead carries its source through the pipeline to revenue',
-          'Offline conversion sync back to Google and Meta, so the platforms optimise for bookings',
+          'Booked-appointment data fed back to the source that produced it, so decisions rest on revenue',
           'One dashboard — spend, leads, appointments, show rate, CPBA and attributed revenue',
         ],
       },
@@ -301,7 +260,6 @@ export const GROWTH_PAGES = [
     related: [
       { label: 'CRM Funnel Systems', to: '/services/crm-funnels' },
       { label: 'Client Acquisition Systems', to: '/services/client-acquisition-systems' },
-      { label: 'Google Ads', to: '/services/google-ads' },
     ],
     service: { name: 'Reporting & Revenue Attribution', serviceType: 'Marketing Analytics', description: 'End-to-end attribution: tracking, CRM stage reporting, offline conversion sync and live revenue dashboards.' },
   },
@@ -331,7 +289,7 @@ export const GROWTH_PAGES = [
       {
         h: 'The system we install',
         ps: [
-          'Demand: Meta campaigns for elective, visual treatments plus Google for active treatment searches. Conversion: a treatment-level enquiry path with pricing frames and proof. Follow-up: 24/7 response within three minutes that qualifies seriousness and takes a deposit-secured booking. Protection: reminders, no-show recovery, and review automation after every visit.',
+          'Demand: the channels that feed the system, matched to elective, visual treatments and to active treatment searches. Conversion: a treatment-level enquiry path with pricing frames and proof. Follow-up: 24/7 response within three minutes that qualifies seriousness and takes a deposit-secured booking. Protection: reminders, no-show recovery, and review automation after every visit.',
           'Everything reports to one number per treatment: cost per booked consultation — and behind it, revenue per campaign.',
         ],
       },
@@ -339,7 +297,7 @@ export const GROWTH_PAGES = [
     faqs: [
       { q: 'How do you compete with discount clinics?', a: 'You don’t — you position out of their market. Qualification funnels, premium framing and deposit bookings repel bargain-hunters and select for patients choosing on outcome and trust, where your margins live.' },
       { q: 'What lifts no-show rates fastest?', a: 'Deposits at booking plus automated reminder and recovery sequences. Together they routinely move show rates dramatically within the first month.' },
-      { q: 'Is this compliant with healthcare advertising rules?', a: 'Yes — creative and claims are built within the rules and signed off by your clinical team before launch.' },
+      { q: 'Is this compliant with healthcare marketing rules?', a: 'Yes — messaging and claims are built within the rules and signed off by your clinical team before launch.' },
     ],
     related: [
       { label: 'Aesthetic Clinics', to: '/industries/aesthetic-clinics' },
@@ -361,14 +319,14 @@ export const GROWTH_PAGES = [
       {
         h: 'The high-value treatment opportunity',
         ps: [
-          'Routine dentistry fills schedules; high-value treatments build clinics. An implant case is worth many multiples of a cleaning, the patient journey starts with a Google search, and the deciding factors — credibility, clarity, financing — are all buildable assets. Most dental marketing ignores this and advertises the brand generically. We build per-treatment economics instead.',
+          'Routine dentistry fills schedules; high-value treatments build clinics. An implant case is worth many multiples of a cleaning, the patient journey starts with a Google search, and the deciding factors — credibility, clarity, financing — are all buildable assets. Most dental marketing ignores this and promotes the brand generically. We build per-treatment economics instead.',
         ],
       },
       {
         h: 'What the dental system includes',
         ps: [],
         bullets: [
-          'Google Ads on treatment and emergency searches with call and WhatsApp tracking',
+          'Demand routed from treatment and emergency enquiries, with call and WhatsApp tracking',
           'Treatment pages with monthly-payment framing — financing clarity routinely outconverts price-hiding',
           'Instant WhatsApp response and booking, including out-of-hours emergency enquiries',
           'Insurance vs high-value qualification routing, so coordinators focus where value is',
@@ -385,7 +343,6 @@ export const GROWTH_PAGES = [
     related: [
       { label: 'Dental Clinics', to: '/industries/dental-clinics' },
       { label: '24/7 Speed-to-Lead', to: '/services/speed-to-lead' },
-      { label: 'Google Ads', to: '/services/google-ads' },
     ],
     service: { name: 'Dental Clinic Patient Acquisition', serviceType: 'Healthcare Marketing', description: 'High-value treatment acquisition systems for dental clinics.' },
     cta: 'Book a Clinic Acquisition Audit',
@@ -418,7 +375,7 @@ export const GROWTH_PAGES = [
       },
     ],
     faqs: [
-      { q: 'Can you market regulated medical services ?', a: 'Yes — within healthcare advertising rules, with claims and creative signed off by your clinical leadership before launch.' },
+      { q: 'Can you market regulated medical services?', a: 'Yes — within healthcare marketing rules, with claims and messaging signed off by your clinical leadership before launch.' },
       { q: 'How do you handle insurance-mix patients?', a: 'Qualification in the booking flow identifies insurance vs self-pay early and routes each to the correct path, keeping specialist calendars weighted toward the service lines you want to grow.' },
       { q: 'Which service lines respond best?', a: 'Self-pay lines with active search demand — dermatology, physio, dental, diagnostics, IV therapy and specialist consultations typically lead. The audit maps demand per department.' },
     ],
@@ -465,7 +422,6 @@ export const GROWTH_PAGES = [
     ],
     related: [
       { label: 'Real Estate', to: '/industries/real-estate' },
-      { label: 'Google Ads', to: '/services/google-ads' },
       { label: 'CRM Funnel Systems', to: '/services/crm-funnels' },
     ],
     service: { name: 'Real Estate Acquisition Systems', serviceType: 'Real Estate Marketing', description: 'Owned lead generation and nurture systems for brokerages and developers.' },
@@ -482,19 +438,19 @@ export const GROWTH_PAGES = [
       {
         h: 'Why setup firms lose deals they paid for',
         ps: [
-          'The lead cost is brutal and the follow-up is casual — that mismatch defines the industry. A founder comparing freezone options at midnight in Berlin enquires with five firms; four respond the next afternoon with a generic PDF. The firm that responds in seconds, asks intelligent qualification questions and books a consultation while the founder is still at their desk wins disproportionately.',
+          'The lead cost is brutal and the follow-up is casual — that mismatch defines the industry. A founder comparing options at midnight, in a time zone nowhere near yours, enquires with five firms; four respond the next afternoon with a generic PDF. The firm that responds in seconds, asks intelligent qualification questions and books a consultation while the founder is still at their desk wins disproportionately.',
         ],
       },
       {
         h: 'The system for setup consultants',
         ps: [],
         bullets: [
-          'Google Ads on high-intent terms with aggressive negative discipline',
-          'Cost-calculator and freezone-comparison funnels capturing earlier-stage research demand',
+          'High-intent enquiry capture across the channels that feed the system',
+          'Cost-calculator and jurisdiction-comparison funnels capturing earlier-stage research demand',
           'Instant automated response and qualification, 24/7 across time zones',
           'Consultation booking with time-zone-aware slots',
           'Proposal tracking and structured follow-up to close — most deals are won in touches 3–8',
-          'Revenue attribution by campaign and service line (mainland, freezone, visas, renewals)',
+          'Revenue attribution by source and service line (entity setup, visas, renewals)',
         ],
       },
     ],
@@ -505,7 +461,6 @@ export const GROWTH_PAGES = [
     ],
     related: [
       { label: 'Business Setup', to: '/industries/business-setup' },
-      { label: 'Google Ads', to: '/services/google-ads' },
       { label: 'Client Acquisition Systems', to: '/services/client-acquisition-systems' },
     ],
     service: { name: 'Business Setup Client Acquisition', serviceType: 'Lead Generation', description: 'Acquisition systems for business setup and company formation consultants.' },
@@ -533,14 +488,14 @@ export const GROWTH_PAGES = [
           'Scored pipelines — funding, eligibility signals and timeline determine routing and priority',
           'Credibility-led follow-up — process transparency, honest timelines and verifiable credentials instead of promises',
           'Automated document-collection flows once an applicant engages',
-          'Per-programme attribution: which campaigns produce paid retainers, not just enquiries',
+          'Per-programme attribution: which sources produce fee-paying clients, not just enquiries',
         ],
       },
     ],
     faqs: [
       { q: 'How do you market ethically in this niche?', a: 'No guaranteed-outcome claims, transparent eligibility criteria and honest timelines. It filters out fantasy-shoppers and builds exactly the trust serious applicants are looking for — ethics and conversion align here.' },
       { q: 'Can you reduce time wasted on ineligible enquiries?', a: 'Substantially — the eligibility checker plus qualification sequence means consultants speak mostly with funded, plausible applicants.' },
-      { q: 'Which visa programmes should we advertise?', a: 'The ones where your economics and success rates are strongest; the audit maps search demand per programme against your margins.' },
+      { q: 'Which visa programmes should we focus on?', a: 'The ones where your economics and success rates are strongest; the audit maps search demand per programme against your margins.' },
     ],
     related: [
       { label: 'Client Acquisition Systems', to: '/services/client-acquisition-systems' },
@@ -582,7 +537,6 @@ export const GROWTH_PAGES = [
       { q: 'Can you keep our marketing discreet?', a: 'Yes — precision targeting over mass visibility, private enquiry flows, and no client names used anywhere without written consent.' },
     ],
     related: [
-      { label: 'Google Ads', to: '/services/google-ads' },
       { label: '24/7 Speed-to-Lead', to: '/services/speed-to-lead' },
       { label: 'Client Acquisition Systems', to: '/services/client-acquisition-systems' },
     ],
@@ -623,7 +577,6 @@ export const GROWTH_PAGES = [
     ],
     related: [
       { label: 'CRM Funnel Systems', to: '/services/crm-funnels' },
-      { label: 'Google Ads', to: '/services/google-ads' },
       { label: 'WhatsApp Automation', to: '/services/speed-to-lead' },
     ],
     service: { name: 'Private Education Enrolment Systems', serviceType: 'Education Marketing', description: 'Enrolment acquisition systems for schools, nurseries and tutoring centres.' },

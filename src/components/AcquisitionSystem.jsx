@@ -6,10 +6,10 @@ const ease = [0.22, 1, 0.36, 1]
 
 const LAYERS = [
   { n: '01', h: 'Diagnose', p: 'We map your industry, competitors, offer, lead sources, response gaps and current revenue leaks before touching traffic.', to: '/audit' },
-  { n: '02', h: 'Capture demand', p: 'Paid channels, outbound and referral feed the system with qualified enquiries. SEO is an optional extra layer.', to: '/services/client-acquisition-systems' },
+  { n: '02', h: 'Capture demand', p: 'The channels that feed the system — outbound, referral, partnerships and organic — bring qualified enquiries in. SEO is an optional extra layer.', to: '/services/client-acquisition-systems' },
   { n: '03', h: 'Respond in 3 minutes', p: 'Every lead is contacted within three minutes, 24/7 — qualified, routed and offered a booking before a competitor replies.', to: '/services/speed-to-lead' },
   { n: '04', h: 'Route follow-up', p: 'CRM and WhatsApp automation route every lead, protect response time and keep follow-up moving after the first message.', to: '/services/crm-funnels' },
-  { n: '05', h: 'Measure and scale', p: 'Attribution shows which industry page, campaign and follow-up path produced appointments, pipeline and revenue.', to: '/services/reporting-attribution' },
+  { n: '05', h: 'Measure and scale', p: 'Attribution shows which industry page, source and follow-up path produced appointments, pipeline and revenue.', to: '/services/reporting-attribution' },
 ]
 
 const INDUSTRIES = [
@@ -45,7 +45,7 @@ export default function AcquisitionSystem() {
             <p style={{ fontFamily: 'var(--font-body)', fontSize: 'clamp(14.5px, 1.4vw, 16.5px)', lineHeight: 1.85, color: 'var(--ink-dim)', margin: '24px 0 0', maxWidth: '64ch' }}>
               Most service businesses already generate enquiries. Then the system fails: leads sit unanswered
               for hours, WhatsApp messages go to a personal phone, no-shows aren’t rescheduled, and nobody can say
-              which unit of ad spend produced which booked appointment. Agencies keep selling more traffic into a
+              which unit of spend produced which booked appointment. Agencies keep selling more traffic into a
               leaking bucket. We fix the bucket first.
             </p>
           </motion.div>
@@ -83,7 +83,7 @@ export default function AcquisitionSystem() {
             Who we help
           </span>
           <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 'clamp(28px, 4vw, 50px)', letterSpacing: '-0.02em', color: 'var(--ink)', margin: '18px 0 clamp(28px,4vw,44px)' }}>
-            Trusted by businesses across <span style={{ fontStyle: 'italic', color: 'var(--accent)' }}>many industries</span>
+            Built for businesses across <span style={{ fontStyle: 'italic', color: 'var(--accent)' }}>many industries</span>
           </h2>
           <p style={{ fontFamily: 'var(--font-body)', fontSize: 'clamp(14px, 1.35vw, 16px)', lineHeight: 1.8, color: 'var(--ink-dim)', margin: '-14px 0 clamp(28px,4vw,44px)', maxWidth: '64ch' }}>
             Clinics, real estate, home services, business setup, immigration, private education and B2B

@@ -21,8 +21,8 @@ function getServices(t) {
       title: t('Lead Capture & Routing', 'التقاط العملاء وتوجيههم'),
       tagline: t('One pipeline for every source', 'خط أنابيب واحد لكل المصادر'),
       body: t(
-        'Every enquiry — web form, ad lead form, WhatsApp, phone call, referral — lands in one CRM pipeline, tagged by origin and scored. Routing rules send each lead to the right person or sequence immediately, so nothing depends on someone remembering.',
-        'كل استفسار — نموذج الموقع أو الإعلانات أو واتساب أو مكالمة أو توصية — يصل إلى خط أنابيب CRM واحد، موسوماً بمصدره ومصنّفاً. قواعد التوجيه ترسل كل عميل إلى الشخص أو التسلسل الصحيح فوراً، دون الاعتماد على الذاكرة.'
+        'Every enquiry — web form, WhatsApp, phone call, referral — lands in one CRM pipeline, tagged by origin and scored. Routing rules send each lead to the right person or sequence immediately, so nothing depends on someone remembering.',
+        'كل استفسار — نموذج الموقع أو واتساب أو مكالمة أو توصية — يصل إلى خط أنابيب CRM واحد، موسوماً بمصدره ومصنّفاً. قواعد التوجيه ترسل كل عميل إلى الشخص أو التسلسل الصحيح فوراً، دون الاعتماد على الذاكرة.'
       ),
       metric: t('One pipeline', 'خط أنابيب واحد'),
       tags: [t('CRM Pipeline', 'خط أنابيب CRM'), t('Lead Routing', 'توجيه العملاء'), t('Qualification', 'التأهيل'), t('Source Tagging', 'وسم المصدر')],
@@ -30,13 +30,13 @@ function getServices(t) {
     {
       num: '03',
       title: t('Demand Generation', 'توليد الطلب'),
-      tagline: t('Paid ads are one input, not the product', 'الإعلانات مدخل واحد وليست المنتج'),
+      tagline: t('The channels that feed the system', 'القنوات التي تغذي النظام'),
       body: t(
-        'Ads on Google, Meta and other channels are one of several inputs that feed the acquisition system, alongside outbound, referral and organic sources. We run them against cost per booked appointment rather than impressions — but the system, not the channel, is what we are building.',
-        'الإعلانات على قوقل وميتا وغيرها هي أحد المدخلات التي تغذي نظام الاكتساب، إلى جانب التواصل الخارجي والتوصيات والقنوات المجانية. ندير الإعلانات وفق تكلفة الموعد المحجوز لا الانطباعات — لكن ما نبنيه هو النظام لا القناة.'
+        'Demand reaches the system from several directions — outbound, referral, partnerships and organic search among them. We structure the offer, the message and the enquiry path behind each of those channels, and we judge them on cost per booked appointment rather than impressions. The system, not any single channel, is what we build.',
+        'يصل الطلب إلى النظام من عدة اتجاهات — التواصل الخارجي والتوصيات والشراكات والبحث المجاني. نصمّم العرض والرسالة ومسار الاستفسار خلف كل قناة، ونقيسها بتكلفة الموعد المحجوز لا الانطباعات. ما نبنيه هو النظام لا قناة واحدة.'
       ),
       metric: t('Cost per booked appointment', 'تكلفة الموعد المحجوز'),
-      tags: [t('Google Ads', 'إعلانات قوقل'), t('Meta Ads', 'إعلانات ميتا'), t('Outbound', 'التواصل الخارجي'), t('Offer Testing', 'اختبار العروض')],
+      tags: [t('Channel Mix', 'مزيج القنوات'), t('Outbound', 'التواصل الخارجي'), t('Referral', 'التوصيات'), t('Offer Testing', 'اختبار العروض')],
     },
     {
       num: '04',
