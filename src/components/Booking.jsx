@@ -19,10 +19,11 @@ function getOptions(t) {
       t('Other', 'أخرى'),
     ],
     LOCATIONS: [
-      t('United Kingdom', 'المملكة المتحدة'),
       t('Europe', 'أوروبا'),
       t('North America', 'أمريكا الشمالية'),
+      t('Latin America', 'أمريكا اللاتينية'),
       t('Middle East', 'الشرق الأوسط'),
+      t('Africa', 'أفريقيا'),
       t('Asia Pacific', 'آسيا والمحيط الهادئ'),
       t('Other', 'أخرى'),
     ],
@@ -32,16 +33,16 @@ function getOptions(t) {
       t('Established, ready to systemise growth', 'نشاط قائم وجاهز لتنظيم النمو'),
       t('Multi-location / scaling service lines', 'متعدد الفروع / توسع خطوط الخدمات'),
     ],
-    AD_SPENDS: [
-      t('Not advertising yet', 'لا نعلن حالياً'),
-      t('Testing paid channels', 'نختبر القنوات المدفوعة'),
-      t('Active campaigns, inconsistent quality', 'حملات نشطة وجودة غير ثابتة'),
-      t('Scaling spend and need attribution', 'نوسع الإنفاق ونحتاج نسباً واضحاً'),
+    DEMAND_STAGES: [
+      t('No active demand generation yet', 'لا يوجد توليد طلب نشط بعد'),
+      t('Testing a first channel', 'نختبر قناة أولى'),
+      t('Enquiries arriving, quality inconsistent', 'تصل استفسارات وجودتها غير ثابتة'),
+      t('Steady enquiry flow, attribution unclear', 'تدفق استفسارات ثابت ونسب غير واضحة'),
       t('Multi-channel acquisition already running', 'اكتساب متعدد القنوات قائم بالفعل'),
     ],
     LEAD_SOURCES: [
-      t('Google Ads', 'إعلانات قوقل'),
-      t('Meta / Instagram Ads', 'إعلانات ميتا / إنستغرام'),
+      t('Paid channels', 'قنوات مدفوعة'),
+      t('Social / Messaging', 'التواصل الاجتماعي والرسائل'),
       t('SEO / Organic', 'نتائج البحث'),
       t('Referrals / Word of Mouth', 'توصيات'),
       t('Portals / Marketplaces', 'منصّات وبوابات'),
@@ -97,7 +98,7 @@ const inputCls =
 export default function Booking() {
   const [locale, t] = useT()
   const {
-    INDUSTRIES, LOCATIONS, REVENUES, AD_SPENDS, LEAD_SOURCES,
+    INDUSTRIES, LOCATIONS, REVENUES, DEMAND_STAGES, LEAD_SOURCES,
     VOLUMES, APPOINTMENTS, CONTACT_METHODS, STEP_LABELS,
   } = getOptions(t)
   const [step, setStep] = useState(0)
@@ -207,7 +208,7 @@ export default function Booking() {
                 t('A map of your current acquisition funnel', 'خريطة لقمع اكتساب العملاء الحالي لديك'),
                 t('Revenue-leak analysis: response time, follow-up gaps, tracking blind spots', 'تحليل تسرّب الإيرادات: زمن الاستجابة وفجوات المتابعة والتتبّع'),
                 t('Competitor visibility snapshot for your niche', 'لمحة عن حضور منافسيك في مجالك'),
-                t('A prioritised 90-day roadmap — yours to keep', 'خارطة طريق ٩٠ يوماً مرتّبة بالأولوية — تبقى لك'),
+                t('The right implementation scope, confirmed — yours to keep', 'نطاق التنفيذ المناسب مُحدَّداً — يبقى لك'),
                 t("A straight answer on whether we're a fit", 'إجابة صريحة حول مدى ملاءمتنا لك'),
               ].map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-white/50">
@@ -223,7 +224,7 @@ export default function Booking() {
             <p className="text-white/40 text-xs leading-relaxed">
               {t(
                 'Established service businesses — clinics, real estate, consultancies, education and premium services — with an offer that already sells, a team ready to follow up enquiries and the ambition to build owned pipeline.',
-                'أنشطة خدمية إماراتية قائمة — عيادات وعقارات واستشارات وخدمات مميزة — بإيرادات ٥٠ ألف درهم شهرياً فأكثر، ولديها عرض ناجح وطموح للتوسّع.'
+                'أنشطة خدمية قائمة — عيادات وعقارات واستشارات وتعليم وخدمات مميزة — لديها عرض ناجح وفريق مستعد لمتابعة الاستفسارات وطموح لبناء خط أنابيب مملوك.'
               )}
             </p>
             <h3 className="text-white font-semibold mb-3 mt-6">{t('Who it is not for', 'لمن ليس مناسباً')}</h3>
@@ -240,7 +241,7 @@ export default function Booking() {
             <a href="mailto:admin@ignite-scale.com" className="text-white/60 text-sm hover:text-white transition-colors block">
               admin@ignite-scale.com
             </a>
-            <div className="text-white/25 text-xs">{t('UK-founded · Every lead answered in 3 minutes, 24/7', 'تأسست في المملكة المتحدة · رد خلال ٣ دقائق على مدار الساعة')}</div>
+            <div className="text-white/25 text-xs">{t('Every valid new enquiry called within 3 minutes, 24/7', 'اتصال بكل استفسار جديد صالح خلال ٣ دقائق على مدار الساعة')}</div>
           </div>
         </motion.div>
 
@@ -269,8 +270,8 @@ export default function Booking() {
                   <h3 className="text-xl font-semibold text-white mb-2">{t('Your audit request is in', 'تم استلام طلب التدقيق')}</h3>
                   <p className="text-white/40 text-sm leading-relaxed max-w-xs">
                     {t(
-                      "We review every request personally. Before your call, we'll look at your website, ads visibility and search presence — expect audit times within one business day.",
-                      'نراجع كل طلب شخصياً. قبل مكالمتك سنطّلع على موقعك وحضورك الإعلاني ونتائج البحث — توقّع مواعيد التدقيق خلال يوم عمل واحد.'
+                      'We review every request personally. Before your call we look at your website, your enquiry paths and your search presence — expect audit times within one business day.',
+                      'نراجع كل طلب شخصياً. قبل مكالمتك نطّلع على موقعك ومسارات الاستفسار لديك وحضورك في البحث — توقّع مواعيد التدقيق خلال يوم عمل واحد.'
                     )}
                   </p>
                 </div>
@@ -335,7 +336,7 @@ export default function Booking() {
                         <input name="email" className={inputCls} type="email" placeholder="your@email.com" value={form.email} onChange={set('email')} />
                       </Field>
                       <Field label={t('Phone / WhatsApp', 'الهاتف / واتساب')} required>
-                        <input name="phone" className={inputCls} placeholder="+971 50 000 0000" value={form.phone} onChange={set('phone')} />
+                        <input name="phone" className={inputCls} placeholder={t('Your phone number', 'رقم هاتفك')} value={form.phone} onChange={set('phone')} />
                       </Field>
                       <Field label={t('Preferred Contact Method', 'وسيلة التواصل المفضّلة')} required>
                         <div className="grid grid-cols-3 gap-2">
@@ -386,10 +387,10 @@ export default function Booking() {
                           {REVENUES.map((r) => <option key={r}>{r}</option>)}
                         </select>
                       </Field>
-                      <Field label={t('Monthly Ad Spend', 'الإنفاق الإعلاني الشهري')}>
+                      <Field label={t('Current Demand Generation', 'توليد الطلب الحالي')}>
                         <select name="monthly_ad_spend" className={inputCls} value={form.monthly_ad_spend} onChange={set('monthly_ad_spend')}>
-                          <option value="">{t('Select a range', 'اختر النطاق')}</option>
-                          {AD_SPENDS.map((a) => <option key={a}>{a}</option>)}
+                          <option value="">{t('Select a stage', 'اختر المرحلة')}</option>
+                          {DEMAND_STAGES.map((d) => <option key={d}>{d}</option>)}
                         </select>
                       </Field>
                     </motion.div>

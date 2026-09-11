@@ -179,7 +179,7 @@ export default function Hero() {
                 fontWeight: 500,
               }}
             >
-              {t('UK-founded · Multi-industry · Every lead answered in 3 minutes', 'تأسست في المملكة المتحدة · قطاعات متعددة · رد خلال ٣ دقائق')}
+              {t('Speed to lead · Save hours · 24/7', 'سرعة الاستجابة · وفّر الساعات · على مدار الساعة')}
             </span>
           </motion.div>
 
@@ -204,8 +204,8 @@ export default function Hero() {
               <AnimatedTextCycle
                 words={
                   locale === 'ar'
-                    ? ['نتائج البحث', 'الإعلانات', 'الاستفسارات', 'واتساب', 'الاهتمام']
-                    : ['search demand', 'ad spend', 'enquiries', 'WhatsApp leads', 'attention']
+                    ? ['نتائج البحث', 'الاستفسارات', 'المكالمات', 'واتساب', 'الاهتمام']
+                    : ['search demand', 'enquiries', 'first calls', 'WhatsApp leads', 'attention']
                 }
                 interval={2200}
                 className="hero-cycle-word"
@@ -231,8 +231,8 @@ export default function Hero() {
               }}
             >
               {t(
-                'A client acquisition system for businesses that need booked appointments — not just leads. Lead generation, routing, conversion tracking and 24/7 follow-up: every lead contacted within three minutes, any hour, any day. SEO available as an optional add-on layer.',
-                'أنظمة اكتساب عملاء لأنشطة الإمارات التي تريد مواعيد محجوزة — لا مجرد عملاء محتملين. تحسين محركات البحث والإعلانات وصفحات الهبوط وقمعات CRM ومتابعة واتساب، كمنظومة واحدة قابلة للقياس.'
+                'A 24/7 speed-to-lead and SEO system for businesses that need booked appointments — not just leads. Every valid new enquiry is called within three minutes, qualified on your approved script, booked or handed on, and logged in one CRM — while your priority pages are optimised for search visibility and enquiry conversion.',
+                'نظام سرعة استجابة على مدار الساعة مع تحسين البحث، للأنشطة التي تريد مواعيد محجوزة لا مجرد عملاء محتملين. يتم الاتصال بكل استفسار جديد صالح خلال ثلاث دقائق، وتأهيله بالنص المعتمد منك، وحجزه أو تسليمه، وتسجيله في CRM واحد — مع تحسين صفحاتك ذات الأولوية لظهور البحث وتحويل الاستفسارات.'
               )}
             </motion.p>
 
@@ -249,7 +249,7 @@ export default function Hero() {
                   letterSpacing: '0.05em',
                 }}
               >
-                {t('Book a Client Acquisition Audit', 'احجز تدقيق اكتساب العملاء')}
+                {t('Book a Speed-to-Lead System Audit', 'احجز تدقيق نظام سرعة الاستجابة')}
               </MagneticBtn>
               <MagneticBtn
                 href="#results"
@@ -309,9 +309,9 @@ export default function Hero() {
             }}
           >
             <StatPill val="3 min" label={t('First Response, Every Lead, 24/7', 'أول رد لكل عميل على مدار الساعة')} />
-            <StatPill val="90 days" label={t('Full System Install', 'تركيب النظام الكامل')} />
+            <StatPill val="24/7" label={t('Nights, Weekends, Holidays', 'ليالٍ وعطلات وأعياد')} />
             <StatPill val="100%" label={t('Client-Owned Accounts & Data', 'حسابات وبيانات مملوكة للعميل')} />
-            <StatPill val="CPBA" label={t('The Metric We Report On', 'المقياس الذي نُقاس به')} />
+            <StatPill val="SEO" label={t('Priority Pages Optimised', 'تحسين الصفحات ذات الأولوية')} />
 
             <div style={{ flex: 1 }} />
 

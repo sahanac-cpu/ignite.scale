@@ -7,32 +7,32 @@ const OPTIONS = [
   { label: 'How are engagements staged?', key: 'pricing' },
   { label: 'What do you actually build?', key: 'services' },
   { label: 'Book a Client Acquisition Audit', key: 'book' },
-  { label: 'Where are you based?', key: 'location' },
-  { label: 'Why GBP pricing?', key: 'gbp' },
+  { label: 'How does the 24/7 calling work?', key: 'speed' },
+  { label: 'Is SEO included?', key: 'seo' },
 ]
 
 const RESPONSES = {
   pricing: {
-    text: "We scope after the Client Acquisition Audit rather than publishing fixed packages. Most builds move through four stages: diagnostic map, foundation install, launch and validate, then optimise and scale. Ad spend stays separate and is billed directly to your own accounts.",
+    text: "Scope and investment are confirmed after the Speed-to-Lead System Audit: a one-time setup for the build, then monthly management from go-live. The audit maps your current process, identifies the response gaps and confirms which implementation scope fits.",
     action: { label: 'View Build Stages', href: '/investment' },
     opts: ['Book a Client Acquisition Audit', 'What do you actually build?'],
   },
   services: {
-    text: "We install client acquisition systems for service businesses — five connected layers:\n\n🎯 Demand: paid, outbound and referral channels feeding the system\n📇 Capture: a CRM pipeline holding every lead\n🔀 Routing: every enquiry qualified and sent to the right place\n⏱️ 24/7 follow-up: every lead contacted within 3 minutes, any hour\n📊 Measurement: booked appointments and attributed revenue\n\nSEO is available as an optional extra acquisition layer.",
+    text: "We install a 24/7 speed-to-lead system, with SEO as the second half of the product. Five steps:\n\n📇 Capture: forms and approved message sources feed one CRM\n⏱️ Respond: every valid new enquiry called within 3 minutes, any hour\n✅ Qualify: your approved script guides the questions and records the answers\n📅 Book: qualified prospects booked or handed to the right next step\n📊 Optimise: calls, outcomes, source data and SEO performance stay visible",
     opts: ['How are engagements staged?', 'Book a Client Acquisition Audit'],
   },
   book: {
-    text: "Good move. The Client Acquisition Audit is a 45-minute diagnostic: we map your funnel, show you where leads are being lost, and give you a prioritised 90-day roadmap — yours to keep whether or not we work together. Limited to six per month.",
+    text: "Good move. In the Speed-to-Lead System Audit we map the current process, identify the response gaps and confirm the right implementation scope — and the map is yours to keep whether or not we work together.",
     action: { label: 'Request an Audit', href: '/audit' },
     opts: [],
   },
-  location: {
-    text: "Ignite Scale is UK-founded and registered in London, and we work with businesses across multiple industries and geographies — remotely, with structured onboarding and live reporting.",
-    opts: ['Book a Client Acquisition Audit', 'Why GBP pricing?'],
+  speed: {
+    text: "The system calls every valid new enquiry within three minutes, 24 hours a day — including nights, weekends and public holidays. It asks the questions on your approved script, records the answers in the CRM, then books the prospect or hands them to the right next step with full context.",
+    opts: ['Is SEO included?', 'Book a Client Acquisition Audit'],
   },
-  gbp: {
-    text: "We contract and invoice in pounds sterling because Ignite Scale is UK-founded, but the build is scoped only after the audit. Clients judge the engagement on booked appointments, pipeline visibility and revenue attribution, not a public package table.",
-    opts: ['How are engagements staged?', 'Book a Client Acquisition Audit'],
+  seo: {
+    text: "Yes — SEO is part of the core system, not an add-on. Your priority pages get an audit and on-page optimisation for search visibility and enquiry conversion, and search performance is reviewed as part of monthly management alongside the call data.",
+    opts: ['How does the 24/7 calling work?', 'Book a Client Acquisition Audit'],
   },
 }
 
@@ -184,7 +184,7 @@ export default function Chatbot() {
 
             {/* Footer */}
             <div className="px-4 py-3 border-t border-white/[0.05] flex items-center justify-between">
-              <span className="text-[10px] text-white/15 uppercase tracking-[0.2em]">ignite.scale · UK-founded · industry-focused</span>
+              <span className="text-[10px] text-white/15 uppercase tracking-[0.2em]">ignite.scale · speed to lead · 24/7</span>
               <a
                 href="#booking"
                 onClick={() => setOpen(false)}
