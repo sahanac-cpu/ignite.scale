@@ -12,7 +12,7 @@ export default function Footer() {
         { label: t('Client Acquisition Systems', 'أنظمة اكتساب العملاء'), href: `${base}/services/client-acquisition-systems` },
         { label: t('24/7 Speed-to-Lead', 'الاستجابة على مدار الساعة'), href: `${base}/services/speed-to-lead` },
         { label: t('CRM Funnels', 'قمعات CRM'), href: `${base}/services/crm-funnels` },
-        { label: t('SEO (optional add-on)', 'تحسين البحث (إضافة اختيارية)'), href: `${base}/services/seo` },
+        { label: t('SEO on priority pages', 'تحسين البحث للصفحات ذات الأولوية'), href: `${base}/services/seo` },
         { label: t('Reporting & Attribution', 'التقارير ونسب الإيرادات'), href: `${base}/services/reporting-attribution` },
       ],
     },

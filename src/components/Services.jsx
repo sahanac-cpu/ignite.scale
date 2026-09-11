@@ -51,13 +51,13 @@ function getServices(t) {
     },
     {
       num: '05',
-      title: t('SEO — Optional Add-On', 'تحسين البحث — إضافة اختيارية'),
-      tagline: t('An extra acquisition and optimisation layer', 'طبقة اكتساب وتحسين إضافية'),
+      title: t('SEO on Priority Pages', 'تحسين البحث للصفحات ذات الأولوية'),
+      tagline: t('The second half of the product', 'النصف الثاني من المنتج'),
       body: t(
-        'SEO is never the primary service. Where organic search is a genuine source of demand in your market, it can be added on top of the system as an additional acquisition and optimisation layer — with organic enquiries answered by the same three-minute rule.',
-        'تحسين البحث ليس الخدمة الأساسية أبداً. حين يكون البحث المجاني مصدر طلب حقيقياً في سوقك، يمكن إضافته فوق النظام كطبقة اكتساب وتحسين إضافية — مع الرد على الاستفسارات المجانية بالقاعدة نفسها: ثلاث دقائق.'
+        'SEO ships with the system, not beside it. Your priority pages get an audit and on-page optimisation for search visibility and enquiry conversion — five pages on the single-location system, up to ten service or location pages across multiple locations — and search performance is reviewed every month alongside the call data.',
+        'يأتي تحسين البحث مع النظام لا بجانبه. تحصل صفحاتك ذات الأولوية على تدقيق وتحسين داخلي لظهور البحث وتحويل الاستفسارات — خمس صفحات في نظام الموقع الواحد، وحتى عشر صفحات خدمات أو مواقع في النظام متعدد المواقع — وتُراجع نتائج البحث شهرياً إلى جانب بيانات المكالمات.'
       ),
-      metric: t('Optional layer', 'طبقة اختيارية'),
+      metric: t('5–10 pages', '٥–١٠ صفحات'),
       tags: [t('Technical SEO', 'تحسين تقني'), t('Commercial Keywords', 'كلمات تجارية'), t('AI Search (AEO)', 'بحث الذكاء الاصطناعي'), t('Local Visibility', 'الحضور المحلي')],
     },
   ]

@@ -11,31 +11,31 @@ function getFaqs(t) {
     },
     {
       q: t('Is SEO part of the package?', 'هل تحسين البحث جزء من الباقة؟'),
-      a: t('SEO is an optional add-on layer, never the primary service. Where organic search is a genuine source of demand in your market, we add it as an additional acquisition and optimisation layer on top of the system — and organic enquiries are answered under the same three-minute rule.', 'تحسين البحث طبقة إضافية اختيارية وليس الخدمة الأساسية. حين يكون البحث المجاني مصدر طلب حقيقياً في سوقك، نضيفه كطبقة اكتساب وتحسين إضافية فوق النظام — وتُعامل الاستفسارات المجانية بقاعدة الثلاث دقائق نفسها.'),
+      a: t('Yes — SEO is the second half of the product, not an add-on. Your priority pages get an audit and on-page optimisation for search visibility and enquiry conversion, and search performance is reviewed every month alongside the call data. Enquiries that arrive from organic search are answered under the same three-minute rule.', 'نعم — تحسين البحث هو النصف الثاني من المنتج وليس إضافة اختيارية. تحصل صفحاتك ذات الأولوية على تدقيق وتحسين داخلي لظهور البحث وتحويل الاستفسارات، وتُراجع نتائج البحث شهرياً إلى جانب بيانات المكالمات. وتُعامل الاستفسارات القادمة من البحث المجاني بقاعدة الثلاث دقائق نفسها.'),
     },
     {
       q: t('Which industries do you work with?', 'مع أي قطاعات تعملون؟'),
       a: t('Businesses across many industries — aesthetic, dental and medical clinics, real estate, home services, business setup, immigration consulting, private education, premium services and B2B consultancies are all examples, not a closed list. Each industry gets a different journey, offer structure and follow-up path; the system underneath is the same.', 'أنشطة في قطاعات متعددة — عيادات التجميل والأسنان والعيادات الطبية، والعقارات، والخدمات المنزلية، وتأسيس الشركات، واستشارات الهجرة، والتعليم الخاص، والخدمات المميزة، واستشارات B2B، وهي أمثلة لا قائمة مغلقة. لكل قطاع رحلة وعرض ومسار متابعة مختلف، والنظام الأساسي واحد.'),
     },
     {
-      q: t('Why do you not publish package prices?', 'لماذا لا تنشرون أسعار الباقات؟'),
-      a: t('Because the right system depends on your industry, sales cycle, CRM maturity, response capacity and current demand. We scope after the Client Acquisition Audit, then explain the build stage by stage before you commit.', 'لأن النظام المناسب يعتمد على القطاع ودورة البيع ونضج CRM وقدرة الاستجابة وحجم الطلب الحالي. نحدد النطاق بعد تدقيق اكتساب العملاء ثم نشرح مراحل البناء قبل الالتزام.'),
+      q: t('What does it cost?', 'ما التكلفة؟'),
+      a: t('There is a one-time setup investment for the build and a monthly management fee from go-live, and the figures for both systems are published — the single-location system and the system for up to three locations. The audit confirms which scope fits before anything is committed.', 'هناك استثمار تركيب لمرة واحدة للبناء ورسوم إدارة شهرية من الإطلاق، وأرقام النظامين منشورة — نظام الموقع الواحد ونظام حتى ثلاثة مواقع. يحدد التدقيق النطاق المناسب قبل أي التزام.'),
     },
     {
-      q: t('What happens in the Client Acquisition Audit?', 'ماذا يحدث في تدقيق اكتساب العملاء؟'),
-      a: t('We map your current funnel, competitor visibility, website conversion path, CRM stages and follow-up gaps. You leave with a prioritised 90-day roadmap whether or not we work together.', 'نرسم خريطة القمع الحالي وحضور المنافسين ومسار تحويل الموقع ومراحل CRM وفجوات المتابعة. تحصل على خارطة ٩٠ يوماً سواء عملنا معاً أم لا.'),
+      q: t('What happens in the Speed-to-Lead System Audit?', 'ماذا يحدث في تدقيق نظام سرعة الاستجابة؟'),
+      a: t('We map the current process, identify the response gaps and confirm the right implementation scope — the enquiry routes you already have, how long a first response actually takes, and what has to be built before launch. The map is yours whether or not we work together.', 'نرسم خريطة العملية الحالية ونحدد فجوات الاستجابة ونؤكد نطاق التنفيذ المناسب — مسارات الاستفسار الموجودة لديك، والزمن الفعلي لأول رد، وما يجب بناؤه قبل الإطلاق. تبقى الخريطة لك سواء عملنا معاً أم لا.'),
     },
     {
       q: t('What are the engagement stages?', 'ما مراحل التعاون؟'),
-      a: t('Most builds move through diagnostic map, foundation install, launch and validate, then optimise and scale. This keeps traffic, conversion, follow-up and reporting growing in the right order.', 'غالباً نبدأ بخريطة التشخيص ثم تركيب الأساس ثم الإطلاق والتحقق ثم التحسين والتوسع. هذا يجعل الزيارات والتحويل والمتابعة والتقارير تنمو بالترتيب الصحيح.'),
+      a: t('A one-time setup installs the system — audit, CRM pipeline, 24/7 three-minute calling, scripts, tracking and the priority-page SEO work — and monthly management from go-live keeps it monitored, optimised and reported. Quote recovery and customer reactivation are scoped later, once the core system is stable.', 'تركيب لمرة واحدة يبني النظام — تدقيق وخط أنابيب CRM واتصال خلال ثلاث دقائق على مدار الساعة ونصوص وتتبّع وتحسين الصفحات ذات الأولوية — ثم إدارة شهرية من الإطلاق تحافظ على المراقبة والتحسين والتقارير. أما استعادة عروض الأسعار وإعادة تنشيط العملاء فتُحدَّد لاحقاً بعد استقرار النظام الأساسي.'),
     },
     {
       q: t('Do we own the CRM, automations and data?', 'هل نملك CRM والأتمتة والبيانات؟'),
-      a: t('Yes. Ad accounts, CRM, automations and data stay in your ownership. We build the acquisition infrastructure in your accounts, not a black box you lose later.', 'نعم. حسابات الإعلانات وCRM وصفحات الهبوط والأتمتة والبيانات تبقى ملكاً لك. نبني البنية داخل حساباتك وليس صندوقاً مغلقاً تخسره لاحقاً.'),
+      a: t('Yes. The CRM, the automations, the tracking and the data stay in your ownership. We build the system in your accounts, not a black box you lose later.', 'نعم. يبقى CRM والأتمتة والتتبّع والبيانات ملكاً لك. نبني النظام داخل حساباتك وليس صندوقاً مغلقاً تخسره لاحقاً.'),
     },
     {
-      q: t('Can you support Arabic-speaking audiences?', 'هل تدعمون الجمهور العربي في الإمارات؟'),
-      a: t('Yes where the data and offer justify it. We usually start English-first for premium commercial searches, then add Arabic pages, ads and follow-up where they improve qualified pipeline.', 'نعم عندما تبرر البيانات والعرض ذلك. غالباً نبدأ بالإنجليزية لعمليات البحث التجارية المميزة في الإمارات ثم نضيف العربية حيث تحسن جودة خط الأنابيب.'),
+      q: t('Can you support Arabic-speaking audiences?', 'هل تدعمون الجمهور العربي؟'),
+      a: t('Yes where the data and the offer justify it. We usually start English-first on premium commercial searches, then add Arabic pages, scripts and follow-up where they improve qualified pipeline.', 'نعم عندما تبرر البيانات والعرض ذلك. غالباً نبدأ بالإنجليزية في عمليات البحث التجارية المميزة، ثم نضيف صفحات ونصوصاً ومتابعة بالعربية حيث تحسّن جودة خط الأنابيب.'),
     },
   ]
 }
@@ -146,8 +146,8 @@ export default function FAQ() {
             </h2>
             <p className="text-white/35 text-sm leading-relaxed max-w-sm md:text-right">
               {t(
-                'Everything businesses ask before building a client acquisition system: response speed, industries, stages, ownership, scope and the optional SEO layer.',
-                'كل ما تسأل عنه الشركات في الإمارات قبل بناء نظام اكتساب عملاء: القطاعات والمراحل والملكية والنطاق والمتابعة.'
+                'Everything businesses ask before installing the system: response speed, industries, what SEO covers, ownership, scope and cost.',
+                'كل ما تسأل عنه الشركات قبل تركيب النظام: سرعة الاستجابة والقطاعات وما يغطيه تحسين البحث والملكية والنطاق والتكلفة.'
               )}
             </p>
           </div>

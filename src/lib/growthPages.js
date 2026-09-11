@@ -24,7 +24,7 @@ export const GROWTH_PAGES = [
     group: 'service',
     kicker: 'Flagship system',
     title: 'Client Acquisition Systems — 24/7 Lead Response | Ignite Scale',
-    description: 'The full client acquisition system: lead generation, lead routing, 24/7 follow-up within three minutes, conversion tracking and revenue attribution — with SEO available as an optional add-on layer.',
+    description: 'The full system: lead capture into one CRM, a first call within three minutes 24/7, scripted qualification, booking or handoff, conversion tracking, revenue attribution and SEO on your priority pages.',
     h1: 'The Full Client Acquisition System: Demand, Conversion, Follow-Up, Measurement',
     answer: 'A client acquisition system is the connected infrastructure — demand generation, lead capture, lead routing, 24/7 follow-up and attribution — that turns enquiries into booked, tracked revenue. Ignite Scale designs, installs and runs these systems for high-value service businesses across many industries, and every lead is contacted within three minutes, around the clock.',
     sections: [
@@ -64,7 +64,7 @@ export const GROWTH_PAGES = [
       { q: 'How is a client acquisition system different from hiring an agency?', a: 'An agency retainer buys activity — posts, campaigns, reports. A client acquisition system is installed infrastructure: connected demand, lead capture, routing, 24/7 follow-up and attribution that you own, measured in booked appointments and attributed revenue.' },
       { q: 'How long does installation take?', a: 'The core system — tracking, CRM, lead routing and the 24/7 three-minute follow-up layer — is live within 30 days. Full installation and optimisation runs 90 days.' },
       { q: 'What is the three-minute rule?', a: 'Every new lead, on every channel, at any hour, receives a first response within three minutes. Response speed is the single largest lever on booking rate, so we treat it as the system’s headline commitment rather than a nice-to-have.' },
-      { q: 'Is SEO included?', a: 'SEO is an optional add-on layer, not the core product. Where organic search is a meaningful source for your market, we add it as an additional acquisition and optimisation layer on top of the system.' },
+      { q: 'Is SEO included?', a: 'Yes. SEO is part of the system, not an add-on — the single-location system includes an audit and on-page optimisation for up to five priority pages, the multi-location system covers up to ten service or location pages, and search performance is reviewed as part of monthly management.' },
       { q: 'Why do you scope after the audit?', a: 'Because the right build depends on your industry, offer, CRM maturity, follow-up capacity and current demand. We explain the required stages after the audit rather than publishing generic packages.' },
       { q: 'Do we own the system?', a: 'Yes. The CRM, automations, tracking and data all remain your property. We build in your accounts, not ours.' },
     ],
@@ -74,26 +74,26 @@ export const GROWTH_PAGES = [
       { label: 'Reporting & Revenue Attribution', to: '/services/reporting-attribution' },
       { label: 'Engagement Stages', to: '/investment' },
     ],
-    service: { name: 'Client Acquisition Systems', serviceType: 'Marketing Systems Consulting', description: 'Design, installation and operation of client acquisition systems: lead generation, lead routing, 24/7 three-minute follow-up, conversion tracking and revenue attribution. Optional SEO add-on layer.' },
+    service: { name: 'Client Acquisition Systems', serviceType: 'Marketing Systems Consulting', description: 'Design, installation and operation of 24/7 speed-to-lead systems: lead capture, a first call within three minutes, scripted qualification, booking or handoff, conversion tracking, revenue attribution and SEO on priority pages.' },
   },
   {
     path: '/services/seo',
     group: 'service',
-    kicker: 'Optional add-on',
-    title: 'SEO — Optional Acquisition & Optimisation Add-On | Ignite Scale',
-    description: 'SEO as an optional add-on layer on top of the client acquisition system: commercial keyword strategy, technical fixes, AI-search optimisation and CRM-connected tracking. Measured in enquiries, not rankings.',
-    h1: 'SEO: An Optional Additional Acquisition and Optimisation Layer',
-    answer: 'SEO is an optional add-on to the Ignite Scale client acquisition system, never the primary service. Where organic search is a real source of demand for your market, we add it as an extra acquisition and optimisation layer: commercial keyword mapping, technical fixes and CRM-connected tracking, with every organic enquiry answered by the same 24/7 three-minute follow-up rule.',
+    kicker: 'Included in the system',
+    title: 'SEO on Your Priority Pages — Included in the System | Ignite Scale',
+    description: 'SEO is included in the 24/7 speed-to-lead system: an audit and on-page optimisation of your priority pages for search visibility and enquiry conversion, reviewed every month alongside the call data.',
+    h1: 'SEO on Your Priority Pages — Half the Product, Not an Extra',
+    answer: 'SEO is part of the Ignite Scale system rather than an extra: the product is a 24/7 speed-to-lead system plus SEO. Your priority pages get an audit and on-page optimisation for search visibility and enquiry conversion — five pages on the single-location system, up to ten service or location pages on the multi-location system — and search performance is reviewed every month.',
     sections: [
       {
         h: 'The problem with SEO as it is usually sold',
         ps: [
-          'Most SEO  is sold as a ranking report. Positions go up, traffic charts look healthy, and revenue doesn’t move — because nobody connected search visibility to enquiries, bookings and sales. Rankings are a means. Booked appointments are the end.',
+          'Most SEO is sold as a ranking report. Positions go up, traffic charts look healthy, and revenue doesn’t move — because nobody connected search visibility to enquiries, bookings and sales. Rankings are a means. Booked appointments are the end.',
         ],
       },
       {
         h: 'How we build it',
-        ps: ['Our SEO program is engineered backwards from revenue.'],
+        ps: ['The SEO half of the system is engineered backwards from revenue.'],
         bullets: [
           'Commercial keyword mapping — we target the searches buyers make when they are ready to enquire, not vanity head terms',
           'Technical foundation — Core Web Vitals, clean architecture, schema markup, breadcrumbs and internal linking',
@@ -106,12 +106,13 @@ export const GROWTH_PAGES = [
       {
         h: 'Timeline, honestly',
         ps: [
-          'Lower-competition terms move in 3–4 months. Competitive commercial keywords take 6–12 months. That is the truth of the channel — which is why our systems pair SEO with the other channels that feed demand, so the gap is covered while organic compounds.',
+          'Lower-competition terms move in 3–4 months. Competitive commercial keywords take 6–12 months. That is the truth of the channel — which is why SEO ships alongside the 24/7 calling layer: the enquiries you already receive are earned from immediately while organic compounds.',
         ],
       },
     ],
     faqs: [
-      { q: 'How long does SEO take to work?', a: 'Meaningful movement typically appears in 3–4 months for lower-competition terms and 6–12 months for competitive commercial keywords. The other demand channels cover the gap while SEO compounds.' },
+      { q: 'How long does SEO take to work?', a: 'Meaningful movement typically appears in 3–4 months for lower-competition terms and 6–12 months for competitive commercial keywords. The speed-to-lead half of the system earns from the enquiries you already receive while organic compounds.' },
+      { q: 'How many pages are included?', a: 'The single-location system includes an SEO audit and on-page optimisation for up to five priority pages. The multi-location system covers up to ten service or location pages. Monthly management includes SEO review of the included pages.' },
       { q: 'How do you measure SEO revenue?', a: 'Organic enquiries are captured in your CRM tagged by entry page and query theme, then followed through to booked appointments and closed revenue. SEO reports in pipeline, not positions.' },
       { q: 'Do you optimise for AI search like ChatGPT and Google AI Overviews?', a: 'Yes. Every key page carries extraction-ready answer blocks, FAQ schema and citation-ready definitions designed to be quoted by AI search engines — where a growing share of buyers now start.' },
       { q: 'Do you do Arabic SEO?', a: 'Our core programs are English-first, where most commercial search value for premium services sits. Arabic content is added where the data justifies it.' },
@@ -121,7 +122,7 @@ export const GROWTH_PAGES = [
       { label: '24/7 Speed-to-Lead', to: '/services/speed-to-lead' },
       { label: 'Reporting & Revenue Attribution', to: '/services/reporting-attribution' },
     ],
-    service: { name: 'SEO (Optional Add-On Layer)', serviceType: 'Search Engine Optimization', description: 'Optional add-on acquisition and optimisation layer: technical, on-page, local and AI-search optimisation with CRM-connected attribution.' },
+    service: { name: 'SEO on Priority Pages', serviceType: 'Search Engine Optimization', description: 'Included in the 24/7 speed-to-lead system: audit and on-page optimisation of priority pages, technical, local and AI-search work, with CRM-connected attribution.' },
   },
   {
     path: '/services/crm-funnels',
