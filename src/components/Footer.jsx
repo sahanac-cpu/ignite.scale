@@ -79,8 +79,7 @@ export default function Footer() {
                 {/* The question mark is part of the same text node as the word, so it never
                     gets dropped by the gradient clip or by any per-word animation. */}
                 {t('Scale?', 'التوسّع؟')}
-              </em>{' '}
-              <span className="text-white/35">{t('Not Ignite.', 'لا الانطلاق.')}</span>
+              </em>
             </h3>
             <p className="text-white/25 text-sm mt-4 max-w-xs font-body font-light leading-relaxed">
               {t(

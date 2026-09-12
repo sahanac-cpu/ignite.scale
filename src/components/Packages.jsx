@@ -166,6 +166,7 @@ function TierCard({ tier, index, reduce }) {
               lineHeight: 1.05,
               letterSpacing: '-0.01em',
               color: 'var(--ink)',
+              opacity: 0.62,
               whiteSpace: 'nowrap',
             }}
           >
@@ -200,6 +201,7 @@ function TierCard({ tier, index, reduce }) {
               lineHeight: 1.05,
               letterSpacing: '-0.01em',
               color: 'var(--ink)',
+              opacity: 0.62,
               whiteSpace: 'nowrap',
             }}
           >
