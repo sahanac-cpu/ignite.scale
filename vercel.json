@@ -282,6 +282,16 @@
       "source": "/ar/case-study/dubai-cosmetics-320-leads",
       "destination": "/ar/results",
       "permanent": true
+    },
+    {
+      "source": "/blog/dubai-marketing-best-practices-2026",
+      "destination": "/services/speed-to-lead",
+      "permanent": true
+    },
+    {
+      "source": "/ar/blog/dubai-marketing-best-practices-2026",
+      "destination": "/ar/services/speed-to-lead",
+      "permanent": true
     }
   ],
   "rewrites": [
