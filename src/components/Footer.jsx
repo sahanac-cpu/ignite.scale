@@ -71,13 +71,20 @@ export default function Footer() {
                   fontFamily: '"Cormorant Garamond", Georgia, serif',
                   fontStyle: 'italic',
                   fontWeight: 300,
+                  // Cormorant's capitals are shorter than DM Sans's at the same font size, so
+                  // scale it up to match "Ready to". Arabic uses a fallback font: no scaling.
+                  fontSize: locale === 'ar' ? undefined : '1.12em',
+                  lineHeight: 1,
+                  // The gradient only paints inside this box, and the italic "?" leans past its
+                  // edge. Pad the box so it isn't cut off; the margin cancels the extra width.
+                  paddingInline: '0.15em',
+                  marginInline: '-0.15em',
                   background: 'linear-gradient(135deg, #C9A96E, #D8BD8A)',
                   WebkitBackgroundClip: 'text',
+                  backgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
                 }}
               >
-                {/* The question mark is part of the same text node as the word, so it never
-                    gets dropped by the gradient clip or by any per-word animation. */}
                 {t('Scale?', 'التوسّع؟')}
               </em>
             </h3>
